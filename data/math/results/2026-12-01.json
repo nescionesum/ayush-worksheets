@@ -1,0 +1,164 @@
+{
+  "completedAt": "2026-12-01T22:43:32.339Z",
+  "felt": "right",
+  "leapRight": 0,
+  "leapTotal": 2,
+  "score": 6,
+  "total": 8,
+  "perSkill": {
+    "2-3": {
+      "kind": "review",
+      "right": 0,
+      "title": "Compare Multi-Digit Numbers",
+      "total": 1
+    },
+    "3-1": {
+      "kind": "review",
+      "right": 1,
+      "title": "Estimate Sums or Differences",
+      "total": 1
+    },
+    "3-4": {
+      "kind": "review",
+      "right": 0,
+      "title": "Understand an Addition Algorithm Involving Regrouping",
+      "total": 1
+    },
+    "3-5": {
+      "kind": "review",
+      "right": 1,
+      "title": "Strategies to Subtract Multi-Digit Numbers",
+      "total": 1
+    },
+    "3-6": {
+      "kind": "review",
+      "right": 1,
+      "title": "Understand a Subtraction Algorithm",
+      "total": 1
+    },
+    "5-5": {
+      "kind": "review",
+      "right": 1,
+      "title": "Generate a Pattern",
+      "total": 1
+    },
+    "6-3": {
+      "kind": "review",
+      "right": 1,
+      "title": "Use the Distributive Property to Multiply",
+      "total": 1
+    },
+    "6-6": {
+      "kind": "review",
+      "right": 1,
+      "title": "Multiply Two Multiples of 10",
+      "total": 1
+    },
+    "6-7": {
+      "kind": "leap",
+      "right": 0,
+      "title": "Multiply Two 2-Digit Factors",
+      "total": 1
+    },
+    "6-8": {
+      "kind": "leap",
+      "right": 0,
+      "title": "Solve Multi-Step Problems Involving Multiplication",
+      "total": 1
+    }
+  },
+  "responses": [
+    {
+      "n": 1,
+      "skill": "2-3",
+      "kind": "review",
+      "type": "mc",
+      "given": 2,
+      "correct": false,
+      "errorTag": "compared digits out of place-value order"
+    },
+    {
+      "n": 2,
+      "skill": "3-1",
+      "kind": "review",
+      "type": "numeric",
+      "given": "3,000",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 3,
+      "skill": "3-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "64,315",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 4,
+      "skill": "3-5",
+      "kind": "review",
+      "type": "numeric",
+      "given": "3,004",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 5,
+      "skill": "3-6",
+      "kind": "review",
+      "type": "numeric",
+      "given": "433,343",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 6,
+      "skill": "5-5",
+      "kind": "review",
+      "type": "numeric",
+      "given": "54",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 7,
+      "skill": "6-3",
+      "kind": "review",
+      "type": "mc",
+      "given": 2,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 8,
+      "skill": "6-6",
+      "kind": "review",
+      "type": "numeric",
+      "given": "20,000",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 9,
+      "skill": "6-7",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "213",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 10,
+      "skill": "6-8",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "45",
+      "correct": false,
+      "errorTag": "other"
+    }
+  ],
+  "date": "2026-12-01",
+  "source": "laptop"
+}

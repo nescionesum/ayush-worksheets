@@ -1,0 +1,43 @@
+{
+  "answers": [
+    0,
+    0,
+    3,
+    2,
+    0,
+    3,
+    1,
+    2,
+    0,
+    3
+  ],
+  "completedAt": "2026-12-01T22:31:01.300Z",
+  "felt": "right",
+  "level": 5,
+  "perSkill": {
+    "comprehension": {
+      "right": 3,
+      "total": 3
+    },
+    "grammar": {
+      "right": 0,
+      "total": 2
+    },
+    "possession": {
+      "right": 0,
+      "total": 1
+    },
+    "punctuation": {
+      "right": 2,
+      "total": 2
+    },
+    "vocabulary": {
+      "right": 2,
+      "total": 2
+    }
+  },
+  "score": 7,
+  "total": 10,
+  "date": "2026-12-01",
+  "source": "laptop"
+}
