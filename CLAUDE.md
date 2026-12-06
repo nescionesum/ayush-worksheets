@@ -7,12 +7,13 @@ Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his 
 - `app/` the installable web app (PWA). Plain HTML, CSS and JavaScript, no build step. Installed on Ayush's stock Android phone from Chrome ("Install app").
 - `worker/` a Cloudflare Worker. Serves `app/` and the `/api` routes from one address. Checks answers on the server so answers never reach the phone before he answers.
 - `data/` all the real data, one JSON file per day:
-  - `data/<subject>/sets/YYYY-MM-DD.json` written by the 5 AM scheduled tasks (the set, with answers).
+  - `data/<subject>/sets/YYYY-MM-DD.json` the set, with answers. The 5 AM tasks still write sets into the old Claude page databases; the "Worksheet app sync" scheduled task (5:13 AM and 9:13 PM ET) copies sets to the repo and copies results both ways. "Worksheet app sync before Sunday email" (Sun 7:41 PM) pushes app results into the databases before the 7:52 PM email.
+  - Spelling sets come from the "Spelling daily set" task (4:53 AM). The "Ayush weekly practice PDF" task (Sun 8:21 PM) saves a packet to Google Drive "Ayu Worksheets" and emails V and Kavya.
   - `data/<subject>/results/YYYY-MM-DD.json` written by the Worker when he presses Finish. Same shape the old Claude pages wrote, plus `source: "app"` and `late: true|false`.
   - `data/spelling/sets|results/` spelling sets `{date, unit, words:[{word, sentence, kind}]}` and results (see `worker/src/spelling.js`).
   - `data/<subject>/meta/*.json` difficulty levels (English) and skill tracking (Math), owned by the 5 AM tasks.
 - Half-finished worksheets live in Workers KV (`PROGRESS`) until Finish.
-- The weekly summary email (Sundays 7:52 PM ET) reads `data/` from this repo.
+- The weekly summary email (Sundays 7:52 PM ET) still reads the old Claude page databases, which the sync keeps current. It does not include spelling yet.
 
 ## Rules agreed with V and Ayush (do not change without asking)
 
