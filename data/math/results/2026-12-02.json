@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-02",
+  "score": 7,
+  "total": 8,
+  "leapRight": 1,
+  "leapTotal": 2,
+  "perSkill": {
+    "2-1": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand the Structure of Multi-Digit Numbers"
+    },
+    "2-3": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Compare Multi-Digit Numbers"
+    },
+    "3-2": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Strategies to Add Multi-Digit Numbers"
+    },
+    "3-4": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand an Addition Algorithm Involving Regrouping"
+    },
+    "3-9": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Solve Multi-Step Problems Involving Addition and Subtraction"
+    },
+    "4-3": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Solve Comparison Problems Using Multiplication"
+    },
+    "5-5": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Generate a Pattern"
+    },
+    "5-6": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Analyze Features of a Pattern"
+    },
+    "6-7": {
+      "right": 1,
+      "total": 1,
+      "kind": "leap",
+      "title": "Multiply Two 2-Digit Factors"
+    },
+    "6-8": {
+      "right": 0,
+      "total": 1,
+      "kind": "leap",
+      "title": "Solve Multi-Step Problems Involving Multiplication"
+    }
+  },
+  "responses": [
+    {
+      "n": 1,
+      "skill": "2-1",
+      "kind": "review",
+      "type": "mc",
+      "given": 1,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 2,
+      "skill": "2-3",
+      "kind": "review",
+      "type": "numeric",
+      "given": "98420",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 3,
+      "skill": "3-2",
+      "kind": "review",
+      "type": "numeric",
+      "given": "1,531",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 4,
+      "skill": "3-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "7233",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 5,
+      "skill": "3-9",
+      "kind": "review",
+      "type": "numeric",
+      "given": "735",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 6,
+      "skill": "4-3",
+      "kind": "review",
+      "type": "numeric",
+      "given": "48",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 7,
+      "skill": "5-5",
+      "kind": "review",
+      "type": "numeric",
+      "given": "96",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 8,
+      "skill": "5-6",
+      "kind": "review",
+      "type": "mc",
+      "given": 2,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 9,
+      "skill": "6-7",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "168",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 10,
+      "skill": "6-8",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "34",
+      "correct": false,
+      "errorTag": "other"
+    }
+  ],
+  "felt": "easy",
+  "completedAt": "2026-12-06T23:48:39.122Z",
+  "source": "app",
+  "late": true
+}
