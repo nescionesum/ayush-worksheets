@@ -30,3 +30,7 @@ See `CLAUDE.md` for how it works inside.
 npm run demo
 ```
 Open http://localhost:8787 and use the app key `dev`. The demo uses copies of one real worksheet and Ayush's real completion dates.
+
+## Live
+
+https://ayush-worksheets.nescionesum.workers.dev. Every push to `main` redeploys automatically (Cloudflare Workers Builds). Changes under `data/` do not trigger a rebuild.
