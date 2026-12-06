@@ -17,7 +17,7 @@ GITHUB_BRANCH = "main"
 # then paste the id below.
 [[kv_namespaces]]
 binding = "PROGRESS"
-id = "REPLACE_WITH_KV_ID"
+id = "de76298e203646b9a7bbb9dde4752899"
 
 # Secrets, set with `npx wrangler secret put NAME` (never in this file):
 #   GITHUB_TOKEN  fine-grained token, this repo only, Contents: read and write
