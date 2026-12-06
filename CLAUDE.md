@@ -1,0 +1,37 @@
+# ayush-worksheets
+
+Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his dad) and Ayush describe what they want in plain language; Claude writes and maintains all the code. Explain changes in plain English, short enough to read aloud to a 9-year-old who is interested in how it works.
+
+## How it fits together
+
+- `app/` the installable web app (PWA). Plain HTML, CSS and JavaScript, no build step. Installed on Ayush's stock Android phone from Chrome ("Install app").
+- `worker/` a Cloudflare Worker. Serves `app/` and the `/api` routes from one address. Checks answers on the server so answers never reach the phone before he answers.
+- `data/` all the real data, one JSON file per day:
+  - `data/<subject>/sets/YYYY-MM-DD.json` written by the 5 AM scheduled tasks (the set, with answers).
+  - `data/<subject>/results/YYYY-MM-DD.json` written by the Worker when he presses Finish. Same shape the old Claude pages wrote, plus `source: "app"` and `late: true|false`.
+  - `data/<subject>/meta/*.json` difficulty levels (English) and skill tracking (Math), owned by the 5 AM tasks.
+- Half-finished worksheets live in Workers KV (`PROGRESS`) until Finish.
+- The weekly summary email (Sundays 7:52 PM ET) reads `data/` from this repo.
+
+## Rules agreed with V and Ayush (do not change without asking)
+
+- Week is Monday to Sunday, New York time.
+- A day is blue when both worksheets are done, orange when neither is, half blue and half orange when one is.
+- Any day in the current week can be done until the Sunday email goes out (7:52 PM ET, `CUTOFF_*` in `worker/src/time.js`). After that the week is closed and is view-only.
+- Late days count the same as on-time days.
+- Only the first answer to each question counts. No redo after finishing.
+- Streak: each fully done day adds one; unfinished days in the open week do not break it yet; once the week closes, any unfinished day breaks it; days with no worksheet are skipped.
+- Android only for now. iPad maybe later (the PWA already works in Safari).
+
+## Commands
+
+- `npm run demo` local copy with sample data at http://localhost:8787 (app key `dev`).
+- `npm run dev` same, but against the real `data/` folder.
+- `npm test` date, streak and grading tests.
+- `npm run deploy` deploy the Worker (needs Cloudflare login; see README).
+
+## Conventions
+
+- Keep the look of the original pages: Bricolage Grotesque headings, Source Sans 3 body, teal accent for English, blue for Math, purple for Math "new ground".
+- Grading logic lives only in `worker/src/grade.js`. Keep it identical in behavior to what the 5 AM tasks expect (trap tags, error tags).
+- Anything that changes the data shape must also update the scheduled task prompts.

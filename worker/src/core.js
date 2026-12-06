@@ -1,0 +1,197 @@
+// The API. Storage is passed in, so the same code runs on Cloudflare
+// (GitHub + KV) and on a laptop for testing (plain files).
+//
+// store interface:
+//   listDates(subject, kind)            -> ["YYYY-MM-DD", ...]   kind: "sets" | "results"
+//   getJson(subject, kind, date)        -> object | null
+//   putJson(subject, kind, date, obj)   -> void
+//   progressGet(key) / progressPut(key, obj) / progressDel(key)
+
+import { todayET, isEditable, weekClosed, mondayOf, addDays, CUTOFF_HOUR, CUTOFF_MINUTE } from "./time.js";
+import { grade, reveal, stripQuestion, buildResult } from "./grade.js";
+
+export const SUBJECTS = ["english", "math"];
+const HISTORY_WEEKS = 26;
+
+class HttpError extends Error {
+  constructor(status, message) { super(message); this.status = status; }
+}
+
+const isDate = (s) => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
+
+// ---------- calendar and streak ----------
+
+// Day state from what was offered and what was finished.
+//   done:   every offered subject finished          (blue)
+//   half:   one of two finished                     (half blue, half orange)
+//   missed: offered, none finished                  (orange)
+//   none:   nothing was offered that day            (grey)
+//   future: after today                             (empty)
+export function dayState(offered, done) {
+  const off = SUBJECTS.filter((s) => offered[s]);
+  if (!off.length) return "none";
+  const fin = off.filter((s) => done[s]).length;
+  if (fin === off.length) return "done";
+  return fin === 0 ? "missed" : "half";
+}
+
+// Streak rules agreed with V and Ayush:
+// - a fully done day adds one
+// - an unfinished day in the open week does not break it yet (recoverable)
+// - once the Sunday 7:52 PM cutoff passes, any unfinished day in that week breaks it
+// - days with nothing offered are skipped
+// - today counts only once done
+export function computeStreak(days, now) {
+  let run = 0, longest = 0, startedOn = null, atRisk = 0;
+  for (const d of days) {
+    if (d.state === "future" || d.state === "none") continue;
+    if (d.state === "done") {
+      if (run === 0) startedOn = d.date;
+      run += 1;
+      longest = Math.max(longest, run);
+      continue;
+    }
+    if (isEditable(d.date, now)) {
+      if (d.date !== todayET(now)) atRisk += 1;
+      continue;
+    }
+    run = 0;
+    startedOn = null;
+  }
+  return { current: run, longest, startedOn, atRisk };
+}
+
+async function buildStatus(store, now) {
+  const today = todayET(now);
+  const lists = {};
+  for (const s of SUBJECTS) {
+    const [sets, results] = await Promise.all([store.listDates(s, "sets"), store.listDates(s, "results")]);
+    lists[s] = { sets: new Set(sets), results: new Set(results) };
+  }
+  const allSetDates = SUBJECTS.flatMap((s) => [...lists[s].sets]).sort();
+  const thisMonday = mondayOf(today);
+  let start = addDays(thisMonday, -7 * (HISTORY_WEEKS - 1));
+  if (allSetDates.length && allSetDates[0] > start) start = mondayOf(allSetDates[0]);
+  const end = addDays(thisMonday, 6);
+
+  const days = [];
+  for (let d = start; d <= end; d = addDays(d, 1)) {
+    if (d > today) { days.push({ date: d, state: "future" }); continue; }
+    const offered = {}, done = {};
+    for (const s of SUBJECTS) {
+      offered[s] = lists[s].sets.has(d);
+      done[s] = lists[s].results.has(d);
+    }
+    days.push({ date: d, state: dayState(offered, done), offered, done, editable: isEditable(d, now) });
+  }
+  const pad = (n) => String(n).padStart(2, "0");
+  return {
+    today,
+    weekStart: thisMonday,
+    weekClosed: weekClosed(now),
+    cutoff: `Sunday ${CUTOFF_HOUR > 12 ? CUTOFF_HOUR - 12 : CUTOFF_HOUR}:${pad(CUTOFF_MINUTE)} PM`,
+    days,
+    streak: computeStreak(days, now),
+  };
+}
+
+// ---------- one worksheet ----------
+
+async function loadSet(store, subject, date) {
+  const set = await store.getJson(subject, "sets", date);
+  if (!set) throw new HttpError(404, "No worksheet for that day.");
+  return set;
+}
+
+async function getSheet(store, subject, date, now) {
+  const set = await loadSet(store, subject, date);
+  const result = await store.getJson(subject, "results", date);
+  const key = `${subject}:${date}`;
+  const progress = result ? null : await store.progressGet(key);
+  const editable = !result && isEditable(date, now);
+  const n = set.questions.length;
+
+  let responses = new Array(n).fill(null);
+  if (result) {
+    responses = subject === "english"
+      ? result.answers.map((a, i) => (a == null ? null : { given: a, correct: a === set.questions[i].answer }))
+      : result.responses.map((r) => ({ given: r.given, correct: r.correct }));
+  } else if (progress) {
+    responses = progress.responses.map((r) => (r ? { given: r.given, correct: r.correct } : null));
+  }
+
+  // Answers are only sent for questions already answered, or when the sheet
+  // can no longer be worked on (finished, or a closed week).
+  const reveals = {};
+  set.questions.forEach((q, i) => {
+    if (responses[i] || !editable) reveals[i] = reveal(subject, q);
+  });
+
+  const pub = { ...set, questions: set.questions.map((q) => stripQuestion(subject, q)) };
+  return {
+    subject, date, editable, completed: !!result,
+    set: pub, responses, reveals,
+    result: result ? { score: result.score, total: result.total, leapRight: result.leapRight, leapTotal: result.leapTotal, perSkill: result.perSkill, felt: result.felt } : null,
+  };
+}
+
+async function check(store, subject, date, body, now) {
+  if (!isEditable(date, now)) throw new HttpError(409, "This day is closed.");
+  if (await store.getJson(subject, "results", date)) throw new HttpError(409, "Already finished.");
+  const set = await loadSet(store, subject, date);
+  const i = Number(body.n) - 1;
+  const q = set.questions[i];
+  if (!q) throw new HttpError(400, "No such question.");
+  const key = `${subject}:${date}`;
+  const progress = (await store.progressGet(key)) || { responses: new Array(set.questions.length).fill(null) };
+  if (progress.responses[i]) {
+    // First attempt only. Send back what was already recorded.
+    return { correct: progress.responses[i].correct, given: progress.responses[i].given, reveal: reveal(subject, q), repeat: true };
+  }
+  const g = grade(subject, q, body.given);
+  progress.responses[i] = g.stored;
+  await store.progressPut(key, progress);
+  return { correct: g.correct, given: g.stored.given, reveal: g.reveal };
+}
+
+async function finish(store, subject, date, body, now) {
+  if (!isEditable(date, now)) throw new HttpError(409, "This day is closed.");
+  if (await store.getJson(subject, "results", date)) throw new HttpError(409, "Already finished.");
+  const set = await loadSet(store, subject, date);
+  const key = `${subject}:${date}`;
+  const progress = await store.progressGet(key);
+  if (!progress || progress.responses.some((r) => !r)) throw new HttpError(400, "Answer every question first.");
+  const felt = ["hard", "right", "easy"].includes(body.felt) ? body.felt : null;
+  const result = buildResult(subject, set, progress.responses, felt, todayET(now), now.toISOString());
+  await store.putJson(subject, "results", date, result);
+  await store.progressDel(key);
+  return { result };
+}
+
+// ---------- router ----------
+
+export async function handleApi(request, store, now = new Date()) {
+  const url = new URL(request.url);
+  const parts = url.pathname.replace(/^\/api\/?/, "").split("/").filter(Boolean);
+  try {
+    if (request.method === "GET" && parts[0] === "status") {
+      return json(await buildStatus(store, now));
+    }
+    const [action, subject, date] = parts;
+    if (!SUBJECTS.includes(subject) || !isDate(date)) throw new HttpError(404, "Not found.");
+    if (request.method === "GET" && action === "sheet") return json(await getSheet(store, subject, date, now));
+    if (request.method === "POST" && action === "check") return json(await check(store, subject, date, await request.json(), now));
+    if (request.method === "POST" && action === "finish") return json(await finish(store, subject, date, await request.json(), now));
+    throw new HttpError(404, "Not found.");
+  } catch (e) {
+    const status = e.status || 500;
+    return json({ error: status === 500 ? "Server error." : e.message, detail: status === 500 ? String(e) : undefined }, status);
+  }
+}
+
+function json(obj, status = 200) {
+  return new Response(JSON.stringify(obj), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" },
+  });
+}

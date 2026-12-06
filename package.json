@@ -1,0 +1,11 @@
+{
+  "name": "ayush-worksheets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev/server.js",
+    "demo": "node dev/server.js --demo",
+    "test": "node --test tests/*.test.js",
+    "deploy": "cd worker && npx wrangler deploy"
+  }
+}
