@@ -6,10 +6,11 @@
 
 import { el, clear, lsGet, lsSet, api, prettyDate, shortDate, dowShort, dayNum, monthShort } from "./util.js";
 import { renderSheet } from "./player.js";
+import { renderSpelling } from "./spelling.js";
 
 const app = document.getElementById("app");
-const SUBJECT_NAME = { english: "Morning English", math: "Morning Math" };
-const SUBJECT_COLOR = { english: "#0f6e6a", math: "#2f5fb3" };
+const SUBJECT_NAME = { english: "Morning English", math: "Morning Math", spelling: "Spelling" };
+const SUBJECT_COLOR = { english: "#0f6e6a", math: "#2f5fb3", spelling: "#b4532a" };
 let status = null;
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
@@ -24,6 +25,10 @@ async function route() {
   const [, kind, date] = (location.hash || "#/").slice(1).split("/");
   try {
     if (kind === "day" && date) return await dayView(date);
+    if (kind === "spelling" && date) {
+      document.body.dataset.subject = "spelling";
+      return await renderSpelling(app, date, { backTo: `#/day/${date}` });
+    }
     if ((kind === "english" || kind === "math") && date) {
       document.body.dataset.subject = kind;
       return await renderSheet(app, kind, date, { backTo: `#/day/${date}`, title: SUBJECT_NAME[kind] });
@@ -181,7 +186,7 @@ async function dayView(date) {
     : "This week is closed. You can look, but not change answers."));
   app.appendChild(head);
 
-  for (const subject of ["english", "math"]) {
+  for (const subject of ["english", "math", "spelling"]) {
     const c = el("button", "sheetcard");
     c.style.setProperty("--c", SUBJECT_COLOR[subject]);
     const left = el("div");
@@ -195,6 +200,7 @@ async function dayView(date) {
     if (!d.offered || !d.offered[subject]) { st.textContent = "No worksheet that day."; c.disabled = true; continue; }
     c.addEventListener("click", () => (location.hash = `#/${subject}/${date}`));
     api(`sheet/${subject}/${date}`).then((sheet) => {
+      if (subject === "spelling") return spellingStatus(sheet, st, go);
       const n = sheet.set.questions.length;
       const answered = sheet.responses.filter(Boolean).length;
       if (sheet.completed) {
@@ -209,5 +215,20 @@ async function dayView(date) {
         go.textContent = answered ? "Keep going" : "Start";
       }
     }).catch((e) => { st.textContent = e.message; });
+  }
+}
+
+function spellingStatus(sheet, st, go) {
+  const n = sheet.set.words.length;
+  const started = sheet.attempts.some((a) => a && a.length);
+  if (sheet.completed) {
+    st.textContent = `Done. ${sheet.result.score} of ${sheet.result.total} right on the first try.`;
+    go.textContent = "Look back";
+  } else if (!sheet.editable) {
+    st.textContent = started ? "Not finished." : "Not done.";
+    go.textContent = "Look";
+  } else {
+    st.textContent = started ? "Started. Keep going." : `${n} words.`;
+    go.textContent = started ? "Keep going" : "Start";
   }
 }

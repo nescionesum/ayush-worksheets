@@ -1,8 +1,8 @@
 // Keeps the app shell on the phone so it opens instantly. Always tries the
 // network first, so an update pushed to the repo shows up on the next open.
 // API calls are never cached.
-const CACHE = "shell-v1";
-const SHELL = ["/", "/index.html", "/css/app.css", "/js/app.js", "/js/util.js", "/js/player.js", "/manifest.webmanifest", "/icons/icon-192.png"];
+const CACHE = "shell-v2";
+const SHELL = ["/", "/index.html", "/css/app.css", "/js/app.js", "/js/util.js", "/js/player.js", "/js/spelling.js", "/manifest.webmanifest", "/icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

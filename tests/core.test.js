@@ -71,3 +71,21 @@ test("english grading and no answers leak", () => {
   const m = stripQuestion("math", { accept: ["1"], traps: [], choiceTags: {}, answer: 1, why: "w", prompt: "p" });
   assert.deepEqual(Object.keys(m), ["prompt"]);
 });
+
+import { checkSpelling, buildSpellingResult, wordDone } from "../worker/src/spelling.js";
+
+test("spelling: misses come back, max 3 tries, score counts first tries", () => {
+  const set = { date: "2026-12-07", words: [{ word: "pattern" }, { word: "error" }] };
+  const prog = { attempts: [[], []] };
+  assert.equal(checkSpelling(set, prog, 1, "Pattern ").correct, true);
+  let r = checkSpelling(set, prog, 2, "eror");
+  assert.equal(r.correct, false); assert.equal(r.done, false);
+  r = checkSpelling(set, prog, 2, "errer");
+  assert.equal(r.done, false);
+  r = checkSpelling(set, prog, 2, "erorr");
+  assert.equal(r.done, true); assert.equal(r.tries, 3);
+  assert.equal(checkSpelling(set, prog, 2, "error").repeat, true);
+  assert.equal(wordDone("error", prog.attempts[1]), true);
+  const res = buildSpellingResult(set, prog, null, "2026-12-07", "x");
+  assert.equal(res.score, 1); assert.equal(res.total, 2); assert.equal(res.words[1].gotIt, false);
+});

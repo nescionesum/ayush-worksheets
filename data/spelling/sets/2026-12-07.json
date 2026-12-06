@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "unit": "Unit 3, Day 6",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "pattern", "sentence": "The rug has a pattern of stars and moons.", "kind": "new"},
+    {"word": "hunger", "sentence": "After karate, his hunger made him eat two bananas.", "kind": "new"},
+    {"word": "error", "sentence": "The program stopped because of one small error.", "kind": "new"},
+    {"word": "renumber", "sentence": "We had to renumber the pages after adding a new one.", "kind": "new"},
+    {"word": "silver", "sentence": "The rocket was painted bright silver.", "kind": "new"},
+    {"word": "servant", "sentence": "In the story, the king's servant carried the map.", "kind": "new"},
+    {"word": "effortless", "sentence": "The bike ride downhill felt effortless.", "kind": "new"},
+    {"word": "important", "sentence": "It is important to save your work often.", "kind": "new"},
+    {"word": "alarm", "sentence": "The alarm rang at six in the morning.", "kind": "new"},
+    {"word": "afford", "sentence": "Can we afford a new phone case this month?", "kind": "new"},
+    {"word": "disturb", "sentence": "Please do not disturb the dogs while they sleep.", "kind": "new"},
+    {"word": "explore", "sentence": "The rover will explore the surface of Mars.", "kind": "new"},
+    {"word": "reserve", "sentence": "We need to reserve a table for dinner.", "kind": "new"},
+    {"word": "centerpiece", "sentence": "A bowl of fruit was the centerpiece on the table.", "kind": "review"},
+    {"word": "modernize", "sentence": "The school wants to modernize its computer lab.", "kind": "review"},
+    {"word": "marketplace", "sentence": "The marketplace was full of fresh vegetables.", "kind": "review"},
+    {"word": "absorbed", "sentence": "The sponge absorbed all of the spilled water.", "kind": "review"},
+    {"word": "harvested", "sentence": "The farmers harvested the corn in the fall.", "kind": "review"},
+    {"word": "thirsty", "sentence": "He was thirsty after biking for an hour.", "kind": "review"},
+    {"word": "perfect", "sentence": "She played the piano song with perfect timing.", "kind": "review"}
+  ]
+}

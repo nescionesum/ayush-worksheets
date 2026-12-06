@@ -9,6 +9,7 @@ Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his 
 - `data/` all the real data, one JSON file per day:
   - `data/<subject>/sets/YYYY-MM-DD.json` written by the 5 AM scheduled tasks (the set, with answers).
   - `data/<subject>/results/YYYY-MM-DD.json` written by the Worker when he presses Finish. Same shape the old Claude pages wrote, plus `source: "app"` and `late: true|false`.
+  - `data/spelling/sets|results/` spelling sets `{date, unit, words:[{word, sentence, kind}]}` and results (see `worker/src/spelling.js`).
   - `data/<subject>/meta/*.json` difficulty levels (English) and skill tracking (Math), owned by the 5 AM tasks.
 - Half-finished worksheets live in Workers KV (`PROGRESS`) until Finish.
 - The weekly summary email (Sundays 7:52 PM ET) reads `data/` from this repo.
@@ -21,6 +22,7 @@ Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his 
 - Late days count the same as on-time days.
 - Only the first answer to each question counts. No redo after finishing.
 - Streak: each fully done day adds one; unfinished days in the open week do not break it yet; once the week closes, any unfinished day breaks it; days with no worksheet are skipped.
+- Spelling is a third activity, separate from the streak and day colours. The phone says word, sentence, word; he types it; feedback after each word. A missed word comes back at the end, at most 3 tries in all. Score = first-try correct. Words come from Kavya's list in the Todoist task "Ayush: spelling (Unit N)": that day's new words plus review of earlier words, weighted to past misses. After the list's last day, daily review of missed words until the next sheet.
 - Android only for now. iPad maybe later (the PWA already works in Safari).
 
 ## Commands

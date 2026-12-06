@@ -1,0 +1,208 @@
+// Spelling practice. The phone says the word, a sentence, then the word again.
+// Ayush types it and sees right away if it is right. A missed word comes back
+// at the end of the list, up to 3 tries in all. The score counts first tries.
+
+import { el, clear, api, prettyDate, canSpeak, stopSpeaking } from "./util.js";
+
+const MAX_TRIES = 3;
+const norm = (s) => String(s ?? "").trim().toLowerCase().replace(/\s+/g, " ").replace(/[’‘]/g, "'");
+
+function speakWord(w) {
+  if (!canSpeak) return;
+  const synth = window.speechSynthesis;
+  synth.cancel();
+  const parts = [w.word, w.sentence, w.word].filter(Boolean);
+  parts.forEach((t, i) => {
+    const u = new SpeechSynthesisUtterance(t);
+    u.lang = "en-US";
+    u.rate = i === 1 ? 0.95 : 0.8;
+    synth.speak(u);
+  });
+}
+
+export async function renderSpelling(root, date, opts) {
+  const sheet = await api(`sheet/spelling/${date}`);
+  const words = sheet.set.words;
+  const attempts = sheet.attempts.map((a) => (a ? a.slice() : []));
+  let result = sheet.result;
+  let busy = false;
+
+  const isRight = (i) => attempts[i].some((a) => norm(a) === norm(words[i].word));
+  const isDone = (i) => isRight(i) || attempts[i].length >= MAX_TRIES;
+  // Words still to do, in list order; a miss goes to the back.
+  let queue = words.map((_, i) => i).filter((i) => !isDone(i));
+
+  // ----- frame -----
+  clear(root);
+  const head = el("header", "top");
+  const tools = el("div", "toolrow");
+  const back = el("a", "backlink", "Back");
+  back.href = opts.backTo;
+  back.addEventListener("click", stopSpeaking);
+  tools.appendChild(back);
+  head.appendChild(tools);
+  const tr = el("div", "titlerow");
+  tr.appendChild(el("h1", null, "Spelling"));
+  tr.appendChild(el("span", "datestamp", prettyDate(date)));
+  head.appendChild(tr);
+  if (sheet.set.unit) head.appendChild(el("p", "note", sheet.set.unit));
+  const pips = el("div", "progress");
+  pips.setAttribute("aria-hidden", "true");
+  head.appendChild(pips);
+  root.appendChild(head);
+  const stage = el("div", "card");
+  root.appendChild(stage);
+
+  function drawPips(current) {
+    clear(pips);
+    words.forEach((w, i) => {
+      const p = el("div", "pip");
+      if (attempts[i].length) {
+        if (norm(attempts[i][0]) === norm(w.word)) p.className += " done-right";
+        else if (isRight(i)) p.className += " done-later";
+        else if (isDone(i)) p.className += " done-wrong";
+        else p.className += " retry";
+      }
+      if (i === current) p.className += " now";
+      pips.appendChild(p);
+    });
+  }
+
+  // ----- one word -----
+  function showWord() {
+    if (!queue.length) return finish();
+    const i = queue[0];
+    const w = words[i];
+    const tryNo = attempts[i].length + 1;
+    clear(stage);
+    drawPips(i);
+    const doneCount = words.filter((_, k) => isDone(k)).length;
+    stage.appendChild(el("span", "eyebrow", `Word ${doneCount + 1} of ${words.length}${tryNo > 1 ? ` · try ${tryNo} of ${MAX_TRIES}` : ""}${w.kind === "review" ? " · review" : ""}`));
+
+    const hear = el("button", "btn hear", "Hear the word");
+    hear.type = "button";
+    hear.addEventListener("click", () => speakWord(w));
+    stage.appendChild(hear);
+    if (!canSpeak) stage.appendChild(el("p", "error", "This phone cannot read words aloud. Ask a grown-up to read them."));
+
+    const entry = el("div", "entry");
+    const inp = document.createElement("input");
+    inp.type = "text";
+    inp.className = "spell";
+    inp.setAttribute("autocomplete", "off");
+    inp.setAttribute("autocorrect", "off");
+    inp.setAttribute("autocapitalize", "none");
+    inp.setAttribute("spellcheck", "false");
+    inp.setAttribute("aria-label", "Type the word");
+    entry.appendChild(inp);
+    stage.appendChild(entry);
+    const err = el("p", "error hidden");
+    stage.appendChild(err);
+
+    const row = el("div", "actions");
+    row.appendChild(el("span"));
+    const check = el("button", "btn", "Check");
+    check.type = "button";
+    check.disabled = true;
+    row.appendChild(check);
+    stage.appendChild(row);
+
+    inp.addEventListener("input", () => { check.disabled = busy || !inp.value.trim(); });
+    inp.addEventListener("keydown", (e) => { if (e.key === "Enter" && !check.disabled) { e.preventDefault(); check.click(); } });
+    check.addEventListener("click", async () => {
+      if (busy || !inp.value.trim()) return;
+      busy = true; check.disabled = true; check.textContent = "Checking";
+      try {
+        const r = await api(`check/spelling/${date}`, { n: i + 1, given: inp.value });
+        if (!r.repeat) attempts[i].push(inp.value.trim());
+        busy = false;
+        showVerdict(i, inp.value.trim(), r);
+      } catch (e) {
+        busy = false; check.textContent = "Check"; check.disabled = false;
+        err.textContent = e.message; err.classList.remove("hidden");
+      }
+    });
+    setTimeout(() => { inp.focus(); speakWord(w); }, 150);
+  }
+
+  function showVerdict(i, given, r) {
+    const w = words[i];
+    clear(stage);
+    drawPips(i);
+    const v = el("div", "verdict " + (r.correct ? "is-right" : "is-wrong"));
+    v.appendChild(el("b", null, r.correct ? "Correct." : "Not this time."));
+    if (!r.correct) {
+      v.appendChild(el("p", null, `You typed: ${given}`));
+      const sp = el("p", "spelled");
+      sp.appendChild(document.createTextNode("It is spelled: "));
+      sp.appendChild(el("strong", null, w.word));
+      v.appendChild(sp);
+      v.appendChild(el("p", null, r.done ? "Look at it closely. We will practice it again another day." : "Look at it closely. This word will come back at the end."));
+    }
+    stage.appendChild(v);
+    queue.shift();
+    if (!r.done) queue.push(i);
+    const row = el("div", "actions");
+    row.appendChild(el("span"));
+    const next = el("button", "btn", queue.length ? "Next word" : "Finish");
+    next.type = "button";
+    next.addEventListener("click", showWord);
+    row.appendChild(next);
+    stage.appendChild(row);
+    next.focus();
+  }
+
+  async function finish() {
+    if (!result) {
+      clear(stage);
+      stage.appendChild(el("p", "note", "Saving."));
+      try {
+        result = (await api(`finish/spelling/${date}`, {})).result;
+      } catch (e) {
+        clear(stage);
+        stage.appendChild(el("p", "error", e.message));
+        const b = el("button", "btn", "Try again");
+        b.addEventListener("click", finish);
+        stage.appendChild(b);
+        return;
+      }
+    }
+    showSummary();
+  }
+
+  function showSummary() {
+    clear(stage);
+    drawPips(-1);
+    if (result) {
+      stage.appendChild(el("span", "eyebrow", "Finished"));
+      const line = el("div", "scoreline");
+      line.appendChild(el("span", "bignum", `${result.score}/${result.total}`));
+      line.appendChild(el("span", "note", "right on the first try"));
+      stage.appendChild(line);
+    } else {
+      stage.appendChild(el("span", "eyebrow", "Closed"));
+      stage.appendChild(el("p", "note", "This one was not finished, and the week is over."));
+    }
+    const list = el("div", "skills");
+    words.forEach((w, i) => {
+      const row = el("div", "skillrow");
+      const left = el("div", "skillname");
+      left.appendChild(document.createTextNode(w.word));
+      if (w.kind === "review") { left.appendChild(document.createTextNode(" ")); left.appendChild(el("span", "chip", "review")); }
+      row.appendChild(left);
+      const a = attempts[i];
+      let status = "not done";
+      if (a.length) {
+        if (norm(a[0]) === norm(w.word)) status = "first try";
+        else if (isRight(i)) status = `got it on try ${a.findIndex((x) => norm(x) === norm(w.word)) + 1}`;
+        else status = `missed: ${a.join(", ")}`;
+      }
+      row.appendChild(el("div", "tally", status));
+      list.appendChild(row);
+    });
+    stage.appendChild(list);
+  }
+
+  if (result || !sheet.editable) showSummary();
+  else showWord();
+}

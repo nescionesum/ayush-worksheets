@@ -19,7 +19,7 @@ const demo = process.argv.includes("--demo");
 const dataDir = demo ? path.join(root, "dev/.demo") : path.join(root, "data");
 const port = Number(process.env.PORT || 8787);
 
-if (demo) buildDemo();
+if (demo) { buildDemo(); addDemoSpelling(); }
 
 function buildDemo() {
   fs.rmSync(dataDir, { recursive: true, force: true });
@@ -45,6 +45,10 @@ function buildDemo() {
       }
     }
   }
+}
+function addDemoSpelling() {
+  const src = path.join(root, "data/spelling/sets/2026-12-07.json");
+  if (fs.existsSync(src)) write("spelling", "sets", "2026-12-06", { ...JSON.parse(fs.readFileSync(src, "utf8")), date: "2026-12-06" });
 }
 function next(d) {
   const t = new Date(d + "T00:00:00Z");

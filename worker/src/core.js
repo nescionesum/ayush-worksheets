@@ -9,8 +9,11 @@
 
 import { todayET, isEditable, weekClosed, mondayOf, addDays, CUTOFF_HOUR, CUTOFF_MINUTE } from "./time.js";
 import { grade, reveal, stripQuestion, buildResult } from "./grade.js";
+import { checkSpelling, buildSpellingResult, wordDone } from "./spelling.js";
 
+// English and Math decide the day colour and the streak. Spelling is separate.
 export const SUBJECTS = ["english", "math"];
+export const ALL_SUBJECTS = ["english", "math", "spelling"];
 const HISTORY_WEEKS = 26;
 
 class HttpError extends Error {
@@ -64,7 +67,7 @@ export function computeStreak(days, now) {
 async function buildStatus(store, now) {
   const today = todayET(now);
   const lists = {};
-  for (const s of SUBJECTS) {
+  for (const s of ALL_SUBJECTS) {
     const [sets, results] = await Promise.all([store.listDates(s, "sets"), store.listDates(s, "results")]);
     lists[s] = { sets: new Set(sets), results: new Set(results) };
   }
@@ -78,7 +81,7 @@ async function buildStatus(store, now) {
   for (let d = start; d <= end; d = addDays(d, 1)) {
     if (d > today) { days.push({ date: d, state: "future" }); continue; }
     const offered = {}, done = {};
-    for (const s of SUBJECTS) {
+    for (const s of ALL_SUBJECTS) {
       offered[s] = lists[s].sets.has(d);
       done[s] = lists[s].results.has(d);
     }
@@ -104,6 +107,7 @@ async function loadSet(store, subject, date) {
 }
 
 async function getSheet(store, subject, date, now) {
+  if (subject === "spelling") return getSpelling(store, date, now);
   const set = await loadSet(store, subject, date);
   const result = await store.getJson(subject, "results", date);
   const key = `${subject}:${date}`;
@@ -139,6 +143,14 @@ async function check(store, subject, date, body, now) {
   if (!isEditable(date, now)) throw new HttpError(409, "This day is closed.");
   if (await store.getJson(subject, "results", date)) throw new HttpError(409, "Already finished.");
   const set = await loadSet(store, subject, date);
+  if (subject === "spelling") {
+    const key = `spelling:${date}`;
+    const progress = (await store.progressGet(key)) || { attempts: set.words.map(() => []) };
+    const r = checkSpelling(set, progress, body.n, body.given);
+    if (r.error) throw new HttpError(400, r.error);
+    if (!r.repeat) await store.progressPut(key, progress);
+    return r;
+  }
   const i = Number(body.n) - 1;
   const q = set.questions[i];
   if (!q) throw new HttpError(400, "No such question.");
@@ -160,12 +172,32 @@ async function finish(store, subject, date, body, now) {
   const set = await loadSet(store, subject, date);
   const key = `${subject}:${date}`;
   const progress = await store.progressGet(key);
+  const felt0 = ["hard", "right", "easy"].includes(body.felt) ? body.felt : null;
+  if (subject === "spelling") {
+    if (!progress || set.words.some((w, i) => !wordDone(w.word, progress.attempts[i]))) throw new HttpError(400, "Finish every word first.");
+    const result = buildSpellingResult(set, progress, felt0, todayET(now), now.toISOString());
+    await store.putJson(subject, "results", date, result);
+    await store.progressDel(key);
+    return { result };
+  }
   if (!progress || progress.responses.some((r) => !r)) throw new HttpError(400, "Answer every question first.");
   const felt = ["hard", "right", "easy"].includes(body.felt) ? body.felt : null;
   const result = buildResult(subject, set, progress.responses, felt, todayET(now), now.toISOString());
   await store.putJson(subject, "results", date, result);
   await store.progressDel(key);
   return { result };
+}
+
+async function getSpelling(store, date, now) {
+  const set = await loadSet(store, "spelling", date);
+  const result = await store.getJson("spelling", "results", date);
+  const progress = result ? null : await store.progressGet(`spelling:${date}`);
+  const attempts = result ? result.words.map((w) => w.attempts) : (progress ? progress.attempts : set.words.map(() => []));
+  return {
+    subject: "spelling", date, editable: !result && isEditable(date, now), completed: !!result,
+    set, attempts,
+    result: result ? { score: result.score, total: result.total, felt: result.felt } : null,
+  };
 }
 
 // ---------- router ----------
@@ -178,7 +210,7 @@ export async function handleApi(request, store, now = new Date()) {
       return json(await buildStatus(store, now));
     }
     const [action, subject, date] = parts;
-    if (!SUBJECTS.includes(subject) || !isDate(date)) throw new HttpError(404, "Not found.");
+    if (!ALL_SUBJECTS.includes(subject) || !isDate(date)) throw new HttpError(404, "Not found.");
     if (request.method === "GET" && action === "sheet") return json(await getSheet(store, subject, date, now));
     if (request.method === "POST" && action === "check") return json(await check(store, subject, date, await request.json(), now));
     if (request.method === "POST" && action === "finish") return json(await finish(store, subject, date, await request.json(), now));

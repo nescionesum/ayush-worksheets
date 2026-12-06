@@ -27,6 +27,7 @@
 }
 body[data-subject="english"] { --accent: #0f6e6a; }
 body[data-subject="math"] { --accent: #2f5fb3; --paper: #f4f5f0; --rule: #dcdfd6; }
+body[data-subject="spelling"] { --accent: #b4532a; }
 
 @media (prefers-color-scheme: dark) {
   :root {
@@ -39,6 +40,7 @@ body[data-subject="math"] { --accent: #2f5fb3; --paper: #f4f5f0; --rule: #dcdfd6
   }
   body[data-subject="english"] { --accent: #4fc0b4; }
   body[data-subject="math"] { --accent: #7fa8f0; --paper: #121a21; --rule: #2d3a45; }
+  body[data-subject="spelling"] { --accent: #f0a37a; }
 }
 
 * { box-sizing: border-box; }
@@ -221,3 +223,10 @@ details.passage p { margin-top: 10px; }
 .chip { font-size: 0.78rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--leap); color: var(--leap); background: var(--leap-bg); }
 
 .setup input { font: inherit; font-size: 1.1rem; padding: 10px 14px; border-radius: 11px; border: 1.5px solid var(--rule); background: var(--card); color: var(--ink); width: 100%; }
+
+/* ---------- spelling ---------- */
+.btn.hear { align-self: flex-start; font-size: 1.1rem; padding: 14px 26px; }
+.entry input.spell { width: 100%; font-family: var(--font-ui); font-size: 1.6rem; letter-spacing: 0.04em; }
+.pip.done-later { background: #d9a400; }
+.pip.retry { background: transparent; border: 1.5px dashed var(--wrong); height: 8px; }
+.spelled strong { font-size: 1.5rem; letter-spacing: 0.06em; }
