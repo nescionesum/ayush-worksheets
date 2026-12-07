@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-07",
+  "domain": "history",
+  "level": 5.1,
+  "passage": "Before the 1450s, a book in Europe was copied by hand. A scribe bent over a desk for months, and a single mistake meant scraping the ink off the page. Johannes Gutenberg, a goldsmith in the German city of Mainz, had a different idea. Instead of carving a whole page out of wood, he cast each letter separately in metal. The letters could be lined up into words, locked into a frame, inked, and pressed onto paper with a screw press of the kind used to squeeze grapes. When the page was finished, the letters came apart and waited for the next one. Twenty years after his Bible appeared, presses were running in dozens of cities, and books cost a fraction of what a scribe had charged.",
+  "passageTitle": "The Letters That Came Apart",
+  "questions": [
+    {
+      "answer": 0,
+      "choices": [
+        "careful",
+        "scribe",
+        "copied",
+        "page"
+      ],
+      "italic": "The careful scribe copied one page every day.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "An adjective is a word that describes a noun. Which word in the sentence below is an adjective?",
+      "skill": "grammar",
+      "why": "The word careful tells you what the scribe was like, and a word that describes a noun that way is an adjective."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The frame held the letters and the ink, covered them evenly.",
+        "The frame held the letters, and the ink covered them evenly.",
+        "The frame, held the letters and the ink covered them evenly.",
+        "The frame held the letters and the ink covered them evenly."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "Which sentence puts the comma in the right place when two complete thoughts are joined by the word and?",
+      "skill": "punctuation",
+      "why": "Each half of that sentence could stand alone, so the comma belongs right before the joining word and, just after the word letters."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "book",
+        "hand",
+        "slow",
+        "copy"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "A manuscript is a book written out by hand, and washing dishes manually means washing them with your own hands. What does the Latin root manu mean?",
+      "skill": "vocabulary",
+      "why": "The root manu means hand, which is why a manuscript is a book someone wrote by hand and why doing a job manually means doing it with your hands."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The scribe's pens sat in a clay cup.",
+        "The scribes pens sat in a clay cup.",
+        "The scribes' pens sat in a clay cup.",
+        "The scribes's pens sat in a clay cup."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 4,
+      "prompt": "A workshop had six scribes. Which sentence shows that the pens belonged to all of them?",
+      "skill": "possession",
+      "why": "The word scribes already means more than one scribe, so you leave the s alone and add just an apostrophe after it to show the pens belong to all of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The printer have a new frame, and the workers has fresh paper.",
+        "The printer has a new frame, and the workers has fresh paper.",
+        "The printer have a new frame, and the workers have fresh paper.",
+        "The printer has a new frame, and the workers have fresh paper."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Which sentence uses has and have correctly?",
+      "skill": "grammar",
+      "why": "The word has goes with one printer and the word have goes with more than one worker, so the correct sentence uses has for the printer and have for the workers."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "child's",
+        "childrens",
+        "children's",
+        "childrens'"
+      ],
+      "italic": "The ____ names were carved into the long wooden bench.",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Many children shared the same bench. Which word belongs in the blank below?",
+      "skill": "possession",
+      "why": "Children already means more than one child and it does not end in s, so you add an apostrophe and then an s to show the names belong to all of them."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The shop needed: paper, ink, and metal letters.",
+        "The shop needed three things: paper, ink, and metal letters.",
+        "The shop needed three things, paper: ink and metal letters.",
+        "The shop: needed three things, paper, ink, and metal letters."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "Which sentence uses a colon correctly to introduce a list?",
+      "skill": "punctuation",
+      "why": "A colon comes after a complete thought that tells you a list is coming, so it belongs right after the words three things."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "He pressed wet paper against a flat stone.",
+        "He paid scribes to copy each page faster.",
+        "He cast every letter separately in metal so the letters could be lined up into words.",
+        "He carved the whole page out of metal instead of wood."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what did Gutenberg do instead of carving a whole page out of wood?",
+      "skill": "comprehension",
+      "why": "The passage says he cast each letter on its own in metal, so the loose letters could be lined up into any words he needed."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "When a page was finished the letters came apart, so they were free to be lined up again.",
+        "The letters were made of soft wood that could be carved a second time.",
+        "A scribe copied the letters by hand onto the next page.",
+        "The screw press melted the letters back together after every page."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why could the same metal letters be used again for a new page?",
+      "skill": "comprehension",
+      "why": "Nothing was carved in one solid piece, so the passage says the letters came apart when a page was done and waited to be lined up for the next one."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Paper was cheaper in Mainz than anywhere else in Europe.",
+        "Printed books were much shorter than the books scribes copied.",
+        "Scribes stopped working as soon as the first press was built.",
+        "One set of metal letters could print page after page quickly, so a book no longer took months of one person's work."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a scribe bent over a desk for months to copy one book. Which choice best explains why printed books cost far less than copied ones?",
+      "skill": "comprehension",
+      "why": "A set of metal letters could print page after page, so a book no longer needed months of one person writing it out, and that is why the printed copies cost so much less."
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-07",
+  "leap": [
+    "6-1",
+    "6-2"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "7,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Ayush's Linux laptop has 8,612 photos. He moves 2,489 of them to a backup drive. Estimate how many photos are left on the laptop by rounding each number to the nearest thousand, then subtracting.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "found the exact difference instead of estimating",
+          "value": "6,123"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "6,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "6,100"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "11,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "photos",
+      "why": "8,612 rounds up to 9,000 because it has 6 hundreds. 2,489 rounds down to 2,000 because it has 4 hundreds. Nine thousand minus two thousand is about 7,000 photos."
+    },
+    {
+      "accept": [
+        "38"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "In Ayush's space game, level 1 gives 3 stars. The rule is add 7 stars for each new level. How many stars does level 6 give?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "45"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "31"
+        },
+        {
+          "tag": "multiplied the rule by the term number",
+          "value": "42"
+        }
+      ],
+      "type": "numeric",
+      "unit": "stars",
+      "why": "Start at 3 and add 7 each time: 3, 10, 17, 24, 31, 38. Level 6 gives 38 stars."
+    },
+    {
+      "accept": [
+        "700,063"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Write seven hundred thousand, sixty-three using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a zero placeholder",
+          "value": "763"
+        },
+        {
+          "tag": "left out a zero placeholder",
+          "value": "70,063"
+        },
+        {
+          "tag": "put digits in the wrong place",
+          "value": "700,630"
+        }
+      ],
+      "type": "numeric",
+      "why": "Seven hundred thousand is 700 in the thousands period. Sixty-three needs a zero in the hundreds place, so the last three digits are 0, 6 and 3. The number is 700,063."
+    },
+    {
+      "accept": [
+        "4,435"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Add: 2,998 + 1,437. Hint: 2,998 is 2 less than 3,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "4,437"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "4,439"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "3,325"
+        }
+      ],
+      "type": "numeric",
+      "why": "Three thousand plus 1,437 is 4,437. But 3,000 is 2 more than 2,998, so take 2 away. The sum is 4,435."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "multiplied only one part",
+        "1": "treated the tens digit as ones",
+        "2": "multiplied the partial products instead of adding"
+      },
+      "choices": [
+        "6 × 50 + 8",
+        "6 × 5 + 6 × 8",
+        "6 × 50 × 6 × 8",
+        "6 × 50 + 6 × 8"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's coding club needs 6 × 58 cables. He breaks 58 into 50 and 8. Which way gives the right answer?",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "coding",
+      "type": "mc",
+      "why": "Both parts of 58 must be multiplied by 6, and then the two answers are added. Six times 50 is 300 and six times 8 is 48, so the total is 348. That is six times fifty plus six times eight."
+    },
+    {
+      "accept": [
+        "38"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush has 35 stickers in his piano book. His teacher gives him 12 more. Then he gives 9 stickers to his friend. How many stickers does Ayush have now?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "47"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "56"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "14"
+        }
+      ],
+      "type": "numeric",
+      "unit": "stickers",
+      "why": "First add the new stickers: 35 plus 12 is 47. Then take away the 9 he gave away: 47 minus 9 is 38 stickers."
+    },
+    {
+      "accept": [
+        "6"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A tall tree is 30 feet high. That is 5 times as tall as a small tree. How tall is the small tree?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "150"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "25"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "35"
+        }
+      ],
+      "type": "numeric",
+      "unit": "feet",
+      "why": "The tall tree is 5 times as tall, so split 30 into 5 equal parts. Thirty divided by 5 is 6, so the small tree is 6 feet tall."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "thought even numbers are always composite",
+        "1": "thought 1 is composite",
+        "3": "thought two-digit numbers are always composite"
+      },
+      "choices": [
+        "2",
+        "1",
+        "27",
+        "19"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Which of these numbers is composite?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "A composite number has more than two factors. Twenty-seven is 3 times 9, so it has the factors 1, 3, 9 and 27, which makes it composite. Two and 19 are prime, and 1 is neither prime nor composite."
+    },
+    {
+      "accept": [
+        "21,000"
+      ],
+      "example": "To find 5 times 2,000, first do the basic fact 5 times 2, which is 10. Then write the three zeros from 2,000 after the 10. So 5 times 2,000 is 10,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A bike race series hands out 3,000 water bottles at each race. There are 7 races. How many water bottles are handed out in all?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "2,100"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "210,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "3,007"
+        }
+      ],
+      "type": "numeric",
+      "unit": "bottles",
+      "why": "First do the basic fact: 7 times 3 is 21. Then write the three zeros from 3,000 after the 21. That makes 21,000 water bottles."
+    },
+    {
+      "accept": [
+        "2,800"
+      ],
+      "example": "To estimate 4 times 612, round 612 to 600. Four times 6 is 24, so four times 600 is 2,400. The estimate is 2,400.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Dad's Android phone uses 389 megabytes of data each day. Estimate how much data it uses in 7 days by rounding 389 to the nearest hundred, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "2,723"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "2,100"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "280"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "2,730"
+        }
+      ],
+      "type": "numeric",
+      "unit": "megabytes",
+      "why": "389 rounds up to 400 because it has 8 tens. Seven times 4 is 28, so seven times 400 is 2,800. The phone uses about 2,800 megabytes."
+    }
+  ]
+}
