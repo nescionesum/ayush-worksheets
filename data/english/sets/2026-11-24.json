@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-24",
+  "domain": "science",
+  "level": 4.9,
+  "passage": "When a honeybee finds a patch of flowers, she does not lead the hive there. She goes home and dances. On the dark wall of the comb, she runs in a straight line, shaking her body from side to side, then loops back and repeats the pattern. The other bees crowd around and read it with their feet and antennas. The length of the straight run tells them how far to fly. A longer waggle means a longer trip. The angle of the run tells them which way to go, measured against the position of the sun. If she runs straight up the comb, the flowers lie toward the sun. Bees that watch the dance can then fly out and find the patch without ever having seen it.",
+  "passageTitle": "The Dance That Gives Directions",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "The scout bee danced, then flew back out, and her trip was longer then the last one.",
+        "The scout bee danced, then flew back out, and her trip was longer than the last one.",
+        "The scout bee danced, than flew back out, and her trip was longer then the last one.",
+        "The scout bee danced, than flew back out, and her trip was longer than the last one."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Which sentence uses then and than correctly?",
+      "skill": "grammar",
+      "why": "Then tells when something happened and than compares two things, so the bee danced and then flew out, and her trip was longer than the last one."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The bees' honey filled every cell of the comb.",
+        "The bee's honey filled every cell of the comb.",
+        "The bees honey filled every cell of the comb.",
+        "The bees honey's filled every cell of the comb."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "Which sentence shows the honey belonging to all of the bees?",
+      "skill": "possession",
+      "why": "Bees is already a plural word ending in s, so the apostrophe goes right after that s to show the honey belongs to all of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "to carry",
+        "to speak",
+        "to measure",
+        "to look or watch"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "A spectator watches a game, and to inspect something is to look at it closely. What does the Latin root spect mean?",
+      "skill": "vocabulary",
+      "why": "A spectator looks at a game, and someone who inspects a bike looks it over closely, so the root spect means to look or watch."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The gardeners' rakes leaned against the fence.",
+        "The farmer's truck rattled down the lane.",
+        "Three bee's landed on the purple clover.",
+        "The children's boots sat by the door."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 4,
+      "prompt": "One of these sentences has an apostrophe that does not belong. Which sentence is it?",
+      "skill": "possession",
+      "why": "The sentence about the clover is only counting bees, and nothing belongs to them, so it should say three bees with no apostrophe at all."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Every worker bee cleans their own cell before resting.",
+        "Every worker bee cleans its own cell before resting.",
+        "Every worker bee cleans their cells before resting.",
+        "Every worker bee cleans them own cell before resting."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Which sentence uses a pronoun that matches the noun it stands for?",
+      "skill": "grammar",
+      "why": "Every worker bee names one single bee, so the pronoun standing in for it has to be single too, and that pronoun is its."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the oxen's heavy yokes",
+        "the oxens' heavy yokes",
+        "the ox's heavy yokes",
+        "the oxen heavy yokes"
+      ],
+      "italic": "the heavy yokes of all the oxen",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Which phrase means the same thing as the words below?",
+      "skill": "possession",
+      "why": "Oxen is already the plural of ox and it does not end in s, so you add an apostrophe and an s to get the oxen's heavy yokes."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Our class read a poem called The Dance of the Bees.",
+        "Our class read a poem called 'The Dance of the Bees.'",
+        "Our class read a poem called \"The Dance of the Bees\".",
+        "Our class read a poem called \"The Dance of the Bees.\""
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "Which sentence punctuates the title of a short poem correctly?",
+      "skill": "punctuation",
+      "why": "The title of a short poem goes inside double quotation marks, and the period that ends the sentence goes inside the closing mark too."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "How many flowers are growing in the patch",
+        "How long the scout bee has lived in the hive",
+        "How far they need to fly to reach the flowers",
+        "Which bee found the flowers first"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what does the length of the straight run in the dance tell the other bees?",
+      "skill": "comprehension",
+      "why": "The passage says the length of the straight run tells the other bees how far to fly, and a longer waggle means a longer trip."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "They feel the dance with their feet and antennas.",
+        "They listen to the sound of her wings.",
+        "They watch her from outside the hive.",
+        "They follow her out to the flowers right away."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "How do the bees crowded around the dancer take in what she is telling them?",
+      "skill": "comprehension",
+      "why": "The wall of the comb is dark, so the passage says the other bees read the dance with their feet and antennas instead of seeing it."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The dance only works on sunny days close to the hive.",
+        "The dance is a game the bees play after work is done.",
+        "The dance tells the bees how much honey they should make.",
+        "The dance carries enough information for a bee to fly the trip on its own."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says bees that watch the dance can find the patch without ever having seen it. What does that detail suggest about the dance?",
+      "skill": "comprehension",
+      "why": "A bee that has never seen those flowers still finds them, so the dance must pass along both the distance and the direction she needs to make the trip alone."
+    }
+  ]
+}

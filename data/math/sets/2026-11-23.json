@@ -1,0 +1,280 @@
+{
+  "date": "2026-11-23",
+  "leap": [
+    "6-3",
+    "6-4"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "90,708"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Write ninety thousand, seven hundred eight using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a zero placeholder",
+          "value": "9,708"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "900,708"
+        },
+        {
+          "tag": "put a digit in the wrong place",
+          "value": "90,780"
+        }
+      ],
+      "type": "numeric",
+      "why": "Ninety thousand goes in the thousands part as 90. Seven hundred eight is 7 hundreds, 0 tens and 8 ones, so the last part is 708. Together that makes 90,708."
+    },
+    {
+      "accept": [
+        "900"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Ayush biked 389 meters before lunch and 512 meters after lunch. Estimate how far he biked in all by rounding each number to the nearest hundred, then adding.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "found the exact sum instead of estimating",
+          "value": "901"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "800"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "1,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "389 rounds up to 400 because it has 8 tens. 512 rounds down to 500. Then 400 plus 500 is about 900 meters."
+    },
+    {
+      "accept": [
+        "405"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Subtract using a strategy: 801 − 396. Hint: 396 is 4 less than 400.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "397"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "401"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "595"
+        }
+      ],
+      "type": "numeric",
+      "why": "First take away 400 to get 401. You took away 4 too many, so add 4 back. 401 plus 4 is 405."
+    },
+    {
+      "accept": [
+        "201"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's karate school had 186 students. This fall, 42 new students joined and 27 students left. How many students does the school have now?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "228"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "255"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "117"
+        }
+      ],
+      "type": "numeric",
+      "unit": "students",
+      "why": "First add the new students: 186 plus 42 is 228. Then take away the 27 who left: 228 minus 27 is 201 students."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "listed factors instead of multiples",
+        "1": "counted by ones instead of skip counting",
+        "3": "forgot the number itself is a multiple"
+      },
+      "choices": [
+        "1, 7",
+        "7, 8, 9, 10",
+        "7, 14, 21, 28",
+        "14, 21, 28, 35"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Which list shows the first four multiples of 7?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "type": "mc",
+      "why": "Multiples of 7 are what you get when you skip count by 7. Seven, fourteen, twenty-one, twenty-eight are the first four. Seven times one is seven, so seven itself counts too."
+    },
+    {
+      "accept": [
+        "35"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A space probe sends photos back to Earth: 5 photos on day 1, 10 on day 2, 15 on day 3, and 20 on day 4. If the pattern keeps going, how many photos will it send on day 7?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "found the next number instead of the one asked",
+          "value": "25"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "40"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "30"
+        }
+      ],
+      "type": "numeric",
+      "unit": "photos",
+      "why": "The pattern adds 5 each day. Day 5 is 25, day 6 is 30, and day 7 is 35 photos."
+    },
+    {
+      "accept": [
+        "23"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush's Linux script prints a list of numbers. The first number is 3, and each new number is 4 more than the one before. What is the 6th number in the list?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "27"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "19"
+        },
+        {
+          "tag": "multiplied the rule by the term number",
+          "value": "24"
+        }
+      ],
+      "type": "numeric",
+      "why": "Start at 3 and keep adding 4: 3, 7, 11, 15, 19, 23. The 6th number is 23."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "looked only at the first number",
+        "2": "thought adding a number makes its multiples",
+        "3": "missed the change in the ones digit"
+      },
+      "choices": [
+        "The numbers switch between even and odd.",
+        "Every number is even.",
+        "Every number is a multiple of 5.",
+        "Every number ends in 6."
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Look at the pattern 6, 11, 16, 21, 26. The rule is add 5. What feature does this pattern show?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "plain",
+      "type": "mc",
+      "why": "Adding 5, which is odd, flips a number from even to odd or odd to even. So 6 is even, 11 is odd, 16 is even, and it keeps switching."
+    },
+    {
+      "accept": [
+        "91"
+      ],
+      "example": "To find 6 times 14, break 14 into 10 and 4. Six times ten is 60, and six times four is 24. Add them: 60 plus 24 is 84.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Dad's Android phone takes 13 photos each day on vacation. The vacation lasts 7 days. Break 13 into 10 and 3 to find how many photos the phone takes in all.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "android",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "70"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "73"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "20"
+        },
+        {
+          "tag": "only multiplied the ones",
+          "value": "21"
+        }
+      ],
+      "type": "numeric",
+      "unit": "photos",
+      "why": "Seven times ten is 70, and seven times three is 21. Add the two parts: 70 plus 21 is 91 photos."
+    },
+    {
+      "accept": [
+        "348"
+      ],
+      "example": "To find 47 times 3, multiply the ones first: 3 times 7 is 21, so write 1 and carry 2 tens. Then 3 times 4 tens is 12 tens, plus 2 makes 14 tens. The answer is 141.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Multiply: 58 × 6",
+      "skill": "6-4",
+      "skillTitle": "Multiply 2-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "308"
+        },
+        {
+          "tag": "wrote both partial products side by side",
+          "value": "3,048"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "64"
+        }
+      ],
+      "type": "numeric",
+      "why": "Six times 8 is 48, so write 8 and carry 4 tens. Six times 5 tens is 30 tens, plus the 4 carried makes 34 tens. The answer is 348."
+    }
+  ]
+}

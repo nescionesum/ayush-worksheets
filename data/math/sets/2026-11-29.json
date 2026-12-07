@@ -1,0 +1,290 @@
+{
+  "date": "2026-11-29",
+  "leap": [
+    "6-5",
+    "6-6"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "407,032"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Write four hundred seven thousand, thirty-two using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a zero placeholder",
+          "value": "47,032"
+        },
+        {
+          "tag": "put digits in the wrong place",
+          "value": "407,320"
+        },
+        {
+          "tag": "put a digit in the wrong place",
+          "value": "470,032"
+        }
+      ],
+      "type": "numeric",
+      "why": "Four hundred seven thousand is 407 in the thousands period. Thirty-two needs a zero in the hundreds place, so the last three digits are 0, 3 and 2. The number is 407,032."
+    },
+    {
+      "accept": [
+        "5,000"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A bike trail is 6,812 meters long. Ayush has already ridden 2,375 meters. Estimate how many meters are left by rounding each number to the nearest thousand, then subtracting.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "found the exact answer instead of estimating",
+          "value": "4,437"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "4,000"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "9,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "6,812 rounds to 7,000 and 2,375 rounds to 2,000. Seven thousand minus two thousand is 5,000, so about 5,000 meters are left."
+    },
+    {
+      "accept": [
+        "834"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Add: 476 + 358",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "724"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "824"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "734"
+        }
+      ],
+      "type": "numeric",
+      "why": "Ones: 6 plus 8 is 14, so write 4 and regroup 1 ten. Tens: 7 plus 5 plus 1 is 13, so write 3 and regroup 1 hundred. Hundreds: 4 plus 3 plus 1 is 8. The sum is 834."
+    },
+    {
+      "accept": [
+        "28"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's piano teacher gave him 4 new songs in September. In October she gave him 7 times as many songs. How many new songs did he get in October?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "11"
+        },
+        {
+          "tag": "found the total for both people",
+          "value": "32"
+        },
+        {
+          "tag": "subtracted instead of multiplying",
+          "value": "3"
+        }
+      ],
+      "type": "numeric",
+      "unit": "songs",
+      "why": "Seven times as many means 7 groups of 4. Seven times four is 28, so he got 28 new songs in October."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "chose a number with the same last digit",
+        "1": "listed factors instead of multiples",
+        "3": "looked only at the first number"
+      },
+      "choices": [
+        "27",
+        "1",
+        "49",
+        "74"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Which number is a multiple of 7?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "type": "mc",
+      "why": "A multiple of 7 is what you get when you multiply 7 by a counting number. Seven times seven is 49, so 49 is a multiple of 7. Twenty-seven ends in 7 but is not in the 7s count."
+    },
+    {
+      "accept": [
+        "27"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Dad's Android phone fills up with new photos in a pattern: 3, 7, 11, 15. If the pattern keeps going the same way, what is the 7th number?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "found the next number instead of the one asked",
+          "value": "19"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "31"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "23"
+        },
+        {
+          "tag": "multiplied the rule by the term number",
+          "value": "28"
+        }
+      ],
+      "type": "numeric",
+      "why": "The rule is add 4. Keep going after 15: 19, 23, then 27. The 7th number is 27."
+    },
+    {
+      "accept": [
+        "63"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A Mars rover's battery starts at 95 percent. The rule is subtract 8 each hour. What is the 5th number in the pattern?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "55"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "71"
+        },
+        {
+          "tag": "used the wrong operation",
+          "value": "127"
+        }
+      ],
+      "type": "numeric",
+      "unit": "percent",
+      "why": "Start at 95 and take away 8 each time: 95, 87, 79, 71, 63. The 5th number is 63."
+    },
+    {
+      "accept": [
+        "28,000"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Estimate 4 × 6,814. First round 6,814 to the nearest thousand, then multiply.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "27,256"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "24,000"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "2,800"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "27,200"
+        }
+      ],
+      "type": "numeric",
+      "why": "6,814 rounds to 7,000. Four times seven is 28, so four times seven thousand is 28,000. The estimate is 28,000."
+    },
+    {
+      "accept": [
+        "5,060"
+      ],
+      "example": "To find 3 times 2,314, multiply each place. Three times 2,000 is 6,000, three times 300 is 900, three times 10 is 30, and three times 4 is 12. Add them: 6,000 plus 900 plus 30 plus 12 is 6,942.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Ayush codes his robot to take 1,265 steps on each run. The robot does 4 runs. How many steps does it take in all?",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "4,840"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "1,269"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "4,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "steps",
+      "why": "Multiply each place by 4. Four times 1,000 is 4,000, four times 200 is 800, four times 60 is 240, and four times 5 is 20. Add them: 4,000 plus 800 plus 240 plus 20 is 5,060 steps."
+    },
+    {
+      "accept": [
+        "1,800"
+      ],
+      "example": "To find 70 times 20, first do the basic fact 7 times 2, which is 14. Seventy has one zero and twenty has one zero, so write two zeros after 14. The answer is 1,400.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A karate tournament hall has 60 rows of seats. Each row has 30 seats. How many seats are in the hall?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "180"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "18,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "90"
+        }
+      ],
+      "type": "numeric",
+      "unit": "seats",
+      "why": "First do the basic fact: 6 times 3 is 18. Each factor has one zero, so write two zeros after 18. The hall has 1,800 seats."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-29",
+  "domain": "technology",
+  "level": 4.9,
+  "passage": "A phone screen does more than show pictures. Under the glass lies a grid of thin wires, far too fine to see, and a small electric charge runs through them. Your body carries a charge of its own, so the moment your finger lands on the glass it pulls a little of that charge away. The phone cannot feel pressure the way your skin can. What it notices is the dip in charge, and it notices which crossing wires lost the most. Those wires give the phone a row and a column, and that pair names the spot you touched. It is also why a gloved finger often does nothing. Wool does not let the charge pass, so the grid reads no change at all.",
+  "passageTitle": "How a Touchscreen Knows Your Finger",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "clerk",
+        "handed",
+        "her",
+        "receipt"
+      ],
+      "italic": "The clerk handed her a paper receipt.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Which word in this sentence is a pronoun?",
+      "skill": "grammar",
+      "why": "The word her stands in place of a person's name, so her is the pronoun."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "teachers'",
+        "teacher's",
+        "teachers",
+        "teachers's"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "Which word shows that the desks belong to more than one teacher?",
+      "skill": "possession",
+      "why": "Start with the plural word teachers, then add just an apostrophe at the end to show the desks belong to all of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Dear Aunt Mae",
+        "Dear, Aunt Mae",
+        "Dear Aunt Mae.",
+        "Dear Aunt Mae,"
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "Which line is written correctly at the top of a friendly letter?",
+      "skill": "punctuation",
+      "why": "A friendly letter opens with the word Dear, then the person's name, then a comma, so Dear Aunt Mae with a comma after it is right."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "to hear",
+        "to see",
+        "to move",
+        "to count"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "A video shows moving pictures, and anything visible can be noticed with your eyes. What does the Latin root vid or vis mean?",
+      "skill": "vocabulary",
+      "why": "You watch a video and you can look at whatever is visible, so the root vid or vis means to see."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the wolves' dens",
+        "the wolve's dens",
+        "the wolves dens",
+        "the wolf's dens"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "The plural of wolf is wolves. Which group of words names the dens of more than one wolf?",
+      "skill": "possession",
+      "why": "Wolves is already the plural word, so adding only an apostrophe at the end shows the dens belong to more than one wolf."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "He presses the button and the screen lit up.",
+        "He pressed the button and the screen lights up.",
+        "He pressed the button and the screen lit up.",
+        "He will press the button and the screen lit up."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 6,
+      "prompt": "In one of these sentences both verbs tell about the past. Which sentence is it?",
+      "skill": "grammar",
+      "why": "Pressed and lit both tell about something that already happened, so that sentence stays in the past the whole way through."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "ten",
+        "many",
+        "thousand",
+        "hundred"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A century is one hundred years, and a centipede looks like it has a hundred legs. What does the root cent mean?",
+      "skill": "vocabulary",
+      "why": "A century counts a hundred years and a centipede seems to have a hundred legs, so the root cent means hundred."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "A sheet of soft rubber that senses pressure",
+        "A grid of thin wires with a small electric charge running through them",
+        "A row of tiny cameras that watch your finger",
+        "A warm layer that reacts to the heat of your skin"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what lies under the glass of the screen?",
+      "skill": "comprehension",
+      "why": "The passage says a grid of thin wires sits under the glass with a small electric charge running through it."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "It finds which crossing wires lost the most charge and uses that row and column",
+        "It measures how hard your finger presses on the glass",
+        "It compares your touch with a picture it took earlier",
+        "It waits for your finger to move and follows the trail"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "How does the phone work out the exact spot your finger touched?",
+      "skill": "comprehension",
+      "why": "The crossing wires that lose the most charge give the phone a row and a column, and that pair names the spot."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The glove makes the finger too wide for the wires to notice",
+        "The glove keeps the finger too warm for the screen to read",
+        "Wool does not let the charge pass, so no wires lose charge and the grid reads no change",
+        "The glove presses too lightly for the screen to feel it"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a gloved finger often does nothing. Which choice best explains why?",
+      "skill": "comprehension",
+      "why": "Wool will not let the charge move out of your finger, so no wires lose any charge and the grid reads no change at all."
+    }
+  ]
+}

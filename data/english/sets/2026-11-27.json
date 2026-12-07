@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-27",
+  "domain": "science",
+  "level": 4.9,
+  "passage": "Every snowflake begins with a speck. High inside a cold cloud, a tiny bit of dust or pollen drifts among water droplets. Water vapor in the air freezes straight onto that speck, and a crystal of ice starts to grow. Because of the way water molecules lock together, the crystal always grows with six sides. As the flake floats downward, it passes through air that keeps changing. Colder air up high makes thin, narrow arms. Warmer, wetter air lower down makes wide, flat plates. So the finished flake holds a record of every layer of air it fell through. No two flakes fall along exactly the same path, and that is why scientists say two snowflakes are almost never alike.",
+  "passageTitle": "How a Snowflake Takes Shape",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "Snow",
+        "fell",
+        "quietly",
+        "frozen"
+      ],
+      "italic": "Snow fell quietly on the frozen pond.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Which word in this sentence is an adverb?",
+      "skill": "grammar",
+      "why": "Quietly is an adverb because it tells how the snow fell. Snow is a noun, fell is the verb, and frozen describes the pond."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The fox's tracks crossed the snowy field.",
+        "The foxes' tracks crossed the snowy field.",
+        "The fox's den sat under a fallen log.",
+        "The fox's tail swept the fresh snow."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "Three of these sentences talk about one fox. One of them talks about more than one fox. Which sentence talks about more than one fox?",
+      "skill": "possession",
+      "why": "When the apostrophe comes after the s in foxes, the tracks belong to more than one fox. The other three sentences put the apostrophe before the s, so each one talks about just one fox."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "measure",
+        "heat",
+        "number",
+        "machine"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "A thermometer measures how hot the air is, and a speedometer measures how fast a car is going. What does the Greek root meter mean?",
+      "skill": "vocabulary",
+      "why": "Meter means measure. A thermometer measures heat and a speedometer measures speed, so both of those tools are built to measure something."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The storm dropped a foot of snow on Bethlehem Pennsylvania.",
+        "The storm dropped a foot of snow on, Bethlehem Pennsylvania.",
+        "The storm dropped a foot of snow on Bethlehem; Pennsylvania.",
+        "The storm dropped a foot of snow on Bethlehem, Pennsylvania."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 4,
+      "prompt": "Which sentence writes the city and the state correctly?",
+      "skill": "punctuation",
+      "why": "A comma always goes between the name of a city and the name of its state, so the comma belongs right after Bethlehem."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "neighbors",
+        "neighbor's",
+        "neighbors'",
+        "neighbors's"
+      ],
+      "italic": "The ___ shovels were lined up beside the garage door.",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "Finish this sentence so it shows that the shovels belong to all of the neighbors.",
+      "skill": "possession",
+      "why": "Neighbors with an apostrophe after the s shows that the shovels belong to more than one neighbor. You write the plural first, neighbors, and then add just an apostrophe at the end."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The too of us went to the window, and it was to cold to open it.",
+        "The two of us went to the window, and it was too cold to open it.",
+        "The two of us went too the window, and it was to cold to open it.",
+        "The to of us went to the window, and it was two cold to open it."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 6,
+      "prompt": "Which sentence uses to, too, and two correctly?",
+      "skill": "grammar",
+      "why": "Two means the number 2, to points to where someone is going, and too means more than enough. The sentence that says the two of us went to the window and it was too cold to open it uses all three the right way."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "again",
+        "not",
+        "small",
+        "two"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A bicycle has two wheels, and a person who is bilingual speaks two languages. What does the prefix bi add to a word?",
+      "skill": "vocabulary",
+      "why": "Bi means two. A bicycle has two wheels and a bilingual person speaks two languages, so bi adds the idea of two."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "a tiny speck of dust or pollen",
+        "a drop of warm rain",
+        "a small piece of hail",
+        "a grain of salt"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "What has to be floating in the cloud before a snowflake can start to grow?",
+      "skill": "comprehension",
+      "why": "A snowflake needs something to grow on. The passage says water vapor freezes straight onto a tiny speck of dust or pollen drifting high inside the cloud."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "because the cloud it starts in is six miles high",
+        "because of the way water molecules lock together",
+        "because the wind pushes the flake in six directions",
+        "because six specks of dust join into one flake"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why does every snowflake grow with six sides?",
+      "skill": "comprehension",
+      "why": "The six sides come from the water itself. The passage says water molecules lock together in a way that makes the crystal grow with six sides every time."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Each flake starts on a different kind of dust, so the color changes.",
+        "Each flake falls for a different number of minutes, so every flake ends up the same size.",
+        "Each flake lands in a different place, so it melts at a different time.",
+        "Each flake passes through its own mix of temperatures and dampness, so its arms grow in their own way."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says no two flakes fall along exactly the same path. Which choice best explains why that makes each flake different?",
+      "skill": "comprehension",
+      "why": "The air a flake falls through is what shapes its arms. Because each flake takes its own path, it meets its own mix of cold and damp air and ends up with a shape all its own."
+    }
+  ]
+}

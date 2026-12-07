@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-28",
+  "domain": "history",
+  "level": 4.9,
+  "passage": "In 1817, New York began digging a ditch all the way across the state. The Erie Canal would be 363 miles long, four feet deep, and wide enough for a flat boat piled with grain. No digging machines existed yet, so thousands of workers cut the channel with shovels, picks, and the help of mules. The land was not level, so the builders added locks, which are water-filled chambers that lift a boat up a step or lower it down one. When the canal opened in 1825, a ton of flour that had cost about a hundred dollars to haul by wagon could travel to New York City for about ten. Towns grew up along the water, and a trip that once took weeks took days.",
+  "passageTitle": "Digging the Erie Canal",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "carried",
+        "and",
+        "to",
+        "grain"
+      ],
+      "italic": "The boat carried grain and lumber to the city.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Which word in this sentence is a conjunction?",
+      "skill": "grammar",
+      "why": "The word and is a conjunction because it joins grain and lumber together in the same sentence."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Before the s, as in builder's tools.",
+        "No apostrophe is needed, as in builders tools.",
+        "After the s with an extra s, as in builders's tools.",
+        "After the s, as in builders' tools."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "You want to show that the tools belong to more than one builder. Where does the apostrophe go?",
+      "skill": "possession",
+      "why": "The word builders is already plural because it ends in s, so you show that the tools belong to all of them by putting the apostrophe after that s."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The workers carried shovels, picks, and lanterns down to the ditch.",
+        "The workers carried shovels picks, and lanterns down to the ditch.",
+        "The workers carried, shovels, picks and lanterns down to the ditch.",
+        "The workers carried shovels, picks and, lanterns down to the ditch."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "Which sentence uses commas correctly in a list of three things?",
+      "skill": "punctuation",
+      "why": "When you list three things in a sentence, every item except the last one is followed by a comma, so shovels and picks each need one."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "water",
+        "map",
+        "ship",
+        "soldier"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "A navy is a country's fleet of ships, and to navigate is to steer a ship. What does the Latin root nav mean?",
+      "skill": "vocabulary",
+      "why": "The root nav means ship, which is why a navy is made of ships and why navigating means steering a ship."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "boatmen's",
+        "lanterns",
+        "hooks",
+        "hung"
+      ],
+      "italic": "The boatmen's lanterns hung from hooks along the cabin wall.",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "Which word in this sentence shows that the lanterns belong to more than one person?",
+      "skill": "possession",
+      "why": "Boatmen means more than one boatman, and the apostrophe and s added to boatmen show that the lanterns belong to all of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The mule pulled a empty boat past an row of houses.",
+        "The mule pulled an empty boat past an row of houses.",
+        "The mule pulled a empty boat past a row of houses.",
+        "The mule pulled an empty boat past a row of houses."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 6,
+      "prompt": "Which sentence uses a and an correctly?",
+      "skill": "grammar",
+      "why": "You use an before a word that starts with a vowel sound, like empty, and a before a word that starts with a consonant sound, like row."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "a period",
+        "a question mark",
+        "an exclamation point",
+        "a comma"
+      ],
+      "italic": "How long did it take to dig the whole canal",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "Which end mark does this sentence need?",
+      "skill": "punctuation",
+      "why": "The sentence asks something, so it ends with a question mark."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "It ties the boat to the shore for the night.",
+        "It makes the canal wider so two boats can pass.",
+        "It lifts the boat up a step or lowers it down one.",
+        "It keeps water from leaking into the boat."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what does a lock do for a boat?",
+      "skill": "comprehension",
+      "why": "A lock is a chamber full of water that raises a boat to a higher part of the canal or lowers it to a lower part, which is how a boat gets past land that is not level."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The state wanted to give as many people as possible a job.",
+        "The ground along the route was frozen most of the year.",
+        "Mules cost too much for the builders to buy.",
+        "No digging machines existed yet, so the work had to be done by hand."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why did the canal have to be dug by thousands of workers with shovels and picks?",
+      "skill": "comprehension",
+      "why": "The passage says no digging machines existed yet, so the whole channel had to be cut by hand with shovels, picks, and the help of mules."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Shipping goods on the canal cost so much less that people wanted to live and work near it.",
+        "The canal was the only place in New York where people could find fresh water.",
+        "Wagons were no longer allowed on the roads after 1825.",
+        "The workers who dug the canal were not allowed to leave the area."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says hauling a ton of flour cost about a hundred dollars by wagon and about ten by canal. Which choice best explains why towns grew up along the water?",
+      "skill": "comprehension",
+      "why": "Moving goods on the canal cost about a tenth of what a wagon cost, so farmers and shop owners wanted to be close to it, and towns grew where the boats stopped."
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "date": "2026-11-22",
+  "leap": [
+    "6-3",
+    "6-4"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "63,504"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Write sixty-three thousand, five hundred four using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a zero placeholder",
+          "value": "6,354"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "630,504"
+        },
+        {
+          "tag": "put a digit in the wrong place",
+          "value": "63,540"
+        }
+      ],
+      "type": "numeric",
+      "why": "Sixty-three thousand goes in the thousands part as 63. Five hundred four is 5 hundreds, 0 tens and 4 ones, so the last part is 504. Together that makes 63,504."
+    },
+    {
+      "accept": [
+        "6,322"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Ayush's bike computer showed 3,857 meters on Monday and 2,465 meters on Tuesday. How many meters did he ride in all?",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "5,212"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "1,392"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "Add the ones: 7 plus 5 is 12, so write 2 and regroup 1 ten. The tens, hundreds and thousands need regrouping too. The total is 6,322 meters."
+    },
+    {
+      "accept": [
+        "5,434"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Subtract: 8,976 − 3,542",
+      "skill": "3-6",
+      "skillTitle": "Understand a Subtraction Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "12,518"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "5,334"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "5,444"
+        }
+      ],
+      "type": "numeric",
+      "why": "Subtract one place at a time: 6 minus 2 is 4, 7 minus 4 is 3, 9 minus 5 is 4, and 8 minus 3 is 5. The answer is 5,434."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "added instead of multiplying (additive comparison)",
+        "2": "divided instead of multiplying",
+        "3": "switched which amount is bigger"
+      },
+      "choices": [
+        "h = 5 + 3",
+        "h = 3 × 5",
+        "h = 5 ÷ 3",
+        "5 = 3 × h"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A toy rocket is 5 inches tall. The rocket on Ayush's poster is 3 times as tall as the toy rocket. Which equation shows h, the height of the poster rocket?",
+      "skill": "4-2",
+      "skillTitle": "Represent Comparison Problems",
+      "theme": "space",
+      "type": "mc",
+      "why": "Three times as tall means three groups of the toy rocket's 5 inches. So h equals three times five, which is 15 inches."
+    },
+    {
+      "accept": [
+        "18"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "What is the greatest factor of 36 that is less than 36?",
+      "skill": "5-1",
+      "skillTitle": "Understand Factors of a Number",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "missed a factor pair",
+          "value": "12"
+        },
+        {
+          "tag": "stopped at a middle factor",
+          "value": "6"
+        },
+        {
+          "tag": "listed multiples instead of factors",
+          "value": "72"
+        }
+      ],
+      "type": "numeric",
+      "why": "Two times eighteen is 36, so 18 is a factor. No number between 18 and 36 divides 36 evenly, so 18 is the greatest factor less than 36."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "thought every even number is composite",
+        "1": "thought a two-digit number must be composite",
+        "3": "thought 1 is composite"
+      },
+      "choices": [
+        "2",
+        "13",
+        "21",
+        "1"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Four Android apps show these notification counts. Which count is a composite number?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "android",
+      "type": "mc",
+      "why": "A composite number has more than two factors. Twenty-one has the factors 1, 3, 7 and 21, so 21 is composite."
+    },
+    {
+      "accept": [
+        "68"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A countdown timer in Ayush's code prints 100, 92, 84, 76. The pattern keeps going the same way. What number does it print next?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "used the wrong rule",
+          "value": "72"
+        },
+        {
+          "tag": "went the wrong direction",
+          "value": "84"
+        },
+        {
+          "tag": "skipped a step",
+          "value": "60"
+        }
+      ],
+      "type": "numeric",
+      "why": "Each number is 8 less than the one before. Seventy-six minus eight is 68, so the timer prints 68 next."
+    },
+    {
+      "accept": [
+        "7"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A pattern starts at 7 and the rule is add 10: 7, 17, 27, 37, and so on. What digit will be in the ones place of the 20th number?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "used the ones digit of the rule",
+          "value": "0"
+        },
+        {
+          "tag": "used a digit of the step number",
+          "value": "2"
+        }
+      ],
+      "type": "numeric",
+      "why": "Adding 10 only changes the tens place, so the ones digit never changes. Every number in this pattern ends in 7."
+    },
+    {
+      "accept": [
+        "80"
+      ],
+      "example": "To find 4 times 13, break 13 into 10 and 3. Four times ten is 40, and four times three is 12. Add them: 40 plus 12 is 52.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Ayush practices piano for 16 minutes each day for 5 days. Break 16 into 10 and 6 to find how many minutes he practices in all.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "50"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "56"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "21"
+        },
+        {
+          "tag": "only multiplied the ones",
+          "value": "30"
+        }
+      ],
+      "type": "numeric",
+      "unit": "minutes",
+      "why": "Five times ten is 50, and five times six is 30. Add the two parts: 50 plus 30 is 80 minutes."
+    },
+    {
+      "accept": [
+        "148"
+      ],
+      "example": "To find 26 times 3, multiply the ones: 3 times 6 is 18, so write 8 and regroup 1 ten. Then 3 times 2 tens is 6 tens, plus 1 ten is 7 tens. So 26 times 3 is 78.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Multiply: 37 × 4",
+      "skill": "6-4",
+      "skillTitle": "Multiply 2-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "128"
+        },
+        {
+          "tag": "wrote the full product of each place",
+          "value": "1,228"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "41"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiply the ones: 4 times 7 is 28, so write 8 and regroup 2 tens. Then 4 times 3 tens is 12 tens, plus 2 tens is 14 tens. That makes 148."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-26",
+  "domain": "technology",
+  "level": 4.9,
+  "passage": "High above the clouds, more than thirty satellites circle the Earth. Each one carries a clock so exact that it loses less than a second in a million years. Over and over, every satellite broadcasts a radio message that says who it is and what time it sent the message. Your phone listens. When a message arrives, the phone compares the time stamped inside it with the time right now. The tiny delay tells the phone how far that satellite is, because radio waves travel at a steady speed. One satellite narrows your spot down to a huge circle. Three or four, measured together, pin it to the sidewalk you are standing on. Thick walls can block the messages, which is why a phone sometimes guesses wrong indoors.",
+  "passageTitle": "How a Phone Knows Where You Are",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "The satellite passed over our town last night.",
+        "The satellite will pass over our town tonight.",
+        "The satellite passes over our town every night.",
+        "The satellite was passing over our town at midnight."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Which sentence tells about something that has not happened yet?",
+      "skill": "grammar",
+      "why": "The word will tells you the trip has not happened yet, so the sentence about the satellite that will pass over our town tonight is the right one."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the hikers' phones",
+        "the hiker's phones",
+        "the hikers phones",
+        "the hikers's phones"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "The phones belong to several hikers. Which group of words says that correctly?",
+      "skill": "possession",
+      "why": "More than one hiker owns the phones, so the word hikers already ends in s and the apostrophe goes right after that s."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "map",
+        "water",
+        "study",
+        "earth"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "Geography is the study of the Earth's land and water, and a geologist studies the Earth's rocks. What does the Greek root geo mean?",
+      "skill": "vocabulary",
+      "why": "Geography and geologist are both about the planet itself, so the root geo means earth."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The sky; was clear and the phone found six satellites.",
+        "The sky was clear; and the phone found six satellites.",
+        "The sky was clear; the phone found six satellites.",
+        "The sky was clear the phone; found six satellites."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 4,
+      "prompt": "Which sentence uses a semicolon correctly?",
+      "skill": "punctuation",
+      "why": "A semicolon joins two complete thoughts without a word like and, and the sky was clear and the phone found six satellites are each complete on their own."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The drivers waited beside their vans.",
+        "The drivers seats were warm from the sun.",
+        "The drivers crossed the long bridge together.",
+        "The drivers talked about the weather."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "In one of these sentences the word drivers needs an apostrophe. Which sentence is it?",
+      "skill": "possession",
+      "why": "The seats belong to the drivers, so the sentence about the drivers seats warm from the sun needs an apostrophe after the s in drivers."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The signal travels quickly through the air.",
+        "The signal travels quick through the air.",
+        "The quickly signal reached the phone.",
+        "The signal travels quicker through the air."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 6,
+      "prompt": "Which sentence uses quick or quickly correctly?",
+      "skill": "grammar",
+      "why": "The word quickly tells how the signal travels, and a word that tells how something happens is the one that belongs after the verb travels."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "under",
+        "before",
+        "across",
+        "again"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A transatlantic flight crosses the Atlantic Ocean, and to transplant a tree is to move it from one place to another. What does the prefix trans mean?",
+      "skill": "vocabulary",
+      "why": "Both words describe going from one side or place to another, so the prefix trans means across."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "how loud the satellite's message is",
+        "how many satellites are overhead",
+        "how big the circle on the map is",
+        "how long the message took to arrive"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "To find how far away a satellite is, what does the phone measure?",
+      "skill": "comprehension",
+      "why": "Radio waves always travel at the same speed, so how long the message took to arrive is what tells the phone how far it came."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "One satellite's clock is not exact enough.",
+        "One satellite only narrows your spot down to a huge circle.",
+        "One satellite sends its message too slowly.",
+        "One satellite cannot tell the phone what time it is."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why is one satellite not enough to show your exact spot?",
+      "skill": "comprehension",
+      "why": "The passage says one satellite narrows your spot down to a huge circle, and it takes three or four satellites together to pin the spot down."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "It cannot hear enough satellites to pin down the spot.",
+        "The satellites stop sending messages during the day.",
+        "The phone's clock stops running inside a building.",
+        "Radio waves speed up when they pass through a wall."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says thick walls can block the messages. Which choice best explains why a phone sometimes guesses wrong indoors?",
+      "skill": "comprehension",
+      "why": "A phone needs messages from three or four satellites, so when thick walls block some of them it cannot hear enough to pin down the spot and has to guess."
+    }
+  ]
+}

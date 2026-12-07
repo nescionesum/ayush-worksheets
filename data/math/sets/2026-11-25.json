@@ -1,0 +1,282 @@
+{
+  "date": "2026-11-25",
+  "leap": [
+    "6-3",
+    "6-5"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "80,046"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Write eighty thousand, forty-six using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a zero placeholder",
+          "value": "8,046"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "800,046"
+        },
+        {
+          "tag": "put digits in the wrong place",
+          "value": "80,460"
+        }
+      ],
+      "type": "numeric",
+      "why": "Eighty thousand is 80 in the thousands period. Forty-six goes in the tens and ones, so the hundreds place gets a zero. The number is 80,046."
+    },
+    {
+      "accept": [
+        "6,500"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Round 6,482 to the nearest hundred.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "6,400"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "6,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "6,480"
+        }
+      ],
+      "type": "numeric",
+      "why": "Look at the hundreds digit, 4, and the digit to its right, 8. Eight is 5 or more, so round up to 6,500."
+    },
+    {
+      "accept": [
+        "3,952"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Add: 2,567 + 1,385",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "3,842"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "1,182"
+        }
+      ],
+      "type": "numeric",
+      "why": "Seven plus five is 12, so write 2 and regroup 1 ten. Then 6 plus 8 plus 1 is 15, so write 5 and regroup 1 hundred. Keep going to get 3,952."
+    },
+    {
+      "accept": [
+        "6,334"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's Linux laptop has 9,786 megabytes of free space. He installs a game that uses 3,452 megabytes. How many megabytes of free space are left?",
+      "skill": "3-6",
+      "skillTitle": "Understand a Subtraction Algorithm",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "13,238"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "6,344"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "6,434"
+        }
+      ],
+      "type": "numeric",
+      "unit": "MB",
+      "why": "Subtract one place at a time. 6 minus 2 is 4, 8 minus 5 is 3, 7 minus 4 is 3, and 9 minus 3 is 6. There are 6,334 megabytes left."
+    },
+    {
+      "accept": [
+        "56"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush biked 7 kilometers on Saturday. His older cousin biked 8 times as far. How many kilometers did his cousin bike?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "15"
+        },
+        {
+          "tag": "found the total for both people",
+          "value": "63"
+        },
+        {
+          "tag": "used the wrong times fact",
+          "value": "49"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "Eight times as far means 8 groups of 7 kilometers. Eight times seven is 56, so his cousin biked 56 kilometers."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "listed factors instead of multiples",
+        "1": "chose a number with the same last digit",
+        "3": "added instead of multiplying"
+      },
+      "choices": [
+        "4 minutes",
+        "18 minutes",
+        "32 minutes",
+        "12 minutes"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A space station alarm beeps every 8 minutes, so it beeps at multiples of 8 minutes. Which time could be a beep?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "space",
+      "type": "mc",
+      "why": "Count by 8s: 8, 16, 24, 32. Thirty-two minutes is a multiple of 8. Four is a factor of 8, not a multiple, and 18 and 12 are not in the count."
+    },
+    {
+      "accept": [
+        "66"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Dad's phone battery drops while Ayush plays a game: 90, 84, 78, 72 percent. If the pattern keeps going, what percent will it show next?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "60"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "78"
+        },
+        {
+          "tag": "used the wrong rule",
+          "value": "70"
+        }
+      ],
+      "type": "numeric",
+      "unit": "%",
+      "why": "Each number is 6 less than the one before. 72 minus 6 is 66, so the battery will show 66 percent."
+    },
+    {
+      "accept": [
+        "22"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A pattern starts at 7. The rule is add 5. What is the 4th number in the pattern?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "27"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "17"
+        },
+        {
+          "tag": "multiplied the rule by the term number",
+          "value": "20"
+        }
+      ],
+      "type": "numeric",
+      "why": "Start at 7 and add 5 each time: 7, 12, 17, 22. The 4th number is 22."
+    },
+    {
+      "accept": [
+        "182"
+      ],
+      "example": "To find 4 times 36, break 36 into 30 and 6. Four times thirty is 120, and four times six is 24. Add them: 120 plus 24 is 144.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A karate tournament has 7 rings. Each ring has 26 competitors. Break 26 into 20 and 6 to find how many competitors there are in all.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "140"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "146"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "33"
+        },
+        {
+          "tag": "only multiplied the ones",
+          "value": "42"
+        }
+      ],
+      "type": "numeric",
+      "unit": "competitors",
+      "why": "Seven times twenty is 140, and seven times six is 42. Add the two parts: 140 plus 42 is 182 competitors."
+    },
+    {
+      "accept": [
+        "264"
+      ],
+      "example": "To find 3 times 121, multiply each place. Three times 100 is 300, three times 20 is 60, and three times 1 is 3. Add them: 300 plus 60 plus 3 is 363.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A coding club robot kit has 132 pieces. The club buys 2 kits. How many pieces do they have in all?",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "added instead of multiplying",
+          "value": "134"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "200"
+        },
+        {
+          "tag": "forgot to multiply the tens",
+          "value": "234"
+        }
+      ],
+      "type": "numeric",
+      "unit": "pieces",
+      "why": "Multiply each place by 2. Two times 100 is 200, two times 30 is 60, and two times 2 is 4. Add them: 200 plus 60 plus 4 is 264 pieces."
+    }
+  ]
+}

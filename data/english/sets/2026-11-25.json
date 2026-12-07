@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-25",
+  "domain": "history",
+  "level": 4.9,
+  "passage": "In 1799, soldiers digging near the Egyptian town of Rosetta pulled a slab of dark stone out of a wall. Carved across its face was the same message written three times: once in Egyptian hieroglyphs, once in a simpler Egyptian script, and once in Greek. Scholars could still read Greek easily. Hieroglyphs, though, had been a mystery for more than a thousand years, and nobody alive knew what the little pictures stood for. For twenty years, scholars compared the three sections line by line. A French scholar named Jean-Francois Champollion noticed that certain groups of hieroglyphs appeared wherever the Greek named a king. Those names gave him sounds he could trust. By 1822 he had proved that hieroglyphs spelled words, and the lost language of Egypt began to speak again.",
+  "passageTitle": "The Stone That Unlocked a Language",
+  "questions": [
+    {
+      "answer": 3,
+      "choices": [
+        "Your going to like the museum, and I think you're camera will help.",
+        "You're going to like the museum, and I think you're camera will help.",
+        "Your going to like the museum, and I think your camera will help.",
+        "You're going to like the museum, and I think your camera will help."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Which sentence uses your and you're correctly?",
+      "skill": "grammar",
+      "why": "The right sentence begins with you're, which is short for you are, and then uses your to show that the camera belongs to you."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The soldier's tents stood in a row.",
+        "The soldiers' tents stood in a row.",
+        "The soldiers tents stood in a row.",
+        "The soldier tents' stood in a row."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "Only one of these sentences says that the tents belonged to more than one soldier. Which sentence is it?",
+      "skill": "possession",
+      "why": "Soldiers with an apostrophe after the s tells you the tents belonged to all of the soldiers instead of just one."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "write or draw",
+        "name or title",
+        "life or living thing",
+        "face or portrait"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "An autograph is a person's own name written by hand, and a biography is the written story of someone's life. What does the Greek root graph mean?",
+      "skill": "vocabulary",
+      "why": "The root graph means write or draw, which is why an autograph is a name you write yourself and a biography is a life story someone wrote down."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The Scholar's Room",
+        "The Scholars Room",
+        "The Scholars' Room",
+        "The Scholars's Room"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 4,
+      "prompt": "A museum needs a sign for the room that holds the work of all of its scholars. Which sign is written correctly?",
+      "skill": "possession",
+      "why": "Scholars is already a plural word ending in s, so the apostrophe goes after that s to show the room belongs to all of the scholars."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Me and my brother copied the symbols, and the teacher helped my brother and I.",
+        "My brother and me copied the symbols, and the teacher helped my brother and I.",
+        "My brother and I copied the symbols, and the teacher helped my brother and I.",
+        "My brother and I copied the symbols, and the teacher helped my brother and me."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Which sentence uses I and me correctly?",
+      "skill": "grammar",
+      "why": "Use I for the person doing the action and me for the person the action happens to, so the sentence needs my brother and I copied the symbols, and the teacher helped my brother and me."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "an apostrophe after the s",
+        "an apostrophe before the s",
+        "an apostrophe and one more s",
+        "nothing at all"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The plural of baby is babies. To show something that belongs to more than one baby, what do you add to the word babies?",
+      "skill": "possession",
+      "why": "When a plural word already ends in s, you add only an apostrophe after that s, so babies becomes babies with an apostrophe on the end."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "After the stone was cleaned scholars could see all three kinds of writing.",
+        "After the stone was cleaned, scholars could see all three kinds of writing.",
+        "After, the stone was cleaned scholars could see all three kinds of writing.",
+        "After the stone, was cleaned scholars could see all three kinds of writing."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "Which sentence puts a comma after the opening words correctly?",
+      "skill": "punctuation",
+      "why": "The opening words tell when something happened, so the comma belongs right after cleaned, where the main part of the sentence starts."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The hieroglyphs had worn away from every wall in Egypt.",
+        "Nobody alive could tell what the little pictures stood for.",
+        "Scholars could read hieroglyphs but no longer understood Greek.",
+        "The Egyptians had carved their messages only in Greek."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "What problem did scholars have with Egyptian hieroglyphs before the stone was found?",
+      "skill": "comprehension",
+      "why": "The passage says hieroglyphs had been a mystery for more than a thousand years and that nobody alive knew what the little pictures stood for."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Scholars could read the Greek section, so they knew what the other two sections had to say.",
+        "Each section told a different part of the story, so together the three made one whole report.",
+        "A message carved three times was easier to read from far across the room.",
+        "The three sections were carved by three different Egyptian kings."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why was it helpful that the stone carried the same message three times?",
+      "skill": "comprehension",
+      "why": "Scholars could already read Greek easily, so the Greek section told them the meaning that the other two sections had to be carrying."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Kings ordered the carving, so their names were cut deeper than the other words.",
+        "The Greek section listed the kings in order from the oldest to the newest.",
+        "He already knew how those kings' names sounded, so the hieroglyphs beside them gave him sounds he could match.",
+        "Royal names were the only words that appeared in all three sections of the stone."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says Champollion looked for groups of hieroglyphs that appeared wherever the Greek named a king. Which choice best explains why those spots helped him?",
+      "skill": "comprehension",
+      "why": "Reading the Greek told him which king a name belonged to, so he knew how that name sounded and could match those sounds to the hieroglyph pictures next to it."
+    }
+  ]
+}

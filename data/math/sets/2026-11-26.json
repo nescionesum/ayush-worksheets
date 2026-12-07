@@ -1,0 +1,282 @@
+{
+  "date": "2026-11-26",
+  "leap": [
+    "6-3",
+    "6-5"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "340,609"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Write this number in standard form: 300,000 + 40,000 + 600 + 9",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a zero placeholder",
+          "value": "34,609"
+        },
+        {
+          "tag": "put digits in the wrong place",
+          "value": "346,009"
+        },
+        {
+          "tag": "put digits in the wrong place",
+          "value": "340,690"
+        }
+      ],
+      "type": "numeric",
+      "why": "Three hundred thousand plus forty thousand makes 340 thousand. Then add six hundred and nine. There are no tens, so the tens place gets a zero. The number is 340,609."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "adjusted in the wrong direction",
+        "2": "changed both numbers the same way",
+        "3": "dropped part of a number"
+      },
+      "choices": [
+        "Add 300 + 154, then add 1 more",
+        "Add 300 + 154, then take away 1",
+        "Add 300 + 155",
+        "Add 200 + 100 + 54"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Dad's phone has 299 photos and 154 videos. Ayush wants to add 299 + 154 in his head. Which way gives the right total?",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "phones",
+      "type": "mc",
+      "why": "Two hundred ninety-nine is 1 less than 300. So add 300 and 154 to get 454, then take away the extra 1. The total is 453."
+    },
+    {
+      "accept": [
+        "232"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "In a rocket game, Ayush needs 500 coins to unlock a new ship. He has 268 coins. How many more coins does he need? Hint: count up from 268 to 300, then to 500.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "368"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "768"
+        },
+        {
+          "tag": "made a counting-up error",
+          "value": "242"
+        },
+        {
+          "tag": "made a counting-up error",
+          "value": "332"
+        }
+      ],
+      "type": "numeric",
+      "unit": "coins",
+      "why": "Count up from 268 to 300. That is 32. Then count up from 300 to 500. That is 200. Thirty-two plus two hundred is 232 coins."
+    },
+    {
+      "accept": [
+        "3,643"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Subtract: 9,857 − 6,214",
+      "skill": "3-6",
+      "skillTitle": "Understand a Subtraction Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "16,071"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "3,633"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "3,743"
+        }
+      ],
+      "type": "numeric",
+      "why": "Subtract one place at a time. 7 minus 4 is 3, 5 minus 1 is 4, 8 minus 2 is 6, and 9 minus 6 is 3. The answer is 3,643."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush can play 8 songs on the piano. His piano teacher can play 72 songs. The teacher can play how many times as many songs as Ayush?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "64"
+        },
+        {
+          "tag": "added the numbers",
+          "value": "80"
+        },
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "576"
+        }
+      ],
+      "type": "numeric",
+      "why": "Ask yourself, 8 times what number is 72? Eight times nine is 72, so the teacher can play 9 times as many songs."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "forgot 1 and the number itself",
+        "1": "skipped a factor pair",
+        "2": "included a pair that does not multiply to the number"
+      },
+      "choices": [
+        "2 × 18, 3 × 12, 4 × 9, 6 × 6",
+        "1 × 36, 2 × 18, 4 × 9, 6 × 6",
+        "1 × 36, 2 × 18, 3 × 12, 4 × 9, 5 × 7",
+        "1 × 36, 2 × 18, 3 × 12, 4 × 9, 6 × 6"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "There are 36 students in a karate class. Sensei wants them in equal rows with nobody left over. Which list shows all the factor pairs of 36?",
+      "skill": "5-1",
+      "skillTitle": "Understand Factors of a Number",
+      "theme": "karate",
+      "type": "mc",
+      "why": "Check every number from 1 up to 6. One, two, three, four and six all divide 36 evenly, and five does not. So the pairs are 1 and 36, 2 and 18, 3 and 12, 4 and 9, and 6 and 6."
+    },
+    {
+      "accept": [
+        "54"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "What is the next multiple of 9 after 45?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted by ones instead of the number",
+          "value": "46"
+        },
+        {
+          "tag": "counted by the wrong number",
+          "value": "50"
+        },
+        {
+          "tag": "skipped a multiple",
+          "value": "63"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiples of 9 go up by 9 each time. Forty-five plus nine is 54, so 54 is the next multiple of 9."
+    },
+    {
+      "accept": [
+        "19"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A Linux script prints these numbers: 3, 7, 11, 15. If the pattern keeps going the same way, what number does it print next?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "used the wrong rule",
+          "value": "18"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "23"
+        },
+        {
+          "tag": "counted by ones instead of the number",
+          "value": "16"
+        }
+      ],
+      "type": "numeric",
+      "why": "Each number is 4 more than the one before. Fifteen plus four is 19, so the script prints 19 next."
+    },
+    {
+      "accept": [
+        "216"
+      ],
+      "example": "To find 3 times 45, break 45 into 40 and 5. Three times forty is 120, and three times five is 15. Add them: 120 plus 15 is 135.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Find 8 × 27 by breaking 27 into 20 and 7.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "160"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "167"
+        },
+        {
+          "tag": "only multiplied the ones",
+          "value": "56"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "35"
+        }
+      ],
+      "type": "numeric",
+      "why": "Eight times twenty is 160, and eight times seven is 56. Add the two parts: 160 plus 56 is 216."
+    },
+    {
+      "accept": [
+        "448"
+      ],
+      "example": "To find 2 times 143, multiply each place. Two times 100 is 200, two times 40 is 80, and two times 3 is 6. Add them: 200 plus 80 plus 6 is 286.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A bike shop orders 4 boxes of reflectors. Each box has 112 reflectors. How many reflectors does the shop get in all?",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "added instead of multiplying",
+          "value": "116"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "400"
+        },
+        {
+          "tag": "forgot to multiply the tens",
+          "value": "418"
+        }
+      ],
+      "type": "numeric",
+      "unit": "reflectors",
+      "why": "Multiply each place by 4. Four times 100 is 400, four times 10 is 40, and four times 2 is 8. Add them: 400 plus 40 plus 8 is 448 reflectors."
+    }
+  ]
+}

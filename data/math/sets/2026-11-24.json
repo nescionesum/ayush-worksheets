@@ -1,0 +1,276 @@
+{
+  "date": "2026-11-24",
+  "leap": [
+    "6-3",
+    "6-5"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "named the digit instead of its value",
+        "2": "read the place one spot too far right",
+        "3": "read the place one spot too far left"
+      },
+      "choices": [
+        "7",
+        "7,000",
+        "700",
+        "70,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "In the number 47,358, what is the value of the digit 7?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "The 7 is in the thousands place, so its value is seven thousand. Count the places from the right: ones, tens, hundreds, thousands."
+    },
+    {
+      "accept": [
+        "64,219"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Two space probes are flying away from a moon base. Probe A is 64,219 kilometers away. Probe B is 64,192 kilometers away. How far away is the probe that is farther from the base?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "compared the ones digits first",
+          "value": "64,192"
+        },
+        {
+          "tag": "subtracted instead of comparing",
+          "value": "27"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "Both numbers start with 64 thousand, so compare the hundreds next. Two hundreds is more than one hundred, so 64,219 kilometers is farther, even though the other number has more tens."
+    },
+    {
+      "accept": [
+        "3,544"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Subtract: 7,869 − 4,325",
+      "skill": "3-6",
+      "skillTitle": "Understand a Subtraction Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "12,194"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "4,544"
+        },
+        {
+          "tag": "made a subtraction fact error",
+          "value": "3,534"
+        }
+      ],
+      "type": "numeric",
+      "why": "Subtract one place at a time. 9 minus 5 is 4, 6 minus 2 is 4, 8 minus 3 is 5, and 7 minus 4 is 3. The answer is 3,544."
+    },
+    {
+      "accept": [
+        "54"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "At karate class, Ayush did 9 front kicks. His sensei did 6 times as many front kicks as Ayush. How many front kicks did his sensei do?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "15"
+        },
+        {
+          "tag": "found the total for both people",
+          "value": "63"
+        },
+        {
+          "tag": "used the wrong times fact",
+          "value": "45"
+        }
+      ],
+      "type": "numeric",
+      "unit": "kicks",
+      "why": "Six times as many means six groups of nine. Six times nine is 54, so the sensei did 54 kicks."
+    },
+    {
+      "accept": [
+        "8"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush is learning a piano song that is 32 measures long. It is 4 times as long as his warm-up song. How many measures long is the warm-up song?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "128"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "28"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "36"
+        }
+      ],
+      "type": "numeric",
+      "unit": "measures",
+      "why": "The long song is 4 times as long, so split 32 into 4 equal parts. 32 divided by 4 is 8, so the warm-up song is 8 measures long."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "missed the factor 3",
+        "1": "thought 1 is prime",
+        "2": "thought odd numbers are always prime"
+      },
+      "choices": [
+        "21",
+        "1",
+        "9",
+        "23"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush writes a program that prints only prime numbers. Which of these numbers should his program print?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "coding",
+      "type": "mc",
+      "why": "Twenty-three is prime because only 1 and 23 multiply to make it. Twenty-one is 3 times 7, nine is 3 times 3, and 1 has only one factor, so none of those are prime."
+    },
+    {
+      "accept": [
+        "48"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Skip count by 6: 30, 36, 42, ... What is the next multiple of 6 after 42?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted by ones instead of skip counting",
+          "value": "43"
+        },
+        {
+          "tag": "skip counted backward",
+          "value": "36"
+        },
+        {
+          "tag": "skip counted by the wrong number",
+          "value": "49"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiples of 6 go up by 6 each time. 42 plus 6 is 48, and 6 times 8 is 48 too."
+    },
+    {
+      "accept": [
+        "28"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A pattern starts at 4. The rule is add 6. What is the 5th number in the pattern?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "34"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "22"
+        },
+        {
+          "tag": "multiplied the position by the rule",
+          "value": "30"
+        }
+      ],
+      "type": "numeric",
+      "why": "Write the pattern out: 4, 10, 16, 22, 28. The fifth number is 28."
+    },
+    {
+      "accept": [
+        "144"
+      ],
+      "example": "To find 3 times 27, break 27 into 20 and 7. Three times twenty is 60, and three times seven is 21. Add them: 60 plus 21 is 81.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Ayush bikes 24 kilometers each week. How many kilometers does he bike in 6 weeks? Break 24 into 20 and 4 to help you.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "120"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "124"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "30"
+        },
+        {
+          "tag": "only multiplied the ones",
+          "value": "24"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "Six times twenty is 120, and six times four is 24. Add the two parts: 120 plus 24 is 144 kilometers."
+    },
+    {
+      "accept": [
+        "639"
+      ],
+      "example": "To find 4 times 122, multiply each place. Four times 100 is 400, four times 20 is 80, and four times 2 is 8. Add them: 400 plus 80 plus 8 is 488.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Multiply: 213 × 3",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of multiplying",
+          "value": "216"
+        },
+        {
+          "tag": "forgot to multiply the tens",
+          "value": "619"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "600"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiply each place by 3. Three times 200 is 600, three times 10 is 30, and three times 3 is 9. Add them: 600 plus 30 plus 9 is 639."
+    }
+  ]
+}

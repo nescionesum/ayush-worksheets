@@ -1,0 +1,284 @@
+{
+  "date": "2026-11-27",
+  "leap": [
+    "6-5",
+    "6-6"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "compared from the wrong end",
+        "1": "ignored the number of digits",
+        "3": "compared the wrong place value"
+      },
+      "choices": [
+        "40,718 > 41,071",
+        "7,980 > 10,002",
+        "65,302 < 65,320",
+        "29,481 > 29,814"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which comparison is true?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "Compare from the left. Both numbers start with sixty-five thousand three hundred. In the tens place, 0 tens is less than 2 tens. So 65,302 is less than 65,320 is the true one."
+    },
+    {
+      "accept": [
+        "548"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Ayush's Android tablet has 349 songs. He downloads 199 more songs. How many songs does the tablet have now? Hint: 199 is 1 less than 200.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "550"
+        },
+        {
+          "tag": "forgot to adjust after rounding",
+          "value": "549"
+        },
+        {
+          "tag": "made an addition error",
+          "value": "448"
+        }
+      ],
+      "type": "numeric",
+      "unit": "songs",
+      "why": "Add 200 to 349 to get 549. But you added 1 too many, so take 1 away. The tablet has 548 songs."
+    },
+    {
+      "accept": [
+        "4,432"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Add: 1,687 + 2,745",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "3,322"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "4,422"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "4,332"
+        }
+      ],
+      "type": "numeric",
+      "why": "7 plus 5 is 12, so write 2 and regroup 1 ten. 8 plus 4 plus 1 is 13 tens, so write 3 and regroup. 6 plus 7 plus 1 is 14 hundreds, write 4 and regroup. 1 plus 2 plus 1 is 4. The sum is 4,432."
+    },
+    {
+      "accept": [
+        "302"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "The karate class has a goal of 900 push-ups this week. So far they have done 598. How many more push-ups do they need? Hint: 598 is 2 less than 600.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "298"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,498"
+        },
+        {
+          "tag": "made a counting-up error",
+          "value": "402"
+        }
+      ],
+      "type": "numeric",
+      "unit": "push-ups",
+      "why": "Nine hundred minus six hundred is 300. But 598 is 2 less than 600, so they need 2 more. The answer is 302 push-ups."
+    },
+    {
+      "accept": [
+        "357"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's Linux laptop has 742 files in its Downloads folder. He deletes 385 old files. How many files are left?",
+      "skill": "3-7",
+      "skillTitle": "Understand a Subtraction Algorithm Involving Regrouping",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "443"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,127"
+        },
+        {
+          "tag": "regrouped but forgot to subtract the 1",
+          "value": "367"
+        }
+      ],
+      "type": "numeric",
+      "unit": "files",
+      "why": "You cannot take 5 from 2, so regroup a ten to make 12. 12 minus 5 is 7. Then 3 tens minus 8 tens needs a regroup too, so 13 minus 8 is 5. Last, 6 minus 3 is 3. There are 357 files left."
+    },
+    {
+      "accept": [
+        "24"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A small bookshelf holds 6 books. A big bookshelf holds 4 times as many books. How many books does the big bookshelf hold?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "10"
+        },
+        {
+          "tag": "found the total of both",
+          "value": "30"
+        },
+        {
+          "tag": "subtracted instead of multiplying",
+          "value": "2"
+        }
+      ],
+      "type": "numeric",
+      "unit": "books",
+      "why": "Four times as many means 4 groups of 6. Four times six is 24, so the big shelf holds 24 books."
+    },
+    {
+      "accept": [
+        "17"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "In week 1, Ayush can play 2 songs on the piano. The rule is add 3 songs each week. How many songs can he play in week 6?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "20"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "14"
+        },
+        {
+          "tag": "multiplied instead of using the rule",
+          "value": "18"
+        }
+      ],
+      "type": "numeric",
+      "unit": "songs",
+      "why": "Start at 2 and add 3 each week: 2, 5, 8, 11, 14, 17. The sixth number is 17, so he can play 17 songs in week 6."
+    },
+    {
+      "accept": [
+        "40,000"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Multiply: 8 × 5,000",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "4,000"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "400,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "5,008"
+        }
+      ],
+      "type": "numeric",
+      "why": "First do the basic fact: 8 times 5 is 40. Then write the three zeros from 5,000. The answer is 40,000."
+    },
+    {
+      "accept": [
+        "572"
+      ],
+      "example": "To find 3 times 125, multiply each place. 3 times 100 is 300, 3 times 20 is 60, and 3 times 5 is 15. Add them up: 300 plus 60 plus 15 is 375.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A planetarium has 143 seats. Every seat is filled for 4 space shows. How many tickets were used in all?",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "462"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "147"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "560"
+        }
+      ],
+      "type": "numeric",
+      "unit": "tickets",
+      "why": "Multiply each place by 4. Four times 100 is 400, four times 40 is 160, and four times 3 is 12. Add them: 400 plus 160 plus 12 is 572 tickets."
+    },
+    {
+      "accept": [
+        "1,500"
+      ],
+      "example": "To find 20 times 60, first do the basic fact 2 times 6, which is 12. Each number has one zero, so write two zeros after 12. The answer is 1,200.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Ayush's bike club rides 30 laps around a track. Each lap is 50 meters. How many meters do they ride in all?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "150"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "15,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "80"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "First do the basic fact: 3 times 5 is 15. Each factor has one zero, so write two zeros after 15. They ride 1,500 meters."
+    }
+  ]
+}

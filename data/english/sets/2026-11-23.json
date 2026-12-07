@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-23",
+  "domain": "technology",
+  "level": 4.8,
+  "passage": "Sound travels as waves of pressure. A wave has peaks, where the air is squeezed tight, and valleys, where it spreads thin. Noise cancelling headphones use a surprising trick: they fight waves with waves. A tiny microphone on the outside of each earcup listens to the rumble around you, the hum of an airplane engine or the drone of a bus. A small computer inside copies that wave and flips it upside down, so every peak becomes a valley. The speaker then plays this flipped wave into your ear along with the music. Peak meets valley, and the two cancel each other, leaving near silence. The trick works best on steady low sounds. A sudden voice or a slamming door changes too fast for the computer to catch.",
+  "passageTitle": "Fighting Noise with Noise",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "being"
+      ],
+      "italic": "The new headphones ___ too big for my ears.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Choose the correct word to finish this sentence.",
+      "skill": "grammar",
+      "why": "The word headphones means more than one thing, so the sentence needs the plural verb were."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "the pilot's helmets",
+        "the pilots helmets",
+        "the pilots's helmets",
+        "the pilots' helmets"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "Which phrase correctly shows helmets that belong to more than one pilot?",
+      "skill": "possession",
+      "why": "The word pilots is already plural, so you leave the s alone and put the apostrophe right after it to show that all of the pilots own the helmets."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "sound",
+        "music",
+        "speaker",
+        "ear"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "A microphone picks up voices, and a symphony fills a hall with instruments playing together. What does the Greek root phon mean?",
+      "skill": "vocabulary",
+      "why": "The root phon means sound, which is why a microphone catches sound and a symphony fills a whole hall with sound."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "the family's newsletters",
+        "the familys' newsletters",
+        "the families' newsletters",
+        "the families's newsletters"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 4,
+      "prompt": "A school sends a newsletter home to many families. Which phrase correctly names the newsletters belonging to all of those families?",
+      "skill": "possession",
+      "why": "The plural of family is families, and because families already ends in s you add only an apostrophe at the end."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Their going to leave there headphones over they're on the bench.",
+        "They're going to leave their headphones over there on the bench.",
+        "There going to leave their headphones over they're on the bench.",
+        "They're going to leave there headphones over their on the bench."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Which sentence uses there, their, and they're correctly?",
+      "skill": "grammar",
+      "why": "They're is a short way of saying they are, their shows who the headphones belong to, and there tells you where the bench is."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "One student made all of the projects.",
+        "The projects were never finished.",
+        "The hallway belongs to the school.",
+        "More than one student owns the projects."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Read this sentence. The students' projects filled the hallway. What does the apostrophe tell you?",
+      "skill": "possession",
+      "why": "The apostrophe sits after the s in students, and that tells you the projects belong to more than one student."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "I put on my headphones before the plane took off.",
+        "I put on my headphones, before the plane took off.",
+        "I put on, my headphones before the plane took off.",
+        "I put, on my headphones before the plane took off."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "When the time part of a sentence comes at the end, it does not need a comma in front of it, so the correct sentence has no comma at all."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "It plays the music into your ear.",
+        "It flips the sound wave upside down.",
+        "It listens to the noise around you.",
+        "It measures how loud the music is."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what does the tiny microphone on the outside of each earcup do?",
+      "skill": "comprehension",
+      "why": "The passage says the microphone on the outside listens to the rumble around you, like the hum of an airplane engine."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The flipped wave is much louder than the noise.",
+        "Every peak of the noise meets a valley, so the two cancel each other.",
+        "The flipped wave plugs the earcup like a piece of foam.",
+        "The flipped wave turns the noise into music."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why does the flipped wave make the noise seem to disappear?",
+      "skill": "comprehension",
+      "why": "Each peak of the noise lines up with a valley of the flipped wave, and the two wipe each other out, so your ear hears almost nothing."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "They work better when the music is turned up loud.",
+        "They stop working partway through a long flight.",
+        "They are better at hushing a steady hum than a sudden burst of noise.",
+        "They cannot be used on an airplane at all."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a slamming door changes too fast for the computer to catch. What does that suggest about these headphones?",
+      "skill": "comprehension",
+      "why": "The computer needs a sound that keeps repeating the same way so it can copy and flip it, so a steady hum is much easier for the headphones to hush than a sudden bang."
+    }
+  ]
+}

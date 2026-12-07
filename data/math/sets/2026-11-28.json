@@ -1,0 +1,273 @@
+{
+  "date": "2026-11-28",
+  "leap": [
+    "6-5",
+    "6-6"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "900"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Estimate 627 + 284 by rounding each number to the nearest hundred, then adding.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact sum instead of estimating",
+          "value": "911"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "800"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "1,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "627 rounds to 600 and 284 rounds to 300. Six hundred plus three hundred is 900, so the estimate is 900."
+    },
+    {
+      "accept": [
+        "8,887"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Add: 3,124 + 5,763",
+      "skill": "3-3",
+      "skillTitle": "Understand an Addition Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted instead of adding",
+          "value": "2,639"
+        },
+        {
+          "tag": "made an addition error",
+          "value": "8,877"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add each place starting with the ones. 4 plus 3 is 7, 2 plus 6 is 8, 1 plus 7 is 8, and 3 plus 5 is 8. The sum is 8,887."
+    },
+    {
+      "accept": [
+        "15"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Ayush's little cousin knows 3 karate moves. Ayush knows 5 times as many moves as his cousin. How many karate moves does Ayush know?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "8"
+        },
+        {
+          "tag": "found the total for both people",
+          "value": "18"
+        }
+      ],
+      "type": "numeric",
+      "unit": "moves",
+      "why": "Five times as many means 5 groups of 3. Five times three is 15, so Ayush knows 15 moves."
+    },
+    {
+      "accept": [
+        "24"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Skip count by 4s: 4, 8, 12, and so on. What is the 6th multiple of 4?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too few",
+          "value": "20"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "28"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "10"
+        }
+      ],
+      "type": "numeric",
+      "why": "The 6th multiple of 4 is 6 times 4. Counting by fours goes 4, 8, 12, 16, 20, 24, so the answer is 24."
+    },
+    {
+      "accept": [
+        "57"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "An astronaut in training runs on a treadmill. Day 1 is 15 minutes, day 2 is 22 minutes, day 3 is 29 minutes, and day 4 is 36 minutes. If the pattern keeps going, how many minutes will she run on day 7?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "counted one term too few",
+          "value": "50"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "64"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "43"
+        }
+      ],
+      "type": "numeric",
+      "unit": "minutes",
+      "why": "The pattern adds 7 minutes each day. Day 5 is 43, day 6 is 50, and day 7 is 57 minutes."
+    },
+    {
+      "accept": [
+        "50"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A pattern starts at 80. The rule is subtract 6. What is the 6th number in the pattern?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too few",
+          "value": "56"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "44"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "110"
+        }
+      ],
+      "type": "numeric",
+      "why": "Start at 80 and take away 6 each time: 80, 74, 68, 62, 56, 50. The 6th number is 50."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "assumed adding always switches even and odd",
+        "2": "confused the rule with the terms",
+        "3": "looked only at the first number"
+      },
+      "choices": [
+        "The numbers switch between even and odd.",
+        "Every number is even.",
+        "Every number is a multiple of 4.",
+        "Every number ends in 2."
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush counts how many minutes he plays piano each day: 2, 6, 10, 14, 18. The rule is add 4. Which feature does this pattern show?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "piano",
+      "type": "mc",
+      "why": "The pattern starts at 2, which is even, and adding 4 to an even number always gives another even number. So every number is even. They are not all multiples of 4, because 2 and 6 are not."
+    },
+    {
+      "accept": [
+        "398"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Dad's phone takes 64 photos each day of a trip. The trip lasts 7 days. At the end, he deletes 50 blurry photos. How many photos are left?",
+      "skill": "6-4",
+      "skillTitle": "Multiply 2-Digit by 1-Digit Factors",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "448"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "378"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "21"
+        }
+      ],
+      "type": "numeric",
+      "unit": "photos",
+      "why": "First multiply: 7 times 60 is 420 and 7 times 4 is 28, so 64 times 7 is 448 photos. Then take away 50 blurry ones. 448 minus 50 is 398 photos left."
+    },
+    {
+      "accept": [
+        "936"
+      ],
+      "example": "To find 221 times 4, multiply each place. 4 times 200 is 800, 4 times 20 is 80, and 4 times 1 is 4. Add them up: 800 plus 80 plus 4 is 884.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Ayush's Linux computer backs up 312 files every hour. How many files does it back up in 3 hours?",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "added instead of multiplying",
+          "value": "315"
+        },
+        {
+          "tag": "forgot to multiply the hundreds",
+          "value": "336"
+        },
+        {
+          "tag": "multiplied by the wrong number",
+          "value": "624"
+        }
+      ],
+      "type": "numeric",
+      "unit": "files",
+      "why": "Multiply each place by 3. Three times 300 is 900, three times 10 is 30, and three times 2 is 6. Add them: 900 plus 30 plus 6 is 936 files."
+    },
+    {
+      "accept": [
+        "800"
+      ],
+      "example": "To find 30 times 20, first do the basic fact 3 times 2, which is 6. There is one zero in 30 and one zero in 20, so write two zeros after the 6. So 30 times 20 is 600.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Multiply: 40 × 20",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "80"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "8,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "60"
+        }
+      ],
+      "type": "numeric",
+      "why": "First do the basic fact: 4 times 2 is 8. There is one zero in 40 and one zero in 20, so put two zeros after the 8. Forty times twenty is 800."
+    }
+  ]
+}

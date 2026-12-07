@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-22",
+  "domain": "history",
+  "level": 4.8,
+  "passage": "Before 1883, nearly every town in the United States kept its own time. People set their clocks by the sun, so noon in one city arrived minutes later than noon in the city next door. For farmers this hardly mattered. For railroads it was a mess. A single rail line might pass through dozens of local times, and printed schedules turned into puzzles that even station agents struggled to read. Worse, two trains sharing one track could each believe they were on time and still meet head-on. On November 18, 1883, the railroad companies divided the country into four standard zones. At noon, telegraph signals flashed the new time outward, and station clocks were nudged forward or back. Congress did not make the zones law until 1918.",
+  "passageTitle": "The Day America Set Its Clocks",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "railroad",
+        "reached",
+        "Chicago",
+        "snow"
+      ],
+      "italic": "The railroad reached Chicago before the first snow.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Which word in this sentence is a proper noun?",
+      "skill": "grammar",
+      "why": "Chicago is the name of one particular city, and a noun that names one particular place is a proper noun, so it starts with a capital letter."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "the conductor's watches",
+        "the conductors' watches",
+        "the conductors's watches",
+        "the conductors watches"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "The watches belong to several conductors. Which group of words says that correctly?",
+      "skill": "possession",
+      "why": "The word conductors is already plural, so you leave the s alone and put the apostrophe after it to show the watches belong to all of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "distance",
+        "number",
+        "speed",
+        "time"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "A chronometer is a very exact clock, and events in chronological order are lined up from earliest to latest. What does the Greek root chron mean?",
+      "skill": "vocabulary",
+      "why": "The root chron means time, which is why a chronometer measures time and chronological order puts events in the order they happened."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The train made a six hour trip to the coast.",
+        "The train made a six-hour trip to the coast.",
+        "The train made a six-hour-trip to the coast.",
+        "The train-made a six hour trip to the coast."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 4,
+      "prompt": "Which sentence uses a hyphen correctly?",
+      "skill": "punctuation",
+      "why": "The words six and hour work together as one description of the trip, so a hyphen joins them into six-hour, and the word trip stays separate."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "the city's stations",
+        "the citys' stations",
+        "the cities' stations",
+        "the cities's stations"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "More than one city built a new station. Which group of words names the stations of all those cities correctly?",
+      "skill": "possession",
+      "why": "The plural of city is cities, and once the word is cities you add only an apostrophe at the end to show the stations belong to more than one city."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The signal flashed at noon every clock in the station moved.",
+        "The signal flashed at noon, and every clock in the station moved.",
+        "When the signal flashed at noon, every clock in the station moved.",
+        "The signal flashed at noon."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 6,
+      "prompt": "A run-on crowds two complete thoughts together without the punctuation that should separate them. Which sentence is a run-on?",
+      "skill": "grammar",
+      "why": "The sentence that goes straight from the word noon to the word every holds two complete thoughts with nothing between them, so it needs a comma and the word and, or else a period."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The passenger's bags filled the rack.",
+        "The passengers bags filled the rack.",
+        "The passenger's bag's filled the rack.",
+        "The passengers' bags filled the rack."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 7,
+      "prompt": "Several passengers left bags on the rack. Which sentence shows that the bags belong to all of them?",
+      "skill": "possession",
+      "why": "Because more than one passenger owns bags, the word passengers keeps its s and takes an apostrophe at the very end."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "A single rail line passed through dozens of different local times.",
+        "Trains ran only at night, when clocks were hard to read.",
+        "Each railroad company printed its schedules in a different language.",
+        "Most station agents had never learned to tell time."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, why were railroad schedules so hard to read before 1883?",
+      "skill": "comprehension",
+      "why": "The passage says one rail line might pass through dozens of local times, so a single trip had to be printed using many different town clocks."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "A letter was mailed to every station in the country.",
+        "Each town held a vote on which time to keep.",
+        "Telegraph signals flashed the new time outward at noon.",
+        "Congress passed a law that same morning."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "How did the new standard time reach station clocks on November 18, 1883?",
+      "skill": "comprehension",
+      "why": "The passage says that at noon telegraph signals carried the new time outward, and then station clocks were nudged forward or back to match."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Towns ignored the zones completely until 1918.",
+        "The railroads set the country's time for years before the government made it official.",
+        "The railroads had to give up the zones after only a few months.",
+        "Every town went back to sun time in 1884."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says Congress did not make the zones law until 1918. What does that detail suggest?",
+      "skill": "comprehension",
+      "why": "The zones were already in use for about thirty-five years before the law arrived, so it was the railroads, not the government, that were keeping time for the country."
+    }
+  ]
+}
