@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-07",
+  "unit": "Unit 3, Day 6",
+  "score": 11,
+  "total": 20,
+  "words": [
+    {
+      "word": "pattern",
+      "kind": "new",
+      "attempts": [
+        "pattern"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "hunger",
+      "kind": "new",
+      "attempts": [
+        "hungger",
+        "hunger"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "error",
+      "kind": "new",
+      "attempts": [
+        "errer",
+        "error"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "renumber",
+      "kind": "new",
+      "attempts": [
+        "renumber"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "silver",
+      "kind": "new",
+      "attempts": [
+        "silver"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "servant",
+      "kind": "new",
+      "attempts": [
+        "servent",
+        "severnt",
+        "sevent"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "effortless",
+      "kind": "new",
+      "attempts": [
+        "efertless",
+        "effrtless",
+        "efertless"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "important",
+      "kind": "new",
+      "attempts": [
+        "impoetent",
+        "importent",
+        "importent"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "alarm",
+      "kind": "new",
+      "attempts": [
+        "alarm"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "afford",
+      "kind": "new",
+      "attempts": [
+        "afford"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "disturb",
+      "kind": "new",
+      "attempts": [
+        "disterb",
+        "diaterbed",
+        "disturb"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "explore",
+      "kind": "new",
+      "attempts": [
+        "explore"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "reserve",
+      "kind": "new",
+      "attempts": [
+        "reserve"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "centerpiece",
+      "kind": "review",
+      "attempts": [
+        "centerpises",
+        "centerpice",
+        "centerpise"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "modernize",
+      "kind": "review",
+      "attempts": [
+        "modernize"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "marketplace",
+      "kind": "review",
+      "attempts": [
+        "marketplace"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "absorbed",
+      "kind": "review",
+      "attempts": [
+        "absorbed"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "harvested",
+      "kind": "review",
+      "attempts": [
+        "harversted",
+        "harversted",
+        "harvwrsted"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "thirsty",
+      "kind": "review",
+      "attempts": [
+        "thisty",
+        "thisty",
+        "thisty"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "perfect",
+      "kind": "review",
+      "attempts": [
+        "perfect"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    }
+  ],
+  "felt": null,
+  "completedAt": "2026-12-07T22:35:09.173Z",
+  "source": "app",
+  "late": false
+}
