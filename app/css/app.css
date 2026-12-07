@@ -236,12 +236,22 @@ details.passage p { margin-top: 10px; }
 .spellbox { min-height: 58px; display: flex; flex-wrap: wrap; gap: 5px; align-items: center; padding: 8px 10px; border: 1.5px solid var(--rule); border-radius: 11px; background: var(--card); }
 .spellbox .tile { min-width: 30px; height: 40px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700; border-bottom: 3px solid var(--accent); }
 .spellhint { color: var(--ink-soft); }
-.kbd { display: flex; flex-direction: column; gap: 7px; user-select: none; -webkit-user-select: none; }
+.kbd { display: flex; flex-direction: column; gap: 9px; user-select: none; -webkit-user-select: none;
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+  padding: 10px 4px calc(14px + env(safe-area-inset-bottom));
+  background: #e4e2dc; border-top: 1px solid var(--rule); }
 .kbrow { display: flex; gap: 5px; justify-content: center; }
-.key { flex: 1 1 0; max-width: 44px; height: 50px; font: inherit; font-size: 1.25rem; font-weight: 700; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; cursor: pointer; touch-action: manipulation; padding: 0; }
-.key:active { background: var(--accent); color: var(--accent-ink); }
-.key.wide { flex: 1.6 1 0; max-width: 70px; }
-
-/* keyboard sits at the bottom of the screen, where thumbs are */
-.kbd { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 10px 6px calc(12px + env(safe-area-inset-bottom)); background: var(--card); border-top: 1px solid var(--rule); box-shadow: 0 -4px 14px rgba(0,0,0,.08); }
-body.has-kbd .wrap { padding-bottom: 230px; }
+.kbrow.inset { padding: 0 5%; }
+.key { flex: 1 1 0; height: 58px; padding: 0; font: inherit; font-family: Roboto, var(--font-ui); font-size: 1.65rem; font-weight: 500;
+  color: #1c1c1c; background: #ffffff; border: none; border-radius: 9px; box-shadow: 0 1px 0 rgba(0,0,0,.18);
+  cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.key:active { background: #cfd8e6; }
+.key.side { flex: 1.45 1 0; background: #cfd3da; font-size: 1.5rem; }
+.key.enter { flex: 0 1 46%; margin-left: auto; height: 58px; border-radius: 29px; background: var(--accent); color: var(--accent-ink); font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; }
+.key.enter:disabled { opacity: .45; }
+@media (prefers-color-scheme: dark) {
+  .kbd { background: #1e1f22; }
+  .key { background: #3b3d42; color: #f1f1f1; box-shadow: none; }
+  .key.side { background: #2c2e32; }
+}
+body.has-kbd .wrap { padding-bottom: 320px; }

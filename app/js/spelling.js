@@ -22,30 +22,31 @@ function speakWord(w) {
 
 const ROWS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"];
 
+// Laid out like the phone's own keyboard: big keys across the full width,
+// delete on the right of the bottom letter row, and Check where Enter is.
 function keyboard(press) {
   const kb = el("div", "kbd");
+  const key = (label, cls, onTap, aria) => {
+    const b = el("button", "key" + (cls ? " " + cls : ""), label);
+    b.type = "button";
+    if (aria) b.setAttribute("aria-label", aria);
+    // pointerdown reacts the moment a finger lands, like a real keyboard
+    b.addEventListener("pointerdown", (e) => { e.preventDefault(); if (!b.disabled) onTap(); });
+    b.addEventListener("click", (e) => { if (e.detail === 0 && !b.disabled) onTap(); }); // keyboard/accessibility
+    return b;
+  };
   ROWS.forEach((letters, r) => {
-    const row = el("div", "kbrow");
-    for (const ch of letters) {
-      const b = el("button", "key", ch);
-      b.type = "button";
-      b.addEventListener("click", () => press(ch));
-      row.appendChild(b);
-    }
-    if (r === 2) {
-      const ap = el("button", "key", "'");
-      ap.type = "button";
-      ap.setAttribute("aria-label", "apostrophe");
-      ap.addEventListener("click", () => press("'"));
-      row.appendChild(ap);
-      const bk = el("button", "key wide", "⌫");
-      bk.type = "button";
-      bk.setAttribute("aria-label", "delete");
-      bk.addEventListener("click", () => press("back"));
-      row.appendChild(bk);
-    }
+    const row = el("div", "kbrow" + (r === 1 ? " inset" : ""));
+    if (r === 2) row.appendChild(key("'", "side", () => press("'"), "apostrophe"));
+    for (const ch of letters) row.appendChild(key(ch.toUpperCase(), null, () => press(ch)));
+    if (r === 2) row.appendChild(key("⌫", "side", () => press("back"), "delete"));
     kb.appendChild(row);
   });
+  const last = el("div", "kbrow");
+  const check = key("Check", "enter", () => press("check"), "check");
+  last.appendChild(check);
+  kb.appendChild(last);
+  kb.check = check;
   return kb;
 }
 
@@ -123,12 +124,7 @@ export async function renderSpelling(root, date, opts) {
     const err = el("p", "error hidden");
     stage.appendChild(err);
 
-    const row = el("div", "actions");
-    row.appendChild(el("span"));
-    const check = el("button", "btn", "Check");
-    check.type = "button";
-    check.disabled = true;
-    row.appendChild(check);
+    let check;
 
     function redraw() {
       clear(display);
@@ -138,12 +134,13 @@ export async function renderSpelling(root, date, opts) {
     }
     function press(k) {
       if (busy) return;
+      if (k === "check") { if (!check.disabled) check.click(); return; }
       if (k === "back") typed = typed.slice(0, -1);
       else if (typed.length < 24) typed += k;
       redraw();
     }
-    stage.appendChild(row);
     const kb = keyboard(press);
+    check = kb.check;
     stage.appendChild(kb);
     document.body.classList.add("has-kbd");
     redraw();
