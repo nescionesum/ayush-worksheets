@@ -229,7 +229,9 @@ details.passage p { margin-top: 10px; }
 .entry input.spell { width: 100%; font-family: var(--font-ui); font-size: 1.6rem; letter-spacing: 0.04em; }
 .pip.done-later { background: #d9a400; }
 .pip.retry { background: transparent; border: 1.5px dashed var(--wrong); height: 8px; }
-.spelled strong { font-size: 1.5rem; letter-spacing: 0.06em; }
+.typed, .spelled { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.wrongword { font-size: 2.2rem; letter-spacing: 0.08em; color: var(--wrong); text-decoration: line-through; text-decoration-thickness: 2px; }
+.rightword { font-size: 2.2rem; letter-spacing: 0.08em; color: var(--right); }
 
 .spellbox { min-height: 58px; display: flex; flex-wrap: wrap; gap: 5px; align-items: center; padding: 8px 10px; border: 1.5px solid var(--rule); border-radius: 11px; background: var(--card); }
 .spellbox .tile { min-width: 30px; height: 40px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: 700; border-bottom: 3px solid var(--accent); }
@@ -239,3 +241,7 @@ details.passage p { margin-top: 10px; }
 .key { flex: 1 1 0; max-width: 44px; height: 50px; font: inherit; font-size: 1.25rem; font-weight: 700; color: var(--ink); background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; cursor: pointer; touch-action: manipulation; padding: 0; }
 .key:active { background: var(--accent); color: var(--accent-ink); }
 .key.wide { flex: 1.6 1 0; max-width: 70px; }
+
+/* keyboard sits at the bottom of the screen, where thumbs are */
+.kbd { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; padding: 10px 6px calc(12px + env(safe-area-inset-bottom)); background: var(--card); border-top: 1px solid var(--rule); box-shadow: 0 -4px 14px rgba(0,0,0,.08); }
+body.has-kbd .wrap { padding-bottom: 230px; }

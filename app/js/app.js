@@ -20,6 +20,7 @@ route();
 
 async function route() {
   document.body.removeAttribute("data-subject");
+  document.body.classList.remove("has-kbd");
   window.scrollTo(0, 0);
   if (!lsGet("appKey")) return setup();
   const [, kind, date] = (location.hash || "#/").slice(1).split("/");

@@ -142,8 +142,10 @@ export async function renderSpelling(root, date, opts) {
       else if (typed.length < 24) typed += k;
       redraw();
     }
-    stage.appendChild(keyboard(press));
     stage.appendChild(row);
+    const kb = keyboard(press);
+    stage.appendChild(kb);
+    document.body.classList.add("has-kbd");
     redraw();
 
     const onKey = (e) => {
@@ -172,15 +174,19 @@ export async function renderSpelling(root, date, opts) {
 
   function showVerdict(i, given, r) {
     const w = words[i];
+    document.body.classList.remove("has-kbd");
     clear(stage);
     drawPips(i);
     const v = el("div", "verdict " + (r.correct ? "is-right" : "is-wrong"));
     v.appendChild(el("b", null, r.correct ? "Correct." : "Not this time."));
     if (!r.correct) {
-      v.appendChild(el("p", null, `You typed: ${given}`));
+      const yt = el("p", "typed");
+      yt.appendChild(document.createTextNode("You typed: "));
+      yt.appendChild(el("strong", "wrongword", given));
+      v.appendChild(yt);
       const sp = el("p", "spelled");
       sp.appendChild(document.createTextNode("It is spelled: "));
-      sp.appendChild(el("strong", null, w.word));
+      sp.appendChild(el("strong", "rightword", w.word));
       v.appendChild(sp);
       v.appendChild(el("p", null, r.done ? "Look at it closely. We will practice it again another day." : "Look at it closely. This word will come back at the end."));
     }
@@ -216,6 +222,7 @@ export async function renderSpelling(root, date, opts) {
   }
 
   function showSummary() {
+    document.body.classList.remove("has-kbd");
     clear(stage);
     drawPips(-1);
     if (result) {
