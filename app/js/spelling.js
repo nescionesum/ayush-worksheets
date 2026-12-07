@@ -20,6 +20,35 @@ function speakWord(w) {
   });
 }
 
+const ROWS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"];
+
+function keyboard(press) {
+  const kb = el("div", "kbd");
+  ROWS.forEach((letters, r) => {
+    const row = el("div", "kbrow");
+    for (const ch of letters) {
+      const b = el("button", "key", ch);
+      b.type = "button";
+      b.addEventListener("click", () => press(ch));
+      row.appendChild(b);
+    }
+    if (r === 2) {
+      const ap = el("button", "key", "'");
+      ap.type = "button";
+      ap.setAttribute("aria-label", "apostrophe");
+      ap.addEventListener("click", () => press("'"));
+      row.appendChild(ap);
+      const bk = el("button", "key wide", "⌫");
+      bk.type = "button";
+      bk.setAttribute("aria-label", "delete");
+      bk.addEventListener("click", () => press("back"));
+      row.appendChild(bk);
+    }
+    kb.appendChild(row);
+  });
+  return kb;
+}
+
 export async function renderSpelling(root, date, opts) {
   const sheet = await api(`sheet/spelling/${date}`);
   const words = sheet.set.words;
@@ -85,17 +114,12 @@ export async function renderSpelling(root, date, opts) {
     stage.appendChild(hear);
     if (!canSpeak) stage.appendChild(el("p", "error", "This phone cannot read words aloud. Ask a grown-up to read them."));
 
-    const entry = el("div", "entry");
-    const inp = document.createElement("input");
-    inp.type = "text";
-    inp.className = "spell";
-    inp.setAttribute("autocomplete", "off");
-    inp.setAttribute("autocorrect", "off");
-    inp.setAttribute("autocapitalize", "none");
-    inp.setAttribute("spellcheck", "false");
-    inp.setAttribute("aria-label", "Type the word");
-    entry.appendChild(inp);
-    stage.appendChild(entry);
+    // Typed letters show as tiles. The phone keyboard never opens, so
+    // autocorrect cannot fill in the answer.
+    let typed = "";
+    const display = el("div", "spellbox");
+    display.setAttribute("aria-live", "polite");
+    stage.appendChild(display);
     const err = el("p", "error hidden");
     stage.appendChild(err);
 
@@ -105,10 +129,31 @@ export async function renderSpelling(root, date, opts) {
     check.type = "button";
     check.disabled = true;
     row.appendChild(check);
-    stage.appendChild(row);
 
-    inp.addEventListener("input", () => { check.disabled = busy || !inp.value.trim(); });
-    inp.addEventListener("keydown", (e) => { if (e.key === "Enter" && !check.disabled) { e.preventDefault(); check.click(); } });
+    function redraw() {
+      clear(display);
+      if (!typed) display.appendChild(el("span", "spellhint", "Tap the letters"));
+      for (const ch of typed) display.appendChild(el("span", "tile", ch));
+      check.disabled = busy || !typed.trim();
+    }
+    function press(k) {
+      if (busy) return;
+      if (k === "back") typed = typed.slice(0, -1);
+      else if (typed.length < 24) typed += k;
+      redraw();
+    }
+    stage.appendChild(keyboard(press));
+    stage.appendChild(row);
+    redraw();
+
+    const onKey = (e) => {
+      if (!document.body.contains(display)) { document.removeEventListener("keydown", onKey); return; }
+      if (e.key === "Enter" && !check.disabled) { e.preventDefault(); check.click(); }
+      else if (e.key === "Backspace") { e.preventDefault(); press("back"); }
+      else if (/^[a-zA-Z']$/.test(e.key)) press(e.key.toLowerCase());
+    };
+    document.addEventListener("keydown", onKey);
+    const inp = { get value() { return typed; } };
     check.addEventListener("click", async () => {
       if (busy || !inp.value.trim()) return;
       busy = true; check.disabled = true; check.textContent = "Checking";
@@ -118,11 +163,11 @@ export async function renderSpelling(root, date, opts) {
         busy = false;
         showVerdict(i, inp.value.trim(), r);
       } catch (e) {
-        busy = false; check.textContent = "Check"; check.disabled = false;
+        busy = false; check.textContent = "Check"; redraw();
         err.textContent = e.message; err.classList.remove("hidden");
       }
     });
-    setTimeout(() => { inp.focus(); speakWord(w); }, 150);
+    setTimeout(() => speakWord(w), 150);
   }
 
   function showVerdict(i, given, r) {
