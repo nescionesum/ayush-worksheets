@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-08",
+  "domain": "technology",
+  "level": 5.2,
+  "passage": "A QR code looks like a scramble of black and white squares, but nothing about it is random. Each tiny square, called a module, stands for one bit of information: black for one, white for zero. Strung together, those bits spell out a web address or a line of text. The three larger squares in the corners are there for the camera. They tell the phone where the code's edges are and which way it is turned, so a code held sideways or upside down still reads correctly. Part of the pattern carries no message at all. It holds extra copies of the information, which is why a code can be smudged, torn, or partly covered by a sticker and still scan on the first try.",
+  "passageTitle": "The Squares That Hold a Message",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "help",
+        "the corners",
+        "The three black squares in the corners",
+        "help the camera"
+      ],
+      "italic": "The three black squares in the corners help the camera.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "The subject of a sentence names who or what the sentence is about. Which words make up the subject below?",
+      "skill": "grammar",
+      "why": "The sentence tells you what the three black squares in the corners do, so those words together name what the sentence is about and they are the subject."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "\"The sticker tore the corner,\" Dad said.",
+        "\"The sticker tore the corner\", Dad said.",
+        "\"The sticker tore the corner.\" Dad said.",
+        "\"The sticker tore the corner\" Dad said."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "Which sentence punctuates the spoken words correctly when the speaker is named at the end?",
+      "skill": "punctuation",
+      "why": "The words Dad spoke end with a comma that sits inside the closing quotation mark, and the period that ends the whole sentence comes after the word said."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "fold",
+        "open",
+        "cover",
+        "turn"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "When you invert a cup you turn it upside down, and to convert a sofa into a bed is to turn it into something else. What does the Latin root vert mean?",
+      "skill": "vocabulary",
+      "why": "The root vert means turn, which is why inverting a cup turns it upside down and why converting a sofa turns it into a bed."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The bikes belong to one of the twins.",
+        "The bikes belong to both of the twins.",
+        "The twins want to borrow the bikes.",
+        "The bikes belong to the garage."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 4,
+      "prompt": "Read this sentence. The twins' bikes are leaning against the garage. Which sentence means the same thing?",
+      "skill": "possession",
+      "why": "The word twins already means two people, and the apostrophe sitting after the s shows that the bikes belong to both of them."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "There phones scanned the code, and their going to order now.",
+        "Their phones scanned the code, and there going to order now.",
+        "Their phones scanned the code, and they're going to order now.",
+        "They're phones scanned the code, and their going to order now."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Which sentence uses there, their, and they're correctly?",
+      "skill": "grammar",
+      "why": "The word their shows that the phones belong to them, and they're is the short way of saying they are going to order now."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The coach's whistle hung beside the door.",
+        "The coaches' whistle hung beside the door.",
+        "The coaches whistle hung beside the door.",
+        "The coachs' whistle hung beside the door."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The gym has several coaches. Which sentence shows a whistle that belongs to just one coach?",
+      "skill": "possession",
+      "why": "Only one coach owns the whistle, so you use the single word coach and put the apostrophe before the s."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The code scanned on the first try didn't it?",
+        "The code scanned on the first try, didn't it.",
+        "The code, scanned on the first try didn't it?",
+        "The code scanned on the first try, didn't it?"
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "Which sentence puts the comma in the right place before a short question added at the end?",
+      "skill": "punctuation",
+      "why": "A comma separates the statement from the little question tacked on after it, and because the whole sentence asks something, it finishes with a question mark."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "They hold the web address that the code is carrying.",
+        "They tell the camera where the code's edges are and which way it is turned.",
+        "They store the extra copies of the information.",
+        "They mark the spot where a sticker can safely go."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what are the three larger squares in the corners of a QR code for?",
+      "skill": "comprehension",
+      "why": "The passage says those three corner squares are there for the camera, showing the phone where the edges are and which way the code is turned."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The camera guesses the missing squares from the shape of the corners.",
+        "A torn code turns every white square black so the phone can still read it.",
+        "Part of the pattern holds extra copies of the information.",
+        "The phone compares the code with a picture it saved earlier."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why can a QR code still scan when part of it is smudged or torn?",
+      "skill": "comprehension",
+      "why": "Some of the pattern carries no message of its own, it keeps extra copies of the information, so the phone can still find what it needs when a piece of the code is missing."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Each square adds one small piece of information, and a long string of those pieces spells out the address.",
+        "Each square holds one letter, so a short address needs only a few squares.",
+        "The black squares hold the letters and the white squares hold the numbers.",
+        "The corner squares spell out the address and the rest of the pattern is decoration."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a black square stands for one and a white square stands for zero. Which choice best explains how a pattern of squares can hold a whole web address?",
+      "skill": "comprehension",
+      "why": "One square on its own says almost nothing, but the passage says the bits strung together spell out a web address, so it takes a long string of black and white squares to hold the whole thing."
+    }
+  ]
+}

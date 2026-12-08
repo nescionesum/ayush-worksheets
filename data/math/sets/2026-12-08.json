@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-08",
+  "leap": [
+    "6-1",
+    "6-2"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "8,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Estimate 5,374 + 3,428 by rounding each number to the nearest thousand, then adding.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact sum instead of estimating",
+          "value": "8,802"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "9,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "8,800"
+        }
+      ],
+      "type": "numeric",
+      "why": "5,374 rounds down to 5,000 because it has 3 hundreds. 3,428 rounds down to 3,000 because it has 4 hundreds. Five thousand plus three thousand is about 8,000."
+    },
+    {
+      "accept": [
+        "5,243"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Ayush rides his bike 1,998 meters to the park, then 3,245 meters around the trail. How many meters does he ride in all? Hint: 1,998 is 2 less than 2,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "5,245"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "5,247"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "4,133"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "Two thousand plus 3,245 is 5,245. But 2,000 is 2 more than 1,998, so take 2 away. Ayush rides 5,243 meters."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "subtracted instead of adding",
+        "2": "added instead of subtracting",
+        "3": "stopped after the first step"
+      },
+      "choices": [
+        "r = 18 − 6 − 4",
+        "r = 18 + 6 − 4",
+        "r = 18 + 6 + 4",
+        "r = 18 + 6"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Ayush's coding club has 18 robots. They build 6 more robots. Then 4 robots break. Which equation shows r, the number of robots that still work?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "coding",
+      "type": "mc",
+      "why": "Building more robots means adding 6, and broken robots means taking away 4. So r equals 18 plus 6 minus 4. That makes 20 robots that still work."
+    },
+    {
+      "accept": [
+        "5"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A real rocket is 40 meters tall. That is 8 times as tall as a model rocket. How tall is the model rocket?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "320"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "32"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "48"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "The real rocket is 8 times as tall, so split 40 into 8 equal parts. Forty divided by 8 is 5, so the model rocket is 5 meters tall."
+    },
+    {
+      "accept": [
+        "41"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A dot pattern grows the same way each time. Figure 1 has 5 dots, Figure 2 has 9 dots, and Figure 3 has 13 dots. How many dots will Figure 10 have?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "45"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "37"
+        },
+        {
+          "tag": "multiplied the rule by the term number",
+          "value": "40"
+        },
+        {
+          "tag": "found the next number instead of the one asked",
+          "value": "17"
+        }
+      ],
+      "type": "numeric",
+      "unit": "dots",
+      "why": "Each figure has 4 more dots than the one before. From Figure 1 to Figure 10 you add 4 nine times, which is 36 more dots. Five plus 36 is 41 dots."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "ordered from least to greatest",
+        "1": "compared digits out of place-value order",
+        "3": "compared the ones digits first"
+      },
+      "choices": [
+        "405,628, 405,862, 450,268, 450,826",
+        "450,268, 450,826, 405,862, 405,628",
+        "450,826, 450,268, 405,862, 405,628",
+        "450,826, 450,268, 405,628, 405,862"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Four Android apps were downloaded 405,862 times, 450,268 times, 405,628 times, and 450,826 times. Which list shows these numbers from greatest to least?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "phones",
+      "type": "mc",
+      "why": "Two numbers start with 450 thousand, so they are the biggest. Between them, 8 hundreds beats 2 hundreds, so 450,826 comes first. Then 405,862 beats 405,628 because 8 hundreds is more than 6 hundreds. The order is 450,826, then 450,268, then 405,862, then 405,628."
+    },
+    {
+      "accept": [
+        "4,538"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Subtract: 8,005 − 3,467",
+      "skill": "3-7",
+      "skillTitle": "Understand a Subtraction Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "5,462"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "11,472"
+        },
+        {
+          "tag": "regrouped but forgot to subtract the 1",
+          "value": "4,638"
+        }
+      ],
+      "type": "numeric",
+      "why": "You cannot take 7 from 5, and the tens and hundreds are zeros, so regroup from the thousands. 8,005 becomes 7 thousands, 9 hundreds, 9 tens and 15 ones. Then subtract each place to get 4,538. Check it: 4,538 plus 3,467 is 8,005."
+    },
+    {
+      "accept": [
+        "172"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Ayush's piano book has 7 sections with 38 songs in each section. He has already learned 94 of the songs. How many songs does he still need to learn?",
+      "skill": "6-4",
+      "skillTitle": "Multiply 2-Digit by 1-Digit Factors",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "266"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "360"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "122"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "45"
+        }
+      ],
+      "type": "numeric",
+      "unit": "songs",
+      "why": "First multiply: 7 times 30 is 210 and 7 times 8 is 56, so 7 times 38 is 266 songs. Then take away the 94 he already knows. 266 minus 94 is 172 songs left to learn."
+    },
+    {
+      "accept": [
+        "3,000"
+      ],
+      "example": "To find 8 times 50, first do the basic fact 8 times 5, which is 40. Then write the one zero from 50 after the 40. So 8 times 50 is 400.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Ayush's Linux laptop downloads 500 megabytes of updates each night. How many megabytes does it download in 6 nights?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "300"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "30,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "506"
+        }
+      ],
+      "type": "numeric",
+      "unit": "megabytes",
+      "why": "First do the basic fact: 6 times 5 is 30. Then write the two zeros from 500 after the 30. That makes 3,000 megabytes. The zero in 30 is from the basic fact, so keep it."
+    },
+    {
+      "accept": [
+        "4,200"
+      ],
+      "example": "To estimate 3 times 286, round 286 to 300. Three times 3 is 9, so three times 300 is 900. The estimate is 900.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Each level of Ayush's coding game uses 712 blocks of code. Estimate how many blocks 6 levels use by rounding 712 to the nearest hundred, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "4,272"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "4,800"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "420"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "4,260"
+        }
+      ],
+      "type": "numeric",
+      "unit": "blocks",
+      "why": "712 rounds down to 700 because it has only 1 ten. Six times 7 is 42, so six times 700 is 4,200. The game uses about 4,200 blocks."
+    }
+  ]
+}
