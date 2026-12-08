@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-08",
+  "score": 8,
+  "total": 8,
+  "leapRight": 2,
+  "leapTotal": 2,
+  "perSkill": {
+    "3-1": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Estimate Sums or Differences"
+    },
+    "3-2": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Strategies to Add Multi-Digit Numbers"
+    },
+    "3-8": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Represent and Solve Multi-Step Problems"
+    },
+    "4-4": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Solve Comparison Problems Using Division"
+    },
+    "5-4": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Number or Shape Patterns"
+    },
+    "2-3": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Compare Multi-Digit Numbers"
+    },
+    "3-7": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand a Subtraction Algorithm Involving Regrouping"
+    },
+    "6-4": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Multiply 2-Digit by 1-Digit Factors"
+    },
+    "6-1": {
+      "right": 1,
+      "total": 1,
+      "kind": "leap",
+      "title": "Multiply by Multiples of 10, 100, or 1,000"
+    },
+    "6-2": {
+      "right": 1,
+      "total": 1,
+      "kind": "leap",
+      "title": "Estimate Products"
+    }
+  },
+  "responses": [
+    {
+      "n": 1,
+      "skill": "3-1",
+      "kind": "review",
+      "type": "numeric",
+      "given": "8,000",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 2,
+      "skill": "3-2",
+      "kind": "review",
+      "type": "numeric",
+      "given": "5,243",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 3,
+      "skill": "3-8",
+      "kind": "review",
+      "type": "mc",
+      "given": 1,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 4,
+      "skill": "4-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "5",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 5,
+      "skill": "5-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "41",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 6,
+      "skill": "2-3",
+      "kind": "review",
+      "type": "mc",
+      "given": 2,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 7,
+      "skill": "3-7",
+      "kind": "review",
+      "type": "numeric",
+      "given": "4538",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 8,
+      "skill": "6-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "172",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 9,
+      "skill": "6-1",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "3000",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 10,
+      "skill": "6-2",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "4200",
+      "correct": true,
+      "errorTag": null
+    }
+  ],
+  "felt": "easy",
+  "completedAt": "2026-12-08T20:04:24.375Z",
+  "source": "app",
+  "late": false
+}
