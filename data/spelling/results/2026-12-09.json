@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-09",
+  "unit": "Unit 3, review",
+  "score": 1,
+  "total": 6,
+  "words": [
+    {
+      "word": "servant",
+      "kind": "review",
+      "attempts": [
+        "servent",
+        "servant"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "effortless",
+      "kind": "review",
+      "attempts": [
+        "efettless",
+        "effortless"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "important",
+      "kind": "review",
+      "attempts": [
+        "importent",
+        "importent",
+        "importent"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "centerpiece",
+      "kind": "review",
+      "attempts": [
+        "cinterpice",
+        "centerpiece"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "harvested",
+      "kind": "review",
+      "attempts": [
+        "havested",
+        "havwrated",
+        "havested"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "thirsty",
+      "kind": "review",
+      "attempts": [
+        "thirsty"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    }
+  ],
+  "felt": null,
+  "completedAt": "2026-12-09T22:33:26.529Z",
+  "source": "app",
+  "late": false
+}
