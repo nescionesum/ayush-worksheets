@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-09",
+  "domain": "science",
+  "level": 5.3,
+  "passage": "A bat hunting at night is listening to echoes rather than looking for its meal. As it flies, it shouts out pulses of sound so high that human ears cannot catch them, dozens of times a second. Each pulse spreads out, strikes whatever is in its path, and bounces back. The bat's brain measures how long the echo took to return, and that delay tells it how far away the object sits. A faint, fluttering echo means a moth. A flat, wide echo means a wall. When the bat closes in, it speeds up its calls until they run together in a buzz, and the stream of echoes shows the insect's every turn. In total darkness, a bat can snatch a moth out of the air.",
+  "passageTitle": "Hunting by Echo",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "hungry",
+        "bat",
+        "moths",
+        "pond"
+      ],
+      "italic": "The hungry bat chased three moths across the pond.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A plural noun names more than one person, place, or thing. Which word in the sentence below is a plural noun?",
+      "skill": "grammar",
+      "why": "The word moths names more than one moth, so moths is the plural noun. The words bat and pond each name only one thing, and hungry describes the bat."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The moth's wings were pale and dusty.",
+        "The moths wings were pale and dusty.",
+        "The moths' wings were pale and dusty.",
+        "The moths's wings were pale and dusty."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "One moth landed on the window screen. Which sentence shows the wings of that single moth?",
+      "skill": "possession",
+      "why": "Only one moth owns the wings, so you use the single word moth and put the apostrophe before the s."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "swing",
+        "stretch",
+        "tie",
+        "hang"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 3,
+      "prompt": "A pendant hangs from a chain around your neck, and a pendulum hangs inside a tall clock and swings back and forth. What does the Latin root pend mean?",
+      "skill": "vocabulary",
+      "why": "The root pend means hang, which is why a pendant hangs from a chain and why a pendulum hangs inside a clock, the same way a bat hangs from a beam."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Dear Dr. Ortiz,",
+        "Dear Dr. Ortiz:",
+        "Dear, Dr. Ortiz:",
+        "Dear Dr. Ortiz."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 4,
+      "prompt": "Which greeting is punctuated correctly at the top of a business letter, the kind you would write to a scientist you have never met?",
+      "skill": "punctuation",
+      "why": "A business letter opens with a colon, the mark made of two dots stacked up, right after the person's name. A friendly letter to someone you already know takes a comma there instead."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The bat flew over the pond.",
+        "The bat will fly over the pond.",
+        "The bat is flying over the pond.",
+        "The bat had flown over the pond."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Which sentence tells about something that is happening right now?",
+      "skill": "grammar",
+      "why": "The words is flying show the action going on at this very moment. Flew and had flown already happened, and will fly has not happened yet."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Change bats to bat's.",
+        "Change bats to bats's.",
+        "Leave the sentence the way it is.",
+        "Change bats to bats'."
+      ],
+      "italic": "The bats wings beat so fast that they blur.",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The sentence below is about more than one bat, and it has one mistake. Which change fixes it?",
+      "skill": "possession",
+      "why": "The wings belong to more than one bat, so the plural word bats keeps its s and takes an apostrophe right after that s."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Whose flashlight is this, and who's coming with me to the cave?",
+        "Who's flashlight is this, and whose coming with me to the cave?",
+        "Whose flashlight is this, and whose coming with me to the cave?",
+        "Who's flashlight is this, and who's coming with me to the cave?"
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "Which sentence uses whose and who's correctly?",
+      "skill": "punctuation",
+      "why": "The word whose asks which person owns the flashlight, and who's is the short way of saying who is coming with me."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "How loud its own call was when it left.",
+        "How long the echo took to come back.",
+        "How warm the air is between the bat and the object.",
+        "How many insects are flying nearby."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what does the bat's brain measure to work out how far away an object is?",
+      "skill": "comprehension",
+      "why": "The passage says the bat's brain measures how long the echo took to return, and that small delay is what tells the bat how far away the object sits."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The faster calls are loud enough to stun the insect.",
+        "The buzzing sound warns other bats to stay away.",
+        "Speeding up lets the bat fly faster than the moth can.",
+        "More calls mean more echoes, so the bat can follow the insect's every turn."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why does the bat speed up its calls as it closes in on an insect?",
+      "skill": "comprehension",
+      "why": "Every call sends back another echo, so calling faster gives the bat a steady stream of echoes and it can follow each turn the insect makes."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The echoes sound different, so the bat can tell a meal from a barrier before it reaches either one.",
+        "The bat remembers the inside of the cave from flying there during the day.",
+        "Walls send back no echo at all, so only the moth shows up.",
+        "The bat watches for walls with its eyes and uses echoes only for insects."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a faint, fluttering echo means a moth and a flat, wide echo means a wall. Which choice best explains how a bat can chase its dinner in the dark without crashing?",
+      "skill": "comprehension",
+      "why": "A soft fluttering echo and a flat wide echo do not sound alike, so the bat knows which one is food and which one is a wall while there is still time to turn."
+    }
+  ]
+}

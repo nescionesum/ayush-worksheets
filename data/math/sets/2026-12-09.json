@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-09",
+  "leap": [
+    "6-1",
+    "6-2"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "3,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Ayush's karate school sold 7,286 raffle tickets last year and 3,741 raffle tickets this year. Estimate how many more tickets were sold last year by rounding each number to the nearest thousand, then subtracting.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "found the exact difference instead of estimating",
+          "value": "3,545"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "4,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "3,600"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "11,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "tickets",
+      "why": "7,286 rounds down to 7,000 because it has 2 hundreds. 3,741 rounds up to 4,000 because it has 7 hundreds. Seven thousand minus four thousand is about 3,000 more tickets."
+    },
+    {
+      "accept": [
+        "8,354"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Add: 5,996 + 2,358. Hint: 5,996 is 4 less than 6,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "8,358"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "8,362"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "7,244"
+        }
+      ],
+      "type": "numeric",
+      "why": "Six thousand plus 2,358 is 8,358. But 6,000 is 4 more than 5,996, so take 4 away. The sum is 8,354."
+    },
+    {
+      "accept": [
+        "32"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A space museum has 26 model rockets. It gets 15 more model rockets. Then it sends 9 of them to another museum. How many model rockets does the space museum have now?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "41"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "50"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "2"
+        }
+      ],
+      "type": "numeric",
+      "unit": "rockets",
+      "why": "First add the new rockets: 26 plus 15 is 41. Then take away the 9 that were sent away: 41 minus 9 is 32 model rockets."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Dad's Android phone has 63 apps. That is 7 times as many apps as Ayush's old tablet has. How many apps does the old tablet have?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "441"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "56"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "70"
+        }
+      ],
+      "type": "numeric",
+      "unit": "apps",
+      "why": "The phone has 7 times as many apps, so split 63 into 7 equal groups. Sixty-three divided by 7 is 9, so the old tablet has 9 apps."
+    },
+    {
+      "accept": [
+        "7,788"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Add: 4,512 + 3,276",
+      "skill": "3-3",
+      "skillTitle": "Understand an Addition Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted instead of adding",
+          "value": "1,236"
+        },
+        {
+          "tag": "made an addition error",
+          "value": "7,778"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add each place starting with the ones. 2 plus 6 is 8, 1 plus 7 is 8, 5 plus 2 is 7, and 4 plus 3 is 7. The sum is 7,788."
+    },
+    {
+      "accept": [
+        "25,000"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A bike tour is 24,563 meters long. Round 24,563 to the nearest thousand.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "24,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "24,600"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "20,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "Look at the thousands digit, 4, and the digit just to its right, 5. Since 5 means round up, the 4 becomes a 5 and the digits after it become zeros. So 24,563 rounds to 25,000 meters."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "left out 1 and the number itself",
+        "2": "missed a factor pair",
+        "3": "listed multiples instead of factors"
+      },
+      "choices": [
+        "1, 2, 4, 7, 8, 14, 28, 56",
+        "2, 4, 7, 8, 14, 28",
+        "1, 2, 4, 8, 14, 28, 56",
+        "56, 112, 168, 224"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush's Linux script puts 56 files into folders. Every folder must have the same number of files, with none left over. Which list shows all the factors of 56?",
+      "skill": "5-1",
+      "skillTitle": "Understand Factors of a Number",
+      "theme": "linux",
+      "type": "mc",
+      "why": "Find the factor pairs of 56: 1 and 56, 2 and 28, 4 and 14, and 7 and 8. Putting them all together gives 1, 2, 4, 7, 8, 14, 28 and 56."
+    },
+    {
+      "accept": [
+        "7,353"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A music store sells 1,248 piano books each month for 6 months. Then customers return 135 of the books. How many piano books did the store sell in the end?",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "7,488"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "7,623"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "6,113"
+        }
+      ],
+      "type": "numeric",
+      "unit": "books",
+      "why": "First multiply: 6 times 1,000 is 6,000, 6 times 200 is 1,200, 6 times 40 is 240, and 6 times 8 is 48. That adds up to 7,488 books. Then take away the 135 returns: 7,488 minus 135 is 7,353 books."
+    },
+    {
+      "accept": [
+        "30,000"
+      ],
+      "example": "To find 4 times 500, first do the basic fact 4 times 5, which is 20. Then write the two zeros from 500 after the 20. So 4 times 500 is 2,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Ayush's coding game gives 6,000 points for each level he beats. He beats 5 levels. How many points does he get?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "3,000"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "300,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "6,005"
+        }
+      ],
+      "type": "numeric",
+      "unit": "points",
+      "why": "First do the basic fact: 5 times 6 is 30. Then write the three zeros from 6,000 after the 30. That makes 30,000 points. The zero in 30 comes from the basic fact, so keep it."
+    },
+    {
+      "accept": [
+        "3,500"
+      ],
+      "example": "To estimate 3 times 618, round 618 to 600. Three times 6 is 18, so three times 600 is 1,800. The estimate is 1,800.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Estimate 7 × 482 by rounding 482 to the nearest hundred, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "3,374"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "2,800"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "350"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "3,360"
+        }
+      ],
+      "type": "numeric",
+      "why": "482 rounds up to 500 because it has 8 tens. Seven times 5 is 35, so seven times 500 is 3,500. The estimate is 3,500."
+    }
+  ]
+}
