@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-10",
+  "leap": [
+    "6-1",
+    "6-2"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "used the wrong place",
+        "1": "counted one place too many",
+        "3": "gave the digit instead of its value"
+      },
+      "choices": [
+        "35,208",
+        "503,281",
+        "253,108",
+        "82,530"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "In which number does the digit 5 have a value of 50,000?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "A 5 is worth 50,000 when it is in the ten thousands place. In 253,108, the 5 is in the ten thousands place. So the answer is 253,108."
+    },
+    {
+      "accept": [
+        "8,900"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Ayush's piano video got 6,248 views on Saturday and 2,731 views on Sunday. Estimate the total number of views by rounding each number to the nearest hundred, then adding.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "found the exact sum instead of estimating",
+          "value": "8,979"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "9,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "9,100"
+        }
+      ],
+      "type": "numeric",
+      "unit": "views",
+      "why": "6,248 rounds down to 6,200 because it has 4 tens. 2,731 rounds down to 2,700 because it has 3 tens. Add them to get about 8,900 views."
+    },
+    {
+      "accept": [
+        "6,733"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Ayush coded a game. A player scores 4,995 points on one level and 1,738 points on the next level. How many points is that in all? Hint: start with 5,000 + 1,738, then fix it.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "6,738"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "6,743"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "5,623"
+        }
+      ],
+      "type": "numeric",
+      "unit": "points",
+      "why": "Five thousand plus 1,738 is 6,738. But 5,000 is 5 more than 4,995, so take 5 away. The player scores 6,733 points."
+    },
+    {
+      "accept": [
+        "33"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A library shelf has 42 books. Kids check out 17 of them. The next day, 8 books come back. How many books are on the shelf now?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "25"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "17"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "67"
+        }
+      ],
+      "type": "numeric",
+      "unit": "books",
+      "why": "First take away the books that were checked out: 42 minus 17 is 25. Then add the 8 that came back: 25 plus 8 is 33 books."
+    },
+    {
+      "accept": [
+        "4,008"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A stadium has 12,004 seats. People are sitting in 7,996 of them. How many seats are empty? Hint: 7,996 is 4 less than 8,000.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "4,004"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "4,000"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "20,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "seats",
+      "why": "First take away 8,000 from 12,004 to get 4,004. You took away 4 too many, because 7,996 is 4 less than 8,000. Add the 4 back to get 4,008 empty seats."
+    },
+    {
+      "accept": [
+        "452,232"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Subtract: 798,653 − 346,421",
+      "skill": "3-6",
+      "skillTitle": "Understand a Subtraction Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,145,074"
+        },
+        {
+          "tag": "subtracted wrong in one place",
+          "value": "452,332"
+        },
+        {
+          "tag": "subtracted wrong in one place",
+          "value": "442,232"
+        }
+      ],
+      "type": "numeric",
+      "why": "Line up the places and subtract one place at a time, starting with the ones. Every top digit is bigger than the digit under it, so no regrouping is needed. The answer is 452,232."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "missed a factor pair",
+        "1": "forgot that a number times itself is a factor pair",
+        "2": "thought odd numbers are always prime"
+      },
+      "choices": [
+        "21",
+        "49",
+        "51",
+        "23"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "The number of students in Ayush's karate class is a prime number. Which of these could be the number of students?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "karate",
+      "type": "mc",
+      "why": "A prime number has exactly two factors, 1 and itself. Twenty-one is 3 times 7, forty-nine is 7 times 7, and fifty-one is 3 times 17. Only 23 is prime."
+    },
+    {
+      "accept": [
+        "22,778"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "People download a new Android app 3,254 times each day. How many times is it downloaded in 7 days?",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "21,458"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "21,000"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "22,754"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "3,261"
+        }
+      ],
+      "type": "numeric",
+      "unit": "times",
+      "why": "Multiply each place by 7. Seven times 3,000 is 21,000, 7 times 200 is 1,400, 7 times 50 is 350, and 7 times 4 is 28. Add the parts to get 22,778 downloads."
+    },
+    {
+      "accept": [
+        "36,000"
+      ],
+      "example": "To find 3 times 7,000, first do the basic fact 3 times 7, which is 21. Then write the three zeros from 7,000 after the 21. So 3 times 7,000 is 21,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A space telescope takes 4,000 pictures each week. How many pictures does it take in 9 weeks?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "3,600"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "360,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "4,009"
+        }
+      ],
+      "type": "numeric",
+      "unit": "pictures",
+      "why": "First do the basic fact: 9 times 4 is 36. Then write the three zeros from 4,000 after the 36. The telescope takes 36,000 pictures."
+    },
+    {
+      "accept": [
+        "4,800"
+      ],
+      "example": "To estimate 4 times 291, round 291 to 300. Four times 3 is 12, so four times 300 is 1,200. The estimate is 1,200.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A bakery bakes 837 muffins each week. Estimate how many muffins it bakes in 6 weeks by rounding 837 to the nearest hundred, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "5,022"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "5,400"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "480"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "5,040"
+        }
+      ],
+      "type": "numeric",
+      "unit": "muffins",
+      "why": "837 rounds down to 800 because it has only 3 tens. Six times 8 is 48, so six times 800 is 4,800. The bakery bakes about 4,800 muffins."
+    }
+  ]
+}

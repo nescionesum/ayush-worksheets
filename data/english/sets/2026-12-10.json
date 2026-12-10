@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-10",
+  "domain": "history",
+  "level": 5.3,
+  "passage": "For hundreds of years, a ship's captain could find how far north or south he was by measuring the sun at noon. How far east or west was a guess. Ships ran onto rocks because nobody on board knew where they were. The answer turned out to be a clock. If a sailor knew the exact time back home and compared it with noon where he stood, the difference in hours told him how far around the world he had come. No clock of the day could keep time at sea, where damp air and rolling waves ruined the works. John Harrison, an English carpenter, spent forty years on the problem. His fourth clock, finished in 1759, lost only five seconds on a voyage to Jamaica.",
+  "passageTitle": "The Clock That Found Longitude",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "young",
+        "sailor",
+        "measured",
+        "noon"
+      ],
+      "italic": "The young sailor measured the sun at noon.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "An action verb tells what someone or something does. Which word in the sentence below is the action verb?",
+      "skill": "grammar",
+      "why": "The word measured tells what the sailor did, so measured is the action verb. The words sailor and noon name things, and young describes the sailor."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The captain's cabin was dry, but the sailors' hammocks were damp.",
+        "The captains cabin was dry, but the sailor's hammocks were damp.",
+        "The captains' cabin was dry, but the sailors hammocks were damp.",
+        "The captain's cabin was dry, but the sailor's hammocks were damp."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "A ship has one captain and many sailors. Which sentence uses both apostrophes correctly?",
+      "skill": "possession",
+      "why": "One captain owns the cabin, so the apostrophe comes before the s in captain's, and many sailors own the hammocks, so the apostrophe comes after the s in sailors."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The ship sailed at six oclock in the morning.",
+        "The ship sailed at six o'clock in the morning.",
+        "The ship sailed at six oclock' in the morning.",
+        "The ship sailed at six o clock in the morning."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "Which sentence writes the time word correctly?",
+      "skill": "punctuation",
+      "why": "The word o'clock is a short way of saying of the clock, and the apostrophe stands for the missing letters, so it belongs right after the letter o."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "across",
+        "under",
+        "half",
+        "around"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "The circumference of a circle is the distance all the way around it, and to circumnavigate the globe is to sail all the way around the world. What does the Latin root circum mean?",
+      "skill": "vocabulary",
+      "why": "The root circum means around, which is why the circumference runs all the way around a circle and why circumnavigating the world means sailing around it."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "keeper",
+        "lighthouse",
+        "watched",
+        "harbor"
+      ],
+      "italic": "The lighthouse keeper watched the dark harbor all night.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "A compound word is one word made by joining two smaller words. Which word in the sentence below is a compound word?",
+      "skill": "grammar",
+      "why": "The word lighthouse is made of the two smaller words light and house joined together, so lighthouse is the compound word."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The sailors's hammocks swung from the beams.",
+        "The clockmaker's bench was covered with tiny tools.",
+        "The island's harbor was full of ships.",
+        "The sailors' boots were lined up beside the ladder."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Three of these sentences put the apostrophe in the right place. Which sentence is wrong?",
+      "skill": "possession",
+      "why": "The word sailors already ends in s because it means more than one sailor, so it takes only an apostrophe after that s and never an extra s."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Before the voyage began, the clock was locked inside a wooden box.",
+        "Harrison worked for years, but no one paid him right away.",
+        "Harrison finished the clock and the navy tested it at sea.",
+        "The sailors cheered, and the captain wrote the time in his log."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "One of these sentences is missing a comma. Which sentence is it?",
+      "skill": "punctuation",
+      "why": "Each half of that sentence could stand alone as its own sentence, so a comma belongs right before the joining word and."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "How far east or west the ship had sailed.",
+        "The exact time back at home, from a clock in the cabin.",
+        "How fast the ship was moving through the water.",
+        "How far north or south the ship was, by measuring the sun at noon."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what could a ship's captain already work out before Harrison built his clock?",
+      "skill": "comprehension",
+      "why": "The passage says a captain could find how far north or south he was by measuring the sun at noon, and it was east and west that stayed a guess."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "They were too heavy for a sailor to carry up on deck.",
+        "Damp air and rolling waves ruined the works inside them.",
+        "They were built to show the time in only one city.",
+        "No one on board knew how to wind them."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why could the clocks of that time not be trusted on a ship?",
+      "skill": "comprehension",
+      "why": "The passage says damp air and rolling waves ruined the works, so a clock that kept perfect time on land went wrong once it was out at sea."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "A clock runs a little faster the farther east a ship sails.",
+        "Noon happens at the same moment everywhere, so the two times should match.",
+        "The sun climbs higher in the sky the farther a ship sails from home.",
+        "Noon arrives at different times as you move around the world, so the gap between the two times measures the distance."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a sailor compared the time back home with noon where he stood. Which choice best explains how that told him how far he had traveled?",
+      "skill": "comprehension",
+      "why": "Noon comes earlier or later as you travel around the world, so the gap in hours between home time and noon where the sailor stood could be turned into the distance he had sailed."
+    }
+  ]
+}
