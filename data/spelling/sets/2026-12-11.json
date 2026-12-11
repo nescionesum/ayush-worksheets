@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-11",
+  "unit": "Unit 3, Day 7",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "female", "sentence": "The female lion hunts food for the whole pride.", "kind": "new"},
+    {"word": "photos", "sentence": "Mom took lots of photos at my birthday party.", "kind": "new"},
+    {"word": "opened", "sentence": "My sister opened the window to let in fresh air.", "kind": "new"},
+    {"word": "strain", "sentence": "Dad used a colander to strain the water from the noodles.", "kind": "new"},
+    {"word": "freedom", "sentence": "The bird flew out of the cage and enjoyed its freedom.", "kind": "new"},
+    {"word": "holiday", "sentence": "Thanksgiving is my favorite holiday because of the pie.", "kind": "new"},
+    {"word": "perfect", "sentence": "She got a perfect score on her math test.", "kind": "new"},
+    {"word": "learn", "sentence": "I want to learn how to ride a skateboard.", "kind": "new"},
+    {"word": "butter", "sentence": "Please spread some butter on my warm toast.", "kind": "new"},
+    {"word": "servant", "sentence": "The servant brought the king his dinner each night.", "kind": "review"},
+    {"word": "effortless", "sentence": "The dolphin's high jump looked smooth and effortless.", "kind": "review"},
+    {"word": "important", "sentence": "It is important to look both ways before crossing.", "kind": "review"},
+    {"word": "centerpiece", "sentence": "A big bowl of fruit was the centerpiece of the table.", "kind": "review"},
+    {"word": "harvested", "sentence": "The farmer harvested pumpkins from the field in October.", "kind": "review"},
+    {"word": "unburden", "sentence": "Talking to a friend can unburden you from your worries.", "kind": "review"},
+    {"word": "membership", "sentence": "Our family bought a membership to the science museum.", "kind": "review"},
+    {"word": "suburb", "sentence": "We live in a quiet suburb outside the big city.", "kind": "review"},
+    {"word": "returning", "sentence": "The ducks are returning to the pond this spring.", "kind": "review"},
+    {"word": "torture", "sentence": "Waiting for my birthday presents feels like torture.", "kind": "review"},
+    {"word": "hermit", "sentence": "The hermit lived alone in a tiny cabin in the woods.", "kind": "review"},
+    {"word": "soaring", "sentence": "The eagle was soaring high above the mountains.", "kind": "review"}
+  ]
+}
