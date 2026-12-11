@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-11",
+  "domain": "technology",
+  "level": 5.3,
+  "passage": "An elevator car does not climb its shaft the way a person climbs a ladder. Steel cables run from the roof of the car, up over a grooved wheel at the top of the building, and down to a heavy block of metal called a counterweight. The counterweight weighs about as much as the car with a few people inside it. When the car rises, the counterweight sinks, and the two loads very nearly cancel each other out. The motor at the top has to move only the small difference between them, so a machine no larger than a refrigerator can lift a crowded car twenty floors. If the car ever picks up too much speed, steel clamps bite into the guide rails and hold it.",
+  "passageTitle": "The Weight That Lifts You",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "Yesterday",
+        "slid",
+        "quietly",
+        "shaft"
+      ],
+      "italic": "Yesterday the heavy counterweight slid quietly down the shaft.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A verb in the past tense tells about an action that already happened. Which word in the sentence below is the past-tense verb?",
+      "skill": "grammar",
+      "why": "Slid is the past-tense verb because it names the action the counterweight already did. Yesterday only tells when it happened, and a shaft is a thing, not an action."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The engineer's helmets hung by the door.",
+        "The engineers helmets hung by the door.",
+        "The engineers's helmets hung by the door.",
+        "The engineers' helmets hung by the door."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "A building has more than one engineer. Which sentence shows helmets that belong to all of the engineers?",
+      "skill": "possession",
+      "why": "The word engineers already ends in s because there is more than one, so you show belonging by adding just an apostrophe after that s. Engineers apostrophe helmets means the helmets of all the engineers."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The motor hummed softly, the car began to rise.",
+        "The motor hummed softly, and the car began to rise.",
+        "When the motor hummed softly, the car began to rise.",
+        "The motor hummed softly as the car began to rise."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "A comma by itself is not strong enough to join two complete thoughts. Which sentence makes that mistake?",
+      "skill": "punctuation",
+      "why": "The first sentence sets two complete thoughts side by side with nothing but a comma between them, and a comma cannot hold two whole sentences together. It needs a joining word like and, or a semicolon, or a period."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "to press down",
+        "to hold still",
+        "to lift or raise",
+        "to turn around"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "An elevator carries people up to higher floors, and a lever lets you raise a heavy rock with a long bar. What does the Latin root lev mean?",
+      "skill": "vocabulary",
+      "why": "Lev means to lift or raise, which is why an elevator raises people and a lever raises a heavy load."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Much riders crowded in, but there was not many room left.",
+        "Many riders crowded in, but there was not much room left.",
+        "Many riders crowded in, but there was not many room left.",
+        "Much riders crowded in, but there was not much room left."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Use many for things you can count and much for things you cannot count. Which sentence uses many and much correctly?",
+      "skill": "grammar",
+      "why": "Riders can be counted one by one, so they take the word many. Room cannot be counted, so it takes the word much."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The elevator's doors slid open slowly.",
+        "The elevators' doors slid open slowly.",
+        "The elevators doors slid open slowly.",
+        "The elevators's doors slid open slowly."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Only one elevator was running that morning. Which sentence shows the doors of that one elevator?",
+      "skill": "possession",
+      "why": "For one elevator you add an apostrophe and then an s, so elevator apostrophe s doors means the doors of that single elevator."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Mia said, \"The sign on the door read \"Out of order,\" so we took the stairs.\"",
+        "Mia said, The sign on the door read 'Out of order,' so we took the stairs.",
+        "Mia said \"The sign on the door read 'Out of order' so we took the stairs.\"",
+        "Mia said, \"The sign on the door read 'Out of order,' so we took the stairs.\""
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "When a speaker quotes other words inside what she is already saying, those inside words take single quotation marks. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Everything Mia says sits inside the double quotation marks, and the words she read on the sign sit inside single marks, with a comma after the words Mia said."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "About as heavy as the motor at the top of the building",
+        "About twice as heavy as a fully crowded car",
+        "About as heavy as the car with a few people inside it",
+        "About as heavy as the cables and the grooved wheel together"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, how heavy is the counterweight?",
+      "skill": "comprehension",
+      "why": "The passage says the counterweight weighs about as much as the car with a few people inside it, which is why the two sides almost balance."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The car and the counterweight almost balance, so the motor moves only the small weight left over",
+        "The grooved wheel spins fast enough to do most of the lifting by itself",
+        "The steel clamps hold the car up while the motor rests between floors",
+        "The cables stretch as the car rises and pull it the rest of the way"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why can the motor be no larger than a refrigerator?",
+      "skill": "comprehension",
+      "why": "Because the car and the counterweight almost cancel each other out, the motor has to move only the small difference, and a small difference needs only a small motor."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "It keeps the cables from rubbing against the walls of the shaft",
+        "The weight going down on one side helps pull the car up on the other side",
+        "It shows passengers which floor the car has reached",
+        "It lets the motor turn in only one direction all day long"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says that when the car rises, the counterweight sinks. Which choice best explains why that matters?",
+      "skill": "comprehension",
+      "why": "The cables run over the wheel, so the heavy counterweight falling on one side pulls the car upward on the other side, and the motor is left with far less work to do."
+    }
+  ]
+}

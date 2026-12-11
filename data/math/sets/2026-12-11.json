@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-11",
+  "leap": [
+    "6-1",
+    "6-2"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "390,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "A space probe traveled 386,472 kilometers in one week. Round 386,472 to the nearest ten thousand.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "380,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "386,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "400,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "The ten thousands digit is 8, so the number is between 380,000 and 390,000. Look at the next digit to the right. It is 6, which is 5 or more, so round up. The answer is 390,000 kilometers."
+    },
+    {
+      "accept": [
+        "5,000"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A school collected 8,615 cans in the fall and 4,382 cans in the spring. Estimate how many more cans were collected in the fall. Round each number to the nearest thousand, then subtract.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact difference instead of estimating",
+          "value": "4,233"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "13,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "4,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "cans",
+      "why": "8,615 rounds up to 9,000 and 4,382 rounds down to 4,000. Then 9,000 minus 4,000 is 5,000. So the fall drive collected about 5,000 more cans."
+    },
+    {
+      "accept": [
+        "78,787"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Add: 52,314 + 26,473",
+      "skill": "3-3",
+      "skillTitle": "Understand an Addition Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted instead of adding",
+          "value": "25,841"
+        },
+        {
+          "tag": "made an addition error",
+          "value": "78,777"
+        }
+      ],
+      "type": "numeric",
+      "why": "Line up the places and add from the ones. Ones: 4 plus 3 is 7. Tens: 1 plus 7 is 8. Hundreds: 3 plus 4 is 7. Thousands: 2 plus 6 is 8. Ten thousands: 5 plus 2 is 7. The sum is 78,787."
+    },
+    {
+      "accept": [
+        "11,009"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's bike computer shows 30,006 meters ridden this month and 18,997 meters last month. How many more meters did he ride this month? Hint: 18,997 is 3 less than 19,000.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "11,003"
+        },
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "28,991"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "49,003"
+        }
+      ],
+      "type": "numeric",
+      "unit": "m",
+      "why": "First do 30,006 minus 19,000, which is 11,006. You took away 3 too many, so add 3 back. He rode 11,009 more meters."
+    },
+    {
+      "accept": [
+        "25"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's karate class has 23 students. Then 6 new students join. Later, 4 students move up to the advanced class. How many students are in Ayush's class now?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "29"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "33"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "13"
+        }
+      ],
+      "type": "numeric",
+      "unit": "students",
+      "why": "First add the new students: 23 plus 6 is 29. Then take away the 4 who moved up: 29 minus 4 is 25. There are 25 students in the class now."
+    },
+    {
+      "accept": [
+        "43,675"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush's Linux computer has 128,000 megabytes of storage. Programs use 47,385 megabytes and games use 36,940 megabytes. How many megabytes are still free?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "80,615"
+        },
+        {
+          "tag": "found the part used instead of the part left",
+          "value": "84,325"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "212,325"
+        }
+      ],
+      "type": "numeric",
+      "unit": "MB",
+      "why": "First add what is used: 47,385 plus 36,940 is 84,325. Then subtract that from 128,000. There are 43,675 megabytes still free."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "left out 1 and the number itself",
+        "2": "listed multiples instead of factors",
+        "3": "missed a factor pair"
+      },
+      "choices": [
+        "2, 3, 4, 5, 6, 10, 12, 15, 20, 30",
+        "1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60",
+        "60, 120, 180, 240",
+        "1, 2, 3, 5, 6, 10, 12, 20, 30, 60"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A piano teacher sets up 60 chairs for a recital. She wants equal rows with no chairs left over. Which list shows all the factors of 60?",
+      "skill": "5-1",
+      "skillTitle": "Understand Factors of a Number",
+      "theme": "piano",
+      "type": "mc",
+      "why": "Find every pair that multiplies to 60: 1 and 60, 2 and 30, 3 and 20, 4 and 15, 5 and 12, 6 and 10. Put them all together and the factors are 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, and 60."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "looked only at the first number",
+        "1": "confused the rule with multiples",
+        "2": "counted one term too many"
+      },
+      "choices": [
+        "Every number in the pattern is even.",
+        "Every number in the pattern is a multiple of 5.",
+        "The 6th number in the pattern is 42.",
+        "The numbers switch between even and odd."
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A number pattern starts at 12. The rule is add 5. Which statement about the pattern is true?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "plain",
+      "type": "mc",
+      "why": "The pattern goes 12, 17, 22, 27, 32, 37. Adding an odd number like 5 changes even to odd and odd to even each time. So the numbers switch between even and odd."
+    },
+    {
+      "accept": [
+        "30,000"
+      ],
+      "example": "To find 4 times 500, first do the basic fact 4 times 5, which is 20. Then write the two zeros from 500 after the 20. So 4 times 500 is 2,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A phone store sells 5,000 Android phone cases each month. How many cases does it sell in 6 months?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "3,000"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "300,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "5,006"
+        }
+      ],
+      "type": "numeric",
+      "unit": "cases",
+      "why": "First do the basic fact: 6 times 5 is 30. Then write the three zeros from 5,000 after the 30. The store sells 30,000 cases."
+    },
+    {
+      "accept": [
+        "12,000"
+      ],
+      "example": "To estimate 5 times 612, round 612 to the nearest hundred, which is 600. Then 5 times 6 is 30, so 5 times 600 is 3,000. The answer is about 3,000.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A rocket company builds 4 rockets. Each rocket uses 2,876 bolts. Estimate how many bolts they use. Round 2,876 to the nearest thousand, then multiply.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "11,504"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "8,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "11,600"
+        }
+      ],
+      "type": "numeric",
+      "unit": "bolts",
+      "why": "2,876 rounds up to 3,000 because the hundreds digit is 8. Then 4 times 3,000 is 12,000. They use about 12,000 bolts."
+    }
+  ]
+}
