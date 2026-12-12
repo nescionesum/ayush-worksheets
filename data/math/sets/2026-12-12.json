@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-12",
+  "leap": [
+    "6-1",
+    "6-2"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "compared digits out of place-value order",
+        "2": "compared the first digits without checking the number of digits",
+        "3": "thought the same digits make the same number"
+      },
+      "choices": [
+        "608,415 > 680,145",
+        "472,906 < 472,960",
+        "93,875 > 391,000",
+        "250,318 = 250,381"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which comparison is true?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "472,906 and 472,960 match until the tens place. 0 tens is less than 6 tens, so 472,906 is less than 472,960. That comparison is true."
+    },
+    {
+      "accept": [
+        "8,583"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Add: 3,997 + 4,586. Hint: 3,997 is 3 less than 4,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "8,589"
+        },
+        {
+          "tag": "left out a step",
+          "value": "8,586"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "7,473"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add 4,000 and 4,586 to get 8,586. Then take away the extra 3, because 3,997 is 3 less than 4,000. The answer is 8,583."
+    },
+    {
+      "accept": [
+        "99,552"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Add: 68,479 + 27,865 + 3,208",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "88,432"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "96,344"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "98,552"
+        }
+      ],
+      "type": "numeric",
+      "why": "Line up the places and add from the ones, regrouping each time a column makes 10 or more. 68,479 plus 27,865 is 96,344, and adding 3,208 makes 99,552."
+    },
+    {
+      "accept": [
+        "230"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "At karate this week, Ayush did 46 push-ups. His sensei did 4 times as many push-ups as Ayush. How many push-ups did they do together?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "184"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "96"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "50"
+        }
+      ],
+      "type": "numeric",
+      "unit": "push-ups",
+      "why": "The sensei did 4 times 46, which is 184 push-ups. Add Ayush's 46 to get 230 push-ups together."
+    },
+    {
+      "accept": [
+        "7"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A space museum has 56 planet posters. That is 8 times as many posters as the gift shop has. How many planet posters does the gift shop have?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "448"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "48"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "64"
+        }
+      ],
+      "type": "numeric",
+      "unit": "posters",
+      "why": "The museum has 8 times as many, so split 56 into 8 equal groups. 56 divided by 8 is 7, so the gift shop has 7 posters."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "added the two numbers",
+        "1": "found a common factor instead of a common multiple",
+        "3": "found a multiple of only one number"
+      },
+      "choices": [
+        "14",
+        "2",
+        "24",
+        "36"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "In a piano song, a drum taps on every 6th beat and a bell rings on every 8th beat. On which beat do the drum and the bell both play?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "piano",
+      "type": "mc",
+      "why": "Count by 6s: 6, 12, 18, 24. Count by 8s: 8, 16, 24. The first number in both lists is 24, so they both play on beat 24."
+    },
+    {
+      "accept": [
+        "2,082"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush's Linux laptop downloads 6 updates. Each update is 347 megabytes. Use the distributive property: 6 × 347 = 6 × 300 + 6 × 40 + 6 × 7. How many megabytes is that?",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "2,040"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "2,047"
+        },
+        {
+          "tag": "forgot to multiply the tens",
+          "value": "1,847"
+        }
+      ],
+      "type": "numeric",
+      "unit": "megabytes",
+      "why": "6 times 300 is 1,800, 6 times 40 is 240, and 6 times 7 is 42. Add them: 1,800 plus 240 plus 42 is 2,082 megabytes."
+    },
+    {
+      "accept": [
+        "28,254"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Multiply: 4,709 × 6",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "24,204"
+        },
+        {
+          "tag": "left out a partial product",
+          "value": "28,200"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "4,715"
+        }
+      ],
+      "type": "numeric",
+      "why": "6 times 4,000 is 24,000, 6 times 700 is 4,200, and 6 times 9 is 54. The zero tens add nothing. 24,000 plus 4,200 plus 54 is 28,254."
+    },
+    {
+      "accept": [
+        "5,600"
+      ],
+      "example": "To find 9 times 300, first do the basic fact: 9 times 3 is 27. 300 has two zeros, so put two zeros after 27. 9 times 300 is 2,700.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A piano factory makes 700 piano keys each hour. How many keys does it make in 8 hours?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "560"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "56,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "708"
+        }
+      ],
+      "type": "numeric",
+      "unit": "keys",
+      "why": "The basic fact is 8 times 7, which is 56. 700 has two zeros, so write two zeros after 56. The factory makes 5,600 keys."
+    },
+    {
+      "accept": [
+        "1,200"
+      ],
+      "example": "To estimate 3 times 512, round 512 to the nearest hundred, which is 500. Then 3 times 5 is 15, so 3 times 500 is 1,500. The answer is about 1,500.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A karate school gives out 289 new belts each year. Estimate how many belts it gives out in 4 years by rounding 289 to the nearest hundred, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "1,156"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "800"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "1,160"
+        }
+      ],
+      "type": "numeric",
+      "unit": "belts",
+      "why": "289 rounds up to 300 because the tens digit is 8. Then 4 times 300 is 1,200. The school gives out about 1,200 belts."
+    }
+  ]
+}

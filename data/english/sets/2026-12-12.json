@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-12",
+  "domain": "science",
+  "level": 5.3,
+  "passage": "On a summer night a firefly's glow looks like a tiny lamp, but it is nothing like the bulb in your bedroom. A bulb makes light by getting hot. A firefly makes light without heat at all, which is why scientists call it cold light. The glow comes from the last few segments of the insect's body. There the firefly mixes a chemical called luciferin with oxygen it pulls in through tiny holes in its sides. The reaction releases almost all of its energy as light instead of warmth. A light bulb wastes most of its energy as heat, while a firefly wastes almost none. Each kind of firefly blinks its own pattern, a code that helps it find a mate in the dark.",
+  "passageTitle": "The Cold Light of a Firefly",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "beetle",
+        "grass",
+        "flash",
+        "lit"
+      ],
+      "italic": "The bright flash from the beetle lit up the tall grass.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "An adjective describes a noun. In the sentence below, which noun does the word bright describe?",
+      "skill": "grammar",
+      "why": "The word bright tells you about the flash, so flash is the noun that the adjective describes."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Fireflies there are about two thousand kinds (glow on summer nights).",
+        "Fireflies (there are about two thousand kinds) glow on summer nights.",
+        "Fireflies (there are about two thousand kinds glow on summer nights).",
+        "(Fireflies there are about two thousand kinds) glow on summer nights."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "Parentheses hold extra information that the sentence does not really need. Which sentence uses them correctly?",
+      "skill": "punctuation",
+      "why": "The extra fact about two thousand kinds sits inside the curved marks, and the main sentence still makes sense when you leave that fact out."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Only one firefly",
+        "More than one firefly",
+        "Exactly two fireflies",
+        "The sentence does not say"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "Read this sentence. The fireflies' light blinked above the tall grass. How many fireflies is the sentence talking about?",
+      "skill": "possession",
+      "why": "The apostrophe comes after the s in fireflies, and that tells you the light belongs to more than one firefly."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The glowing light is theirs alone.",
+        "The glowing light is their's alone.",
+        "The glowing light is theirs' alone.",
+        "The glowing light is they're alone."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 4,
+      "prompt": "A possessive pronoun shows owning all by itself, and it never takes an apostrophe. Which sentence uses one correctly?",
+      "skill": "grammar",
+      "why": "The word theirs already shows owning, so it never needs an apostrophe added to it."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The beetle's rest on the leave's until dark.",
+        "The beetles rest on the leave's until dark.",
+        "The beetle's rest on the leaves until dark.",
+        "The beetles rest on the leaves until dark."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 5,
+      "prompt": "A plural noun that does not own anything needs no apostrophe at all. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Beetles and leaves here just mean more than one, and nothing is being owned, so neither word takes an apostrophe."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The beetle's wings were folded flat.",
+        "It's too dark to see the path.",
+        "The glow doesn't last very long.",
+        "They're watching from the porch."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "An apostrophe can show owning, or it can shorten two words into one. Which sentence uses an apostrophe to show owning?",
+      "skill": "possession",
+      "why": "The wings belong to the beetle, so the apostrophe in the word beetle's is showing owning."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "heat",
+        "study",
+        "life",
+        "writing"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A biologist studies living things, and a biography tells the story of a real person's life. What does the Greek root bio mean?",
+      "skill": "vocabulary",
+      "why": "The root bio means life, which is why a biologist is someone who studies living things."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Because fireflies glow only on cool nights",
+        "Because the light looks blue instead of yellow",
+        "Because the glow starts deep inside the insect's body",
+        "Because the glow gives off almost no heat"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "Why do scientists call a firefly's glow cold light?",
+      "skill": "comprehension",
+      "why": "The passage says a firefly makes light without heat, and light that comes with no heat is what cold light means."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Oxygen it pulls in through tiny holes",
+        "Water it drinks from wet grass",
+        "Heat made by its own muscles",
+        "Sunlight it stored during the day"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "According to the passage, what does a firefly mix with luciferin to make its glow?",
+      "skill": "comprehension",
+      "why": "The passage says the firefly mixes luciferin with oxygen that comes in through tiny holes in its sides."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "A light bulb shines brighter than a firefly.",
+        "A light bulb and a firefly make light in the same way.",
+        "A firefly turns far more of its energy into light than a bulb does.",
+        "A firefly needs more energy than a light bulb does."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage compares a light bulb with a firefly. What does that comparison show?",
+      "skill": "comprehension",
+      "why": "The passage says a bulb wastes most of its energy as heat while a firefly wastes almost none, so the firefly turns more of its energy into light."
+    }
+  ]
+}
