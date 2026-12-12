@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-12",
+  "unit": "Unit 3, Day 8",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "female", "sentence": "A female deer is called a doe.", "kind": "new"},
+    {"word": "photos", "sentence": "We printed our vacation photos to put on the fridge.", "kind": "new"},
+    {"word": "opened", "sentence": "He opened the box and found a puppy inside.", "kind": "new"},
+    {"word": "strain", "sentence": "Reading in the dark can strain your eyes.", "kind": "new"},
+    {"word": "freedom", "sentence": "On weekends I have the freedom to play all morning.", "kind": "new"},
+    {"word": "holiday", "sentence": "Our school is closed for the winter holiday.", "kind": "new"},
+    {"word": "perfect", "sentence": "The sunny day was perfect for flying a kite.", "kind": "new"},
+    {"word": "learn", "sentence": "We learn new math facts in class every day.", "kind": "new"},
+    {"word": "butter", "sentence": "Grandma melted butter in the pan to cook eggs.", "kind": "new"},
+    {"word": "servant", "sentence": "In the story, a loyal servant guarded the castle gate.", "kind": "review"},
+    {"word": "effortless", "sentence": "After lots of practice, riding my bike felt effortless.", "kind": "review"},
+    {"word": "important", "sentence": "Brushing your teeth every night is very important.", "kind": "review"},
+    {"word": "centerpiece", "sentence": "Mom put candles in the centerpiece for dinner.", "kind": "review"},
+    {"word": "harvested", "sentence": "We harvested tomatoes from our garden last summer.", "kind": "review"},
+    {"word": "garlic", "sentence": "Dad chopped some garlic for the pasta sauce.", "kind": "review"},
+    {"word": "aboard", "sentence": "All the passengers climbed aboard the big ship.", "kind": "review"},
+    {"word": "rumor", "sentence": "I heard a rumor that we get extra recess today.", "kind": "review"},
+    {"word": "pardon", "sentence": "Pardon me, could you please pass the salt?", "kind": "review"},
+    {"word": "lumber", "sentence": "The truck carried a big stack of lumber for building.", "kind": "review"},
+    {"word": "disturb", "sentence": "Please do not disturb the baby while she sleeps.", "kind": "review"}
+  ]
+}
