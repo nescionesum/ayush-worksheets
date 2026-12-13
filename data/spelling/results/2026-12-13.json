@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-13",
+  "unit": "Unit 3, Day 9",
+  "score": 10,
+  "total": 20,
+  "words": [
+    {
+      "word": "female",
+      "kind": "new",
+      "attempts": [
+        "female"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "photos",
+      "kind": "new",
+      "attempts": [
+        "photos"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "opened",
+      "kind": "new",
+      "attempts": [
+        "opened"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "strain",
+      "kind": "new",
+      "attempts": [
+        "stran",
+        "strain"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "freedom",
+      "kind": "new",
+      "attempts": [
+        "freedom"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "holiday",
+      "kind": "new",
+      "attempts": [
+        "holiday"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "perfect",
+      "kind": "new",
+      "attempts": [
+        "pefect",
+        "perfect"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "learn",
+      "kind": "new",
+      "attempts": [
+        "leran",
+        "leran",
+        "learn"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "butter",
+      "kind": "new",
+      "attempts": [
+        "butter"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "servant",
+      "kind": "review",
+      "attempts": [
+        "servent",
+        "servent",
+        "servent"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "effortless",
+      "kind": "review",
+      "attempts": [
+        "efortless",
+        "effertless",
+        "efertless"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "important",
+      "kind": "review",
+      "attempts": [
+        "importent",
+        "imporent",
+        "importent"
+      ],
+      "firstTry": false,
+      "gotIt": false
+    },
+    {
+      "word": "centerpiece",
+      "kind": "review",
+      "attempts": [
+        "centerpiece"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "harvested",
+      "kind": "review",
+      "attempts": [
+        "harvested"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "aboard",
+      "kind": "review",
+      "attempts": [
+        "aboad",
+        "aboard"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "pardon",
+      "kind": "review",
+      "attempts": [
+        "paiden",
+        "parden",
+        "pardon"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "disturb",
+      "kind": "review",
+      "attempts": [
+        "disterb",
+        "disturb"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "returning",
+      "kind": "review",
+      "attempts": [
+        "reterning",
+        "reterning",
+        "returning"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "membership",
+      "kind": "review",
+      "attempts": [
+        "membership"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "thunder",
+      "kind": "review",
+      "attempts": [
+        "thunder"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    }
+  ],
+  "felt": null,
+  "completedAt": "2026-12-13T17:20:01.103Z",
+  "source": "app",
+  "late": false
+}
