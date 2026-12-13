@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-13",
+  "leap": [
+    "6-1",
+    "6-2"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "4,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Estimate 9,307 − 4,689 by rounding each number to the nearest thousand, then subtracting.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact difference instead of estimating",
+          "value": "4,618"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "5,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "4,600"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "14,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "9,307 rounds down to 9,000, and 4,689 rounds up to 5,000 because its hundreds digit is 6. 9,000 minus 5,000 is 4,000. The estimate is 4,000."
+    },
+    {
+      "accept": [
+        "6,681"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A space station has 2,997 liters of water in one tank and 3,684 liters in another tank. How many liters is that in all? Hint: 2,997 is 3 less than 3,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "6,684"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "6,687"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "5,681"
+        }
+      ],
+      "type": "numeric",
+      "unit": "liters",
+      "why": "Add 3,000 and 3,684 to get 6,684. You added 3 too many, so take 3 away. The tanks hold 6,681 liters."
+    },
+    {
+      "accept": [
+        "32"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A bus has 27 riders. At the first stop, 8 riders get off. Then 13 riders get on. How many riders are on the bus now?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "19"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "6"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "48"
+        }
+      ],
+      "type": "numeric",
+      "unit": "riders",
+      "why": "First, 27 minus 8 is 19 riders. Then 13 more get on, and 19 plus 13 is 32. There are 32 riders on the bus."
+    },
+    {
+      "accept": [
+        "8"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Dad bikes 48 kilometers on Saturday. That is 6 times as far as Ayush bikes. How many kilometers does Ayush bike?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "42"
+        },
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "288"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "54"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "Dad's ride is 6 times as long as Ayush's ride, so split 48 into 6 equal parts. 48 divided by 6 is 8. Ayush bikes 8 kilometers."
+    },
+    {
+      "accept": [
+        "325,076"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Write 300,000 + 20,000 + 5,000 + 70 + 6 as one number using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "put digits in the wrong place",
+          "value": "325,760"
+        },
+        {
+          "tag": "left out a zero placeholder",
+          "value": "32,576"
+        }
+      ],
+      "type": "numeric",
+      "why": "There are 3 hundred thousands, 2 ten thousands, 5 thousands, no hundreds, 7 tens and 6 ones. The hundreds place needs a zero. The number is 325,076."
+    },
+    {
+      "accept": [
+        "324"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush's Linux script backs up files. On day 1 it saves 4 files. The rule is multiply by 3 each day. How many files does it save on day 5?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "counted one term too few",
+          "value": "108"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "972"
+        },
+        {
+          "tag": "multiplied the rule by the term number",
+          "value": "60"
+        }
+      ],
+      "type": "numeric",
+      "unit": "files",
+      "why": "The pattern goes 4, 12, 36, 108, 324. Each day is 3 times the day before. On day 5 the script saves 324 files."
+    },
+    {
+      "accept": [
+        "24,000"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A phone factory packs 40 phones in each box. Each truck carries 300 boxes. How many phones are on 2 trucks?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "12,000"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "2,400"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "240,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "phones",
+      "why": "4 times 3 is 12, so 40 times 300 is 12,000 phones on one truck. Two trucks carry twice as many, which is 24,000 phones."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "moved the digit the wrong way",
+        "1": "thought the same digit means the same value",
+        "3": "counted one place too many"
+      },
+      "choices": [
+        "3,019",
+        "5,098",
+        "8,940",
+        "92,401"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "In 4,092 the 9 is worth 90. Which number has a 9 worth 10 times as much as that?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "10 times 90 is 900, so the 9 must be in the hundreds place. In 8,940 the 9 is in the hundreds place, so 8,940 is the answer."
+    },
+    {
+      "accept": [
+        "18,000"
+      ],
+      "example": "To find 4 times 2,000, start with the basic fact 4 times 2, which is 8. 2,000 has three zeros, so put three zeros after 8. 4 times 2,000 is 8,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A karate camp hands out 6,000 water bottles each summer. How many water bottles does it hand out in 3 summers?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "1,800"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "180,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "6,003"
+        }
+      ],
+      "type": "numeric",
+      "unit": "bottles",
+      "why": "The basic fact is 3 times 6, which is 18. 6,000 has three zeros, so write three zeros after 18. The camp hands out 18,000 bottles."
+    },
+    {
+      "accept": [
+        "3,000"
+      ],
+      "example": "To estimate 4 times 286, round 286 to the nearest hundred. The tens digit is 8, so it rounds up to 300. 4 times 300 is 1,200, so the answer is about 1,200.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Estimate 6 × 547 by rounding 547 to the nearest hundred, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "3,282"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "3,600"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "3,300"
+        }
+      ],
+      "type": "numeric",
+      "why": "547 rounds down to 500 because its tens digit is 4. Then 6 times 500 is 3,000. The estimate is 3,000."
+    }
+  ]
+}

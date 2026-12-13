@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-13",
+  "domain": "history",
+  "level": 5.3,
+  "passage": "Just after midnight on September 2, 1666, a fire began in a baker's shop on Pudding Lane in London. The city was packed with wooden houses whose upper floors leaned out over the narrow streets, almost touching above them. A dry summer had left the timber ready to burn, and a strong east wind pushed the flames from roof to roof. For four days the fire spread. Workers finally stopped it by pulling down and blowing up whole rows of houses, leaving gaps the fire could not cross. More than thirteen thousand homes were gone, yet very few people died. London rebuilt in brick and stone instead of wood, and it widened its streets, so the next fire would have far less to feed on.",
+  "passageTitle": "The Fire That Rebuilt London",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "smoke",
+        "rooftops",
+        "crowd",
+        "watched"
+      ],
+      "italic": "The crowd watched the smoke rise above the rooftops.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A collective noun names a whole group as if it were one thing. Which word in the sentence below is a collective noun?",
+      "skill": "grammar",
+      "why": "Crowd is the collective noun because that one word names a whole group of people standing together."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The baker shouted, \"Get out of the house,\" and ran for the stairs.",
+        "The baker shouted, \"Get out of the house\", and ran for the stairs.",
+        "The baker shouted, \"Get out of the house.\" and ran for the stairs.",
+        "The baker shouted \"Get out of the house,\" and ran for the stairs."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When quoted words are followed by a comma, the comma goes inside the closing quotation marks. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The comma that keeps the sentence going sits inside the closing quotation marks, and a comma is also needed before the quoted words begin."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "shelves",
+        "bakers",
+        "fire",
+        "Lane"
+      ],
+      "italic": "The bakers shelves were empty long before the fire reached Pudding Lane.",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "One word in the sentence below is missing an apostrophe to show owning. Which word needs it?",
+      "skill": "possession",
+      "why": "Bakers needs an apostrophe after the s because the shelves belong to more than one baker, while shelves is only a plural and owns nothing."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "water",
+        "smoke",
+        "wind",
+        "fire"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "To ignite a candle is to set it burning, and the ignition in a car starts the engine. What does the Latin root ign mean?",
+      "skill": "vocabulary",
+      "why": "The root ign means fire, which is why igniting something sets a flame going."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "wind",
+        "westward",
+        "crowded",
+        "pushed"
+      ],
+      "italic": "The wind pushed the flames westward along the crowded river.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "An adverb can tell where something happens. Which single word in the sentence below tells where?",
+      "skill": "grammar",
+      "why": "Westward is the adverb because it tells where the flames went, toward the west."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The watchman's lanterns were nearly out of oil.",
+        "The watchmans' lanterns were nearly out of oil.",
+        "The watchmen's lanterns were nearly out of oil.",
+        "The watchman lanterns's were nearly out of oil."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The number of things owned does not change where the apostrophe goes. Only one watchman owned all of the lanterns. Which sentence is correct?",
+      "skill": "possession",
+      "why": "Watchman's with the apostrophe before the s is correct because only one watchman owns them, no matter how many lanterns there are."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "river",
+        "forest",
+        "city",
+        "farm"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "An urban street is part of a city, and a suburb sits just outside one. What does the Latin root urb mean?",
+      "skill": "vocabulary",
+      "why": "The root urb means city, so anything urban has to do with city life."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "It kept rain from reaching the street below.",
+        "It made the streets feel cooler in summer.",
+        "It gave the workers a place to stand.",
+        "It let the flames jump easily from one building to the next."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "The passage says the upper floors of the houses almost touched above the narrow streets. Why did that matter once the fire started?",
+      "skill": "comprehension",
+      "why": "Because the upper floors nearly touched, the flames could cross from one roof to the next with almost no open space in between."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "They pulled down and blew up rows of houses to leave gaps.",
+        "They waited for rain to put the flames out.",
+        "They carried water from the river in buckets.",
+        "They dug a ditch around the city wall."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "According to the passage, how did workers finally stop the fire?",
+      "skill": "comprehension",
+      "why": "Workers tore down and blew up whole rows of houses, and the fire could not cross those empty gaps because nothing was left there to burn."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The city wanted to look more modern than other cities.",
+        "Brick and stone cost less than wood at the time.",
+        "The city was trying to make a future fire harder to spread.",
+        "The city had run out of trees after the dry summer."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "What does the last sentence suggest about why London rebuilt in brick and stone?",
+      "skill": "comprehension",
+      "why": "Brick and stone do not burn the way wood does, so rebuilding with them meant a future fire would have far less to feed on."
+    }
+  ]
+}
