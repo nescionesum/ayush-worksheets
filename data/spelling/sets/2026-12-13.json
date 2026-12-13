@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-13",
+  "unit": "Unit 3, Day 9",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "female", "sentence": "The female bird sat on her eggs all day.", "kind": "new"},
+    {"word": "photos", "sentence": "Grandpa showed us old photos from when he was little.", "kind": "new"},
+    {"word": "opened", "sentence": "She opened the window to let in fresh air.", "kind": "new"},
+    {"word": "strain", "sentence": "Lifting that heavy box might strain your back.", "kind": "new"},
+    {"word": "freedom", "sentence": "The bird flew out of the cage to its freedom.", "kind": "new"},
+    {"word": "holiday", "sentence": "My favorite holiday is the one with presents and snow.", "kind": "new"},
+    {"word": "perfect", "sentence": "She got a perfect score on her math test.", "kind": "new"},
+    {"word": "learn", "sentence": "I want to learn how to play the piano.", "kind": "new"},
+    {"word": "butter", "sentence": "I spread butter on my warm toast this morning.", "kind": "new"},
+    {"word": "servant", "sentence": "The king called his servant to bring more bread.", "kind": "review"},
+    {"word": "effortless", "sentence": "The cat made jumping onto the shelf look effortless.", "kind": "review"},
+    {"word": "important", "sentence": "It is important to wear a helmet on a bike.", "kind": "review"},
+    {"word": "centerpiece", "sentence": "A bowl of shiny apples was the table's centerpiece.", "kind": "review"},
+    {"word": "harvested", "sentence": "The farmer harvested all the corn before the first frost.", "kind": "review"},
+    {"word": "aboard", "sentence": "The conductor waved as we climbed aboard the train.", "kind": "review"},
+    {"word": "pardon", "sentence": "I said pardon because I did not hear the question.", "kind": "review"},
+    {"word": "disturb", "sentence": "Try not to disturb the bees near their hive.", "kind": "review"},
+    {"word": "returning", "sentence": "We are returning our library books on Monday.", "kind": "review"},
+    {"word": "membership", "sentence": "Our family bought a membership to the science museum.", "kind": "review"},
+    {"word": "thunder", "sentence": "The loud thunder made my little dog hide under the bed.", "kind": "review"}
+  ]
+}
