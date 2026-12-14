@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-14",
+  "unit": "Unit 3, Day 10",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "female", "sentence": "The female lion hunted for food for her cubs.", "kind": "new"},
+    {"word": "photos", "sentence": "We took lots of photos at the beach last summer.", "kind": "new"},
+    {"word": "opened", "sentence": "He opened his lunchbox and found a cookie inside.", "kind": "new"},
+    {"word": "strain", "sentence": "Reading in the dark can strain your eyes.", "kind": "new"},
+    {"word": "freedom", "sentence": "On weekends I have the freedom to play outside.", "kind": "new"},
+    {"word": "holiday", "sentence": "School is closed today because it is a holiday.", "kind": "new"},
+    {"word": "perfect", "sentence": "The snow was perfect for building a snowman.", "kind": "new"},
+    {"word": "learn", "sentence": "We will learn about planets in science class.", "kind": "new"},
+    {"word": "butter", "sentence": "Mom melted butter in the pan to make pancakes.", "kind": "new"},
+    {"word": "servant", "sentence": "The servant carried a tray of food to the queen.", "kind": "review"},
+    {"word": "effortless", "sentence": "The swimmer made crossing the pool look effortless.", "kind": "review"},
+    {"word": "important", "sentence": "Brushing your teeth every night is very important.", "kind": "review"},
+    {"word": "aboard", "sentence": "All the passengers went aboard the big ship.", "kind": "review"},
+    {"word": "pardon", "sentence": "Pardon me, may I please get past you?", "kind": "review"},
+    {"word": "disturb", "sentence": "Please do not disturb the baby while she sleeps.", "kind": "review"},
+    {"word": "returning", "sentence": "The birds are returning to their nests at sunset.", "kind": "review"},
+    {"word": "forty", "sentence": "There are forty kids in the school band.", "kind": "review"},
+    {"word": "torture", "sentence": "Waiting for my birthday party felt like torture.", "kind": "review"},
+    {"word": "soaring", "sentence": "We watched an eagle soaring high above the trees.", "kind": "review"},
+    {"word": "turkey", "sentence": "We ate roast turkey with gravy for dinner.", "kind": "review"}
+  ]
+}
