@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-14",
+  "domain": "technology",
+  "level": 5.3,
+  "passage": "A phone screen is not simply a sheet of glass. Underneath it lies a grid of almost invisible wires, and a small electric charge spreads evenly across that grid. Your body carries a weak charge of its own, so when your fingertip lands on the glass it pulls a tiny amount of charge away from the spot you touched. The phone measures the charge at thousands of points every second and calculates exactly where the dip happened. That is why a gloved hand often does nothing at all: cloth blocks the charge, and the grid senses no change. It is also why a wet screen behaves strangely. Water spreads charge sideways across the glass, so the phone finds a dip in several places and reads each one as a separate touch.",
+  "passageTitle": "How a Screen Knows Your Finger",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "Maya",
+        "tablet",
+        "finger",
+        "woke"
+      ],
+      "italic": "The tablet woke up as soon as Maya tapped it with one finger.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A pronoun takes the place of a noun that came earlier. In the sentence below, which noun does the word it stand for?",
+      "skill": "grammar",
+      "why": "The word it stands for the tablet, because the tablet is the thing Maya tapped."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Glass does not carry electricity, however, the coating on top of it does.",
+        "Glass does not carry electricity however; the coating on top of it does.",
+        "Glass does not carry electricity; however the coating on top of it does.",
+        "Glass does not carry electricity; however, the coating on top of it does."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When the word however joins two complete thoughts, it needs a semicolon before it and a comma after it. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The correct sentence puts a semicolon right before however and a comma right after it, so each complete thought still stands on its own."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The inventors' workshop was crowded with wires and glass.",
+        "The inventor's workshop was crowded with wires and glass.",
+        "The inventors workshop was crowded with wires and glass.",
+        "The inventors's workshop was crowded with wires and glass."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "Both spellings sound exactly the same out loud, so you have to think about who owns the thing. All of the inventors shared one workshop. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "More than one inventor owns the workshop, so the word inventors keeps its s and the apostrophe goes after that s."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "press",
+        "see",
+        "touch",
+        "hold"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "When you make contact with something you touch it, and a tactile button is one you can feel under your finger. What does the Latin root tact mean?",
+      "skill": "vocabulary",
+      "why": "The root tact means touch, which is why contact and tactile are both about touching something."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "tablet",
+        "Maya",
+        "Tuesday",
+        "carried"
+      ],
+      "italic": "Maya carried the tablet outside on Tuesday.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "A common noun names any person, place, or thing, not one particular one. Which word in the sentence below is a common noun?",
+      "skill": "grammar",
+      "why": "The word tablet is a common noun because it names any tablet, while Maya and Tuesday name one particular person and one particular day."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "They mean exactly the same thing.",
+        "The first sentence means one programmer and the second means more than one.",
+        "The first sentence means more than one programmer and the second means one.",
+        "Only the first sentence is written correctly."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Read these two sentences. The programmer's notes were taped to the wall. The programmers' notes were taped to the wall. How are they different?",
+      "skill": "possession",
+      "why": "An apostrophe before the s means one programmer owns the notes, and an apostrophe after the s means the notes belong to more than one programmer."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "count",
+        "copy",
+        "hide",
+        "feel or notice"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A sensor notices when something changes, and a sensitive ear can hear even the quietest sound. What does the Latin root sens mean?",
+      "skill": "vocabulary",
+      "why": "The root sens means to feel or notice, so a sensor is a part that notices change and a sensitive ear notices tiny sounds."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The glass bends a little under the weight of the finger.",
+        "A camera behind the screen takes a picture of the finger.",
+        "The finger pulls a tiny amount of electric charge away from that spot.",
+        "The wires under the glass slide toward the finger."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what happens when a fingertip lands on the glass?",
+      "skill": "comprehension",
+      "why": "The passage says your body carries its own weak charge, so your fingertip pulls a tiny amount of charge away from the spot you touched."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Cloth blocks the charge, so the grid senses no change.",
+        "A glove keeps the glass too warm to read a touch.",
+        "A glove presses on too many points at the same time.",
+        "The grid shuts itself off whenever it feels cloth."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "The passage explains why a gloved hand often does nothing at all. What is the reason?",
+      "skill": "comprehension",
+      "why": "Cloth blocks the charge from moving, so the grid under the glass never senses the change that would tell the phone where you touched."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Water makes the glass colder than the grid expects.",
+        "Water hides the grid of wires from the finger.",
+        "Water makes the phone measure fewer points each second.",
+        "Water spreads charge sideways, so the dip shows up in more than one place."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "Based on the passage, why might a wet screen act as though several fingers are touching it?",
+      "skill": "comprehension",
+      "why": "Water spreads the charge sideways across the glass, so the phone finds a dip in several places and reads each one as a separate touch."
+    }
+  ]
+}

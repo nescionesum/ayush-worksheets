@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-14",
+  "leap": [
+    "6-2",
+    "6-7"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "compared only the first three digits",
+        "1": "compared the first digits without checking the next place",
+        "2": "compared the first digits without checking the number of digits"
+      },
+      "choices": [
+        "670,540",
+        "606,745",
+        "76,450",
+        "647,500"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "A spacecraft is more than 607,450 kilometers from Earth but less than 670,450 kilometers from Earth. Which number could be its distance?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "space",
+      "type": "mc",
+      "why": "647,500 is the answer. It has 6 hundred thousands like both numbers. In the ten thousands place, its 4 is more than the 0 in 607,450 and less than the 7 in 670,450, so it fits in between."
+    },
+    {
+      "accept": [
+        "20,005"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Subtract: 50,003 − 29,998. Hint: 29,998 is 2 less than 30,000.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "20,003"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "20,001"
+        },
+        {
+          "tag": "subtracted the smaller digit from the larger digit",
+          "value": "39,995"
+        }
+      ],
+      "type": "numeric",
+      "why": "First take away 30,000 from 50,003 to get 20,003. You took away 2 too many, so add 2 back. The answer is 20,005."
+    },
+    {
+      "accept": [
+        "6,100"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A school buys 400 pencils for each of its 9 classrooms. It also buys 2,500 pencils for the office. How many pencils does the school buy in all?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "3,600"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "38,500"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "2,860"
+        }
+      ],
+      "type": "numeric",
+      "unit": "pencils",
+      "why": "4 times 9 is 36, so 400 times 9 is 3,600 pencils for the classrooms. Then add 2,500 for the office. 3,600 plus 2,500 is 6,100 pencils."
+    },
+    {
+      "accept": [
+        "78,957"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Add: 43,215 + 35,742",
+      "skill": "3-3",
+      "skillTitle": "Understand an Addition Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted instead of adding",
+          "value": "7,473"
+        },
+        {
+          "tag": "lined up the digits in the wrong places",
+          "value": "46,789"
+        }
+      ],
+      "type": "numeric",
+      "why": "Line up the places and add from the ones. 5 plus 2 is 7, 1 plus 4 is 5, 2 plus 7 is 9, 3 plus 5 is 8, and 4 plus 3 is 7. The sum is 78,957."
+    },
+    {
+      "accept": [
+        "191"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's bike club rides a 26 kilometer loop 7 times on Saturday. On Sunday they ride 9 more kilometers. How many kilometers do they ride in all?",
+      "skill": "6-4",
+      "skillTitle": "Multiply 2-Digit by 1-Digit Factors",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "182"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "151"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "42"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "7 times 26 is 7 times 20 plus 7 times 6, which is 140 plus 42, or 182 kilometers. Add the 9 kilometers from Sunday to get 191 kilometers."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "left out 1 and the number itself",
+        "2": "missed a factor pair",
+        "3": "listed a number that does not divide evenly"
+      },
+      "choices": [
+        "1, 2, 3, 6, 7, 14, 21, 42",
+        "2, 3, 6, 7, 14, 21",
+        "1, 2, 3, 6, 7, 21, 42",
+        "1, 2, 3, 4, 6, 7, 14, 21, 42"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush has 42 stickers for his Linux laptop. He wants to stick them on in equal rows with none left over. Which list shows all the factors of 42?",
+      "skill": "5-1",
+      "skillTitle": "Understand Factors of a Number",
+      "theme": "linux",
+      "type": "mc",
+      "why": "The factor pairs of 42 are 1 and 42, 2 and 21, 3 and 14, and 6 and 7. So the factors are 1, 2, 3, 6, 7, 14, 21, and 42. 4 is not a factor because 42 cannot be split into 4 equal rows."
+    },
+    {
+      "accept": [
+        "90,944"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Add: 56,798 + 29,487 + 4,659",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "79,724"
+        },
+        {
+          "tag": "added only two of the numbers",
+          "value": "86,285"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add one place at a time and regroup when a place has 10 or more. The ones make 24, so write 4 and carry 2. Keep going through each place, and the total is 90,944."
+    },
+    {
+      "accept": [
+        "6"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Ayush's piano teacher knows 54 songs by heart. That is 9 times as many songs as Ayush knows by heart. How many songs does Ayush know by heart?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "45"
+        },
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "486"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "63"
+        }
+      ],
+      "type": "numeric",
+      "unit": "songs",
+      "why": "The teacher knows 9 times as many, so split 54 into 9 equal groups. 54 divided by 9 is 6. Ayush knows 6 songs by heart."
+    },
+    {
+      "accept": [
+        "5,400"
+      ],
+      "example": "To estimate 3 times 742, round 742 to the nearest hundred. The tens digit is 4, so it rounds down to 700. 3 times 700 is 2,100, so the answer is about 2,100.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A bike shop sells 618 helmets each month. Estimate how many helmets it sells in 9 months by rounding 618 to the nearest hundred, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "5,562"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "6,300"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "5,580"
+        }
+      ],
+      "type": "numeric",
+      "unit": "helmets",
+      "why": "618 has a 1 in the tens place, so it rounds down to 600. 9 times 6 is 54, so 9 times 600 is 5,400. The shop sells about 5,400 helmets."
+    },
+    {
+      "accept": [
+        "180"
+      ],
+      "example": "To find 13 times 14, split 14 into 10 and 4. 13 times 10 is 130, and 13 times 4 is 52. Add them: 130 plus 52 is 182.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A karate class lines up in 12 rows. There are 15 students in each row. How many students are in the class?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "multiplied only the ones",
+          "value": "60"
+        },
+        {
+          "tag": "multiplied by 1 instead of 10 for the tens digit",
+          "value": "72"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "27"
+        }
+      ],
+      "type": "numeric",
+      "unit": "students",
+      "why": "Split 15 into 10 and 5. 12 times 10 is 120, and 12 times 5 is 60. Add them: 120 plus 60 is 180 students."
+    }
+  ]
+}
