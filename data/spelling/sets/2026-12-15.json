@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-15",
+  "unit": "Unit 3, Day 11",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "female", "sentence": "The female bird sat on her eggs all day.", "kind": "new"},
+    {"word": "photos", "sentence": "Grandma keeps old family photos in a big album.", "kind": "new"},
+    {"word": "opened", "sentence": "She opened the window to let in fresh air.", "kind": "new"},
+    {"word": "strain", "sentence": "Lifting that heavy box might strain your back.", "kind": "new"},
+    {"word": "freedom", "sentence": "The bird flew away and enjoyed its freedom.", "kind": "new"},
+    {"word": "holiday", "sentence": "Our favorite holiday is coming up next week.", "kind": "new"},
+    {"word": "perfect", "sentence": "He got a perfect score on his math test.", "kind": "new"},
+    {"word": "learn", "sentence": "I want to learn how to ride a skateboard.", "kind": "new"},
+    {"word": "butter", "sentence": "She spread butter on her warm toast.", "kind": "new"},
+    {"word": "servant", "sentence": "In the story, a loyal servant helped the king.", "kind": "review"},
+    {"word": "effortless", "sentence": "The skater made the jump look effortless.", "kind": "review"},
+    {"word": "aboard", "sentence": "We climbed aboard the train just in time.", "kind": "review"},
+    {"word": "pardon", "sentence": "Pardon me, I did not hear what you said.", "kind": "review"},
+    {"word": "returning", "sentence": "My cousin is returning home from college tomorrow.", "kind": "review"},
+    {"word": "torture", "sentence": "Sitting still for so long felt like torture.", "kind": "review"},
+    {"word": "soaring", "sentence": "The kite was soaring high above the park.", "kind": "review"},
+    {"word": "twirl", "sentence": "My sister likes to twirl in her new dress.", "kind": "review"},
+    {"word": "garden", "sentence": "We planted tomatoes in our backyard garden.", "kind": "review"},
+    {"word": "hermit", "sentence": "The hermit lived alone in a cabin in the woods.", "kind": "review"},
+    {"word": "suburb", "sentence": "We live in a quiet suburb near the city.", "kind": "review"},
+    {"word": "target", "sentence": "He threw the ball and hit the target.", "kind": "review"}
+  ]
+}
