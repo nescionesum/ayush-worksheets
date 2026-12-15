@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-15",
+  "domain": "science",
+  "level": 5.3,
+  "passage": "The moon makes no light of its own. Sunlight strikes it, and half of the moon is always lit, the same way a flashlight lights half of a ball. What changes is how much of that lit half we can see from Earth. The moon travels around our planet about once a month. When it sits between Earth and the sun, the lit side faces away from us and the moon almost disappears. A week later we see half of it. A week after that, with Earth between the moon and the sun, the whole lit face turns toward us and the moon looks full. Nothing covers the moon while these shapes change. We are simply watching a lit ball from new angles.",
+  "passageTitle": "Why the Moon Changes Shape",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "moon",
+        "bright",
+        "half",
+        "sun"
+      ],
+      "italic": "The bright half of the moon always faces the sun.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "The simple subject is the one main word that tells who or what the sentence is about. Which single word is the simple subject below?",
+      "skill": "grammar",
+      "why": "The sentence is telling about the half, so half is the simple subject, and the word moon is only there to tell you which half."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The club watched the moon from Quito, Ecuador; Lima, Peru; and Santiago, Chile.",
+        "The club watched the moon from Quito, Ecuador, Lima, Peru, and Santiago, Chile.",
+        "The club watched the moon from Quito; Ecuador, Lima; Peru, and Santiago; Chile.",
+        "The club watched the moon from Quito, Ecuador; Lima, Peru, and Santiago, Chile."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When the items in a list already have commas inside them, semicolons go between the items so a reader does not get lost. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Each place already holds a comma between the city and the country, so the correct sentence is the one with a semicolon after Ecuador and another after Peru to keep the three places apart."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "astronomer",
+        "astronomer's",
+        "astronomers",
+        "astronomers'"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "One of these words means something that belongs to more than one astronomer. Which word is it?",
+      "skill": "possession",
+      "why": "The right word is astronomers with an apostrophe after the s, because the apostrophe comes after the whole plural word when more than one astronomer owns something."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "to curve",
+        "to grow",
+        "to shine",
+        "to turn"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "A crescent moon is a thin sliver that is growing wider, and music that builds into a crescendo keeps getting louder. What does the Latin root cresc mean?",
+      "skill": "vocabulary",
+      "why": "The root cresc means to grow, which is why a crescent moon grows wider each night and a crescendo grows louder."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "This telescope is heavy, but these lenses are light.",
+        "These telescope is heavy, but this lenses are light.",
+        "This telescope is heavy, but this lenses are light.",
+        "These telescope is heavy, but these lenses are light."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Use this for one thing and these for more than one. Which sentence uses both words correctly?",
+      "skill": "grammar",
+      "why": "There is one telescope, so it takes the word this, and there is more than one lens, so the lenses take the word these."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "the mountains crater",
+        "the mountains' crater",
+        "the mountain's crater",
+        "the mountain crater's"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "A caption under a photograph needs to say that the crater belongs to one mountain. Which caption says that?",
+      "skill": "possession",
+      "why": "Only one mountain owns the crater, so the apostrophe and s go right after the word mountain."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "to cut",
+        "a wheel",
+        "to lift",
+        "a path"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A wheel that rotates spins in place, and a rotary blade goes around and around. What does the Latin root rota mean?",
+      "skill": "vocabulary",
+      "why": "The root rota means a wheel, so anything that rotates turns the way a wheel turns."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "only the part we can see from Earth",
+        "all of it",
+        "none of it unless the moon is full",
+        "half of it"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, how much of the moon is lit by sunlight at any moment?",
+      "skill": "comprehension",
+      "why": "The passage says sunlight always lights half of the moon, the same way a flashlight lights half of a ball."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Earth's shadow covers the whole moon",
+        "clouds block the sunlight before it reaches the moon",
+        "the moon sits between Earth and the sun, so its lit side faces away from us",
+        "the moon stops traveling around Earth for a night"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why does the moon almost disappear from our sky on some nights?",
+      "skill": "comprehension",
+      "why": "When the moon is between Earth and the sun, its lit side points away from us, so almost none of that lit half is turned our way."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "It shows the shapes come from our changing view of a lit ball, not from something hiding part of the moon.",
+        "It shows the moon makes light of its own.",
+        "It shows the moon needs about a month to travel around Earth.",
+        "It shows the moon is shaped like a ball instead of a flat circle."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says nothing covers the moon while these shapes change. Which choice best explains why that detail matters?",
+      "skill": "comprehension",
+      "why": "The shapes we see come from the angle we are watching the lit half from, so nothing has to cover the moon to make it look thin one night and full another."
+    }
+  ]
+}

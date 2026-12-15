@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-15",
+  "leap": [
+    "6-2",
+    "6-7"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "chose a digit one place too far left",
+        "2": "chose a digit too far to the right",
+        "3": "read the digit without checking its place"
+      },
+      "choices": [
+        "64,215",
+        "46,215",
+        "61,245",
+        "62,154"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "In which number does the digit 4 have a value of 4,000?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "64,215 is the answer. The 4 is in the thousands place, so it is worth 4 thousands, which is 4,000. In the other numbers the 4 is in a different place, so it is worth a different amount."
+    },
+    {
+      "accept": [
+        "500,000"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Round 538,276 to the nearest hundred thousand.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "600,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "540,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "538,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "Look at the ten thousands digit, which is 3. Since 3 is less than 5, round down. 538,276 rounds to 500,000."
+    },
+    {
+      "accept": [
+        "9,744"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Add: 6,999 + 2,745. Hint: 6,999 is 1 less than 7,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to adjust after rounding",
+          "value": "9,745"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "9,746"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "8,744"
+        }
+      ],
+      "type": "numeric",
+      "why": "First add 7,000 and 2,745 to get 9,745. You added 1 too many, so take 1 away. The answer is 9,744."
+    },
+    {
+      "accept": [
+        "6"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's Linux computer has 24 folders. That is 4 times as many folders as his tablet has. How many folders does his tablet have?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "96"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "20"
+        },
+        {
+          "tag": "added instead of dividing (additive comparison)",
+          "value": "28"
+        }
+      ],
+      "type": "numeric",
+      "unit": "folders",
+      "why": "4 times some number is 24. Since 24 divided by 4 is 6, the tablet has 6 folders."
+    },
+    {
+      "accept": [
+        "210"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A small telescope can see 35 stars in one patch of sky. A big telescope can see 7 times as many stars in that patch. How many more stars does the big telescope see than the small one?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "245"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "42"
+        },
+        {
+          "tag": "added the amounts instead of finding the difference",
+          "value": "280"
+        }
+      ],
+      "type": "numeric",
+      "unit": "stars",
+      "why": "The big telescope sees 7 times 35, which is 245 stars. Then subtract to compare: 245 minus 35 is 210. It sees 210 more stars."
+    },
+    {
+      "accept": [
+        "54"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Find the number between 40 and 60 that is a multiple of both 6 and 9.",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the smallest common multiple instead of one in the range",
+          "value": "18"
+        },
+        {
+          "tag": "found a multiple of only one number",
+          "value": "48"
+        },
+        {
+          "tag": "found a multiple of only one number",
+          "value": "45"
+        },
+        {
+          "tag": "listed factors instead of multiples",
+          "value": "3"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiples of 9 between 40 and 60 are 45 and 54. 45 is not a multiple of 6, but 54 is, because 6 times 9 is 54. So the answer is 54."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "thought adding an even number makes the result even",
+        "2": "multiplied the term number by the rule",
+        "3": "thought every pattern alternates odd and even"
+      },
+      "choices": [
+        "Every number in the pattern will be even.",
+        "The 6th number in the pattern is 35.",
+        "The 6th number in the pattern is 30.",
+        "The numbers will switch back and forth between odd and even."
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush bikes more laps each week in a pattern: 5, 11, 17, 23, and so on. The rule is add 6. Which statement about the pattern is true?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "biking",
+      "type": "mc",
+      "why": "Keep adding 6: 5, 11, 17, 23, 29, 35. So the 6th number is 35. Starting with an odd number and adding an even number keeps every number odd."
+    },
+    {
+      "accept": [
+        "10,120"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A piano store sells 8 keyboards. Each one costs 1,265 dollars. Use the distributive property: 8 × 1,265 = 8 × 1,000 + 8 × 200 + 8 × 60 + 8 × 5. How many dollars is that in all?",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "10,080"
+        },
+        {
+          "tag": "used the wrong place value in a partial product",
+          "value": "9,688"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "1,273"
+        }
+      ],
+      "type": "numeric",
+      "unit": "dollars",
+      "why": "The parts are 8,000 plus 1,600 plus 480 plus 40. Add them together to get 10,120 dollars."
+    },
+    {
+      "accept": [
+        "630"
+      ],
+      "example": "To estimate 4 times 63, round 63 to the nearest ten. The ones digit is 3, so it rounds down to 60. 4 times 60 is 240, so the answer is about 240.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A karate school orders 7 boxes of belts. Each box holds 88 belts. Estimate how many belts there are by rounding 88 to the nearest ten, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "616"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "560"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "700"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "63"
+        }
+      ],
+      "type": "numeric",
+      "unit": "belts",
+      "why": "88 has an 8 in the ones place, so it rounds up to 90. 7 times 9 is 63, so 7 times 90 is 630. There are about 630 belts."
+    },
+    {
+      "accept": [
+        "204"
+      ],
+      "example": "To find 13 times 14, break 14 into 10 and 4. 13 times 10 is 130 and 13 times 4 is 52. Add the parts: 130 plus 52 is 182.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A phone store has 17 boxes of phone cases. Each box holds 12 cases. How many phone cases does the store have?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "84"
+        },
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "114"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "29"
+        }
+      ],
+      "type": "numeric",
+      "unit": "cases",
+      "why": "Break 17 into 10 and 7. 12 times 10 is 120 and 12 times 7 is 84. Add them: 120 plus 84 is 204 phone cases."
+    }
+  ]
+}
