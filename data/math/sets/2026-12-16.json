@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-16",
+  "leap": [
+    "6-2",
+    "6-7"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "7,247"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Add: 5,248 + 1,999. Hint: 1,999 is 1 less than 2,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "7,249"
+        },
+        {
+          "tag": "forgot to adjust after rounding",
+          "value": "7,248"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "6,137"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add 2,000 first: 5,248 plus 2,000 is 7,248. You added 1 too many, so take 1 away. The answer is 7,247."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "compared the first digits without checking the number of digits",
+        "1": "compared digits out of place-value order",
+        "3": "compared the ones digits first"
+      },
+      "choices": [
+        "99,870",
+        "108,970",
+        "109,078",
+        "100,987"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Ayush downloads four Linux files. Their sizes in kilobytes are 99,870 and 108,970 and 109,078 and 100,987. Which file is the largest?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "linux",
+      "type": "mc",
+      "why": "109,078 is the largest. The numbers with six digits are bigger than 99,870. Of those, 109,078 and 108,970 both start with 10, so look at the thousands place, where 9 is greater than 8."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "thought every pattern adds the same amount",
+        "2": "added instead of multiplying",
+        "3": "looked only at the first number"
+      },
+      "choices": [
+        "The number of robots goes up by the same amount each level",
+        "After the first level, every number of robots is even",
+        "The next number of robots will be 51",
+        "Every number is odd because 3 is odd"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "In Ayush's coding game, the number of robots doubles each level: 3, 6, 12, 24, 48. Which statement about this pattern is true?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "coding",
+      "type": "mc",
+      "why": "After the first level, every number of robots is even. Each number is made by doubling, and any whole number times 2 is even. The next number is 96, not 51."
+    },
+    {
+      "accept": [
+        "88,777"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Add: 61,423 + 27,354",
+      "skill": "3-3",
+      "skillTitle": "Understand an Addition Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted instead of adding",
+          "value": "34,069"
+        },
+        {
+          "tag": "made an addition error",
+          "value": "88,677"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add each place from right to left: 3 plus 4 is 7, 2 plus 5 is 7, 4 plus 3 is 7, 1 plus 7 is 8, and 6 plus 2 is 8. The sum is 88,777."
+    },
+    {
+      "accept": [
+        "2"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's piano book has songs numbered 20 through 30. He plays only the songs whose numbers are prime. How many songs does he play?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "5"
+        },
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "3"
+        }
+      ],
+      "type": "numeric",
+      "unit": "songs",
+      "why": "Only 23 and 29 are prime, because nothing but 1 and the number itself divides them. Odd numbers like 21, 25, and 27 have other factors, so they are composite. He plays 2 songs."
+    },
+    {
+      "accept": [
+        "4"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A bike race has a water stop at every 7th kilometer: at kilometer 7, 14, 21, and so on. How many water stops are between kilometer 50 and kilometer 80?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "counted from 0 instead of from the start of the range",
+          "value": "11"
+        },
+        {
+          "tag": "skipped a multiple",
+          "value": "3"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "5"
+        }
+      ],
+      "type": "numeric",
+      "unit": "water stops",
+      "why": "The multiples of 7 between 50 and 80 are 56, 63, 70, and 77. That is 4 water stops."
+    },
+    {
+      "accept": [
+        "125"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush practiced piano for 25 minutes on Monday. On Saturday he practiced 4 times as long as on Monday. How many minutes did he practice on both days in all?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "100"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "54"
+        },
+        {
+          "tag": "found the difference instead of the total",
+          "value": "75"
+        }
+      ],
+      "type": "numeric",
+      "unit": "minutes",
+      "why": "Saturday was 4 times 25, which is 100 minutes. Add Monday's 25 minutes to get 125 minutes in all."
+    },
+    {
+      "accept": [
+        "544,143"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Subtract: 896,574 − 352,431",
+      "skill": "3-6",
+      "skillTitle": "Understand a Subtraction Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,249,005"
+        },
+        {
+          "tag": "subtracted wrong in one place",
+          "value": "544,243"
+        }
+      ],
+      "type": "numeric",
+      "why": "Subtract each place from right to left. No place needs regrouping because every top digit is bigger. The difference is 544,143."
+    },
+    {
+      "accept": [
+        "24,000"
+      ],
+      "example": "To estimate 6 times 4,780, round 4,780 to the nearest thousand. The hundreds digit is 7, so it rounds up to 5,000. 6 times 5,000 is 30,000, so the answer is about 30,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Estimate 8 × 3,219 by rounding 3,219 to the nearest thousand, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "25,752"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "32,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "25,600"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "24"
+        }
+      ],
+      "type": "numeric",
+      "why": "3,219 has a 2 in the hundreds place, so it rounds down to 3,000. 8 times 3 is 24, so 8 times 3,000 is 24,000."
+    },
+    {
+      "accept": [
+        "208"
+      ],
+      "example": "To find 12 times 15, break 12 into 10 and 2. 15 times 10 is 150 and 15 times 2 is 30. Add the parts: 150 plus 30 is 180.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "At a piano recital there are 13 rows of chairs. Each row has 16 chairs. How many chairs are there in all?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "160"
+        },
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "118"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "29"
+        }
+      ],
+      "type": "numeric",
+      "unit": "chairs",
+      "why": "Break 13 into 10 and 3. 16 times 10 is 160 and 16 times 3 is 48. Add them: 160 plus 48 is 208 chairs."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-16",
+  "domain": "history",
+  "level": 5.3,
+  "passage": "For hundreds of years, nobody alive could read Egyptian hieroglyphs. The symbols covered tombs and temple walls, but their meaning had been lost. That changed in 1799, when French soldiers digging near the town of Rosetta uncovered a slab of dark stone. Carved into it was the same message written three times: once in hieroglyphs, once in an everyday Egyptian script, and once in Greek. Scholars could still read Greek, so the stone gave them a key. A young Frenchman named Jean-Francois Champollion spent years comparing the three versions. In 1822 he announced that hieroglyphs were not simply pictures standing for ideas. Many of them stood for sounds, the way our letters do. With that discovery, a silent language began to speak again.",
+  "passageTitle": "The Stone That Unlocked Egypt",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "soldiers",
+        "carefully",
+        "heavy",
+        "out"
+      ],
+      "italic": "The soldiers carefully lifted the heavy slab out of the mud.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "An adverb can tell how something happens. Which single word in the sentence below tells how?",
+      "skill": "grammar",
+      "why": "The word carefully tells how the soldiers lifted the slab, and a word that tells how an action happens is an adverb."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The word hieroglyph comes from two Greek words.",
+        "The word \"hieroglyph comes\" from two Greek words.",
+        "The word \"hieroglyph\" comes from two Greek words.",
+        "The word hieroglyph comes from two \"Greek words.\""
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When you talk about a word itself instead of using its meaning, that word goes inside quotation marks. Which sentence does that correctly?",
+      "skill": "punctuation",
+      "why": "The quotation marks belong around just the word hieroglyph, because that one word is what the sentence is talking about."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Nina is right, because the apostrophe comes after the s in translators, which shows more than one owner.",
+        "Theo is right, because an apostrophe can only ever show one owner.",
+        "Nina is right, because the word notebooks ends in s.",
+        "Theo is right, because translators already ends in s, so the apostrophe cannot add more owners."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "Nina and Theo both read the phrase the translators' notebooks. Nina says the notebooks belong to more than one translator. Theo says they belong to only one. Who is right, and why?",
+      "skill": "possession",
+      "why": "Nina is right, because the apostrophe sits after the s in translators, and that spelling shows the notebooks belong to more than one translator."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "writing",
+        "stone",
+        "year",
+        "tongue or language"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "A linguist studies languages, and a bilingual reader can read two of them. What does the Latin root lingua mean?",
+      "skill": "vocabulary",
+      "why": "Lingua means tongue or language, which is why a linguist studies languages and a bilingual reader knows two of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "scholar",
+        "worked",
+        "great",
+        "patience"
+      ],
+      "italic": "The young scholar worked with great patience.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "An abstract noun names something you cannot see or touch, like an idea or a feeling. Which word in the sentence below is the abstract noun?",
+      "skill": "grammar",
+      "why": "Patience is the abstract noun, because patience is something a person feels inside and nobody can see or touch it."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Nothing would change, because the word carvings already ends in s.",
+        "The sentence would no longer show that the carvings belong to the temple.",
+        "The carvings would belong to the wall instead of the temple.",
+        "The word temple would turn into an action word."
+      ],
+      "italic": "The temple's carvings covered every wall.",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Read the sentence below. What would change if the apostrophe were taken out of the word temple's?",
+      "skill": "possession",
+      "why": "The apostrophe and the s together are what show that the carvings belong to the temple, so taking the apostrophe out takes that owning away."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "one",
+        "under",
+        "around",
+        "again"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A monorail runs on one single track, and a person speaking in a monotone uses just one tone of voice. What does the Greek prefix mono mean?",
+      "skill": "vocabulary",
+      "why": "Mono means one, which is why a monorail rides on a single track and a monotone voice stays on one note."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "It was carved much larger than the other two versions.",
+        "It was the oldest of the three versions on the stone.",
+        "Scholars could already read Greek, so it told them what the other two versions said.",
+        "It listed the names of the soldiers who found the stone."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "Why was the Greek writing on the stone so useful to scholars?",
+      "skill": "comprehension",
+      "why": "Scholars could still read Greek, so the Greek version told them the meaning of the same message written in the other two kinds of writing."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Hieroglyphs were carved only inside tombs.",
+        "The stone had been broken on purpose long ago.",
+        "Greek and Egyptian were really the same language.",
+        "Many hieroglyphs stood for sounds, not only for ideas."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "What did Champollion announce about hieroglyphs in 1822?",
+      "skill": "comprehension",
+      "why": "Champollion announced that many hieroglyphs stood for sounds, working the way our letters do, instead of being only pictures of ideas."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Champollion read the stone within a few weeks of its discovery.",
+        "More than twenty years passed between the discovery of the stone and Champollion's announcement.",
+        "The stone was fully translated before it ever left Egypt.",
+        "Champollion was one of the soldiers who dug up the stone."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "Which statement about the time it took to read the stone is supported by the passage?",
+      "skill": "comprehension",
+      "why": "The stone was found in 1799 and Champollion made his announcement in 1822, so more than twenty years went by before anyone could read the writing."
+    }
+  ]
+}
