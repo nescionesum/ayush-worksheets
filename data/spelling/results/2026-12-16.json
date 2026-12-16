@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-16",
+  "unit": "Unit 3, Day 12",
+  "score": 13,
+  "total": 20,
+  "words": [
+    {
+      "word": "female",
+      "kind": "new",
+      "attempts": [
+        "female"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "photos",
+      "kind": "new",
+      "attempts": [
+        "photos"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "opened",
+      "kind": "new",
+      "attempts": [
+        "opened"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "strain",
+      "kind": "new",
+      "attempts": [
+        "strain"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "freedom",
+      "kind": "new",
+      "attempts": [
+        "freedom"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "holiday",
+      "kind": "new",
+      "attempts": [
+        "haliday",
+        "holiday"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "perfect",
+      "kind": "new",
+      "attempts": [
+        "peefect",
+        "perfect"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "learn",
+      "kind": "new",
+      "attempts": [
+        "learn"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "butter",
+      "kind": "new",
+      "attempts": [
+        "butter"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "servant",
+      "kind": "review",
+      "attempts": [
+        "servant"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "effortless",
+      "kind": "review",
+      "attempts": [
+        "effortless"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "pardon",
+      "kind": "review",
+      "attempts": [
+        "pardon"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "returning",
+      "kind": "review",
+      "attempts": [
+        "reterning",
+        "returning"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "torture",
+      "kind": "review",
+      "attempts": [
+        "torcher",
+        "torcher",
+        "torture"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "twirl",
+      "kind": "review",
+      "attempts": [
+        "twarl",
+        "twarl",
+        "twirl"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "hermit",
+      "kind": "review",
+      "attempts": [
+        "hermet",
+        "hermit"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "suburb",
+      "kind": "review",
+      "attempts": [
+        "suberb",
+        "suburb"
+      ],
+      "firstTry": false,
+      "gotIt": true
+    },
+    {
+      "word": "storm",
+      "kind": "review",
+      "attempts": [
+        "storm"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "finger",
+      "kind": "review",
+      "attempts": [
+        "finger"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    },
+    {
+      "word": "member",
+      "kind": "review",
+      "attempts": [
+        "member"
+      ],
+      "firstTry": true,
+      "gotIt": true
+    }
+  ],
+  "felt": null,
+  "completedAt": "2026-12-16T23:13:07.650Z",
+  "source": "app",
+  "late": false
+}
