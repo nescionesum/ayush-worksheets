@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-17",
+  "leap": [
+    "6-2",
+    "6-7"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "confused hundreds with thousands",
+        "2": "counted tens instead of hundreds",
+        "3": "gave the number itself instead of the count of hundreds"
+      },
+      "choices": [
+        "46",
+        "460",
+        "4,600",
+        "46,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "46,000 is the same as how many hundreds?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "46,000 is the same as 460 hundreds. Each thousand is 10 hundreds, so 46 thousands is 46 times 10, which is 460 hundreds."
+    },
+    {
+      "accept": [
+        "380,046"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A city library has three hundred eighty thousand, forty-six books. Write this number using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a zero placeholder",
+          "value": "38,046"
+        },
+        {
+          "tag": "wrote digits in the wrong place",
+          "value": "380,460"
+        },
+        {
+          "tag": "wrote each part separately",
+          "value": "300,080,046"
+        }
+      ],
+      "type": "numeric",
+      "unit": "books",
+      "why": "Three hundred eighty thousand is 380,000. Forty-six goes in the tens and ones, and the hundreds place gets a zero. The number is 380,046."
+    },
+    {
+      "accept": [
+        "5,825"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Ayush's Linux laptop has 2,450 photos and 3,375 music files. Use partial sums to find how many files he has in all.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "5,725"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "925"
+        }
+      ],
+      "type": "numeric",
+      "unit": "files",
+      "why": "Add each place: 2,000 plus 3,000 is 5,000, 400 plus 300 is 700, 50 plus 75 is 125. Then 5,000 plus 700 plus 125 is 5,825 files."
+    },
+    {
+      "accept": [
+        "96,112"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "An Android app was downloaded 48,765 times in March, 37,858 times in April, and 9,489 times in May. How many downloads is that in all?",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "86,623"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "74,992"
+        }
+      ],
+      "type": "numeric",
+      "unit": "downloads",
+      "why": "First add 48,765 and 37,858 to get 86,623. Then add 9,489 to get 96,112 downloads."
+    },
+    {
+      "accept": [
+        "23,175"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Subtract: 70,000 − 46,825",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "36,825"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "33,175"
+        },
+        {
+          "tag": "made a regrouping error across zeros",
+          "value": "23,275"
+        }
+      ],
+      "type": "numeric",
+      "why": "One way is to count up from 46,825. Add 175 to reach 47,000, then add 23,000 to reach 70,000. 23,000 plus 175 is 23,175."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "added instead of multiplying (additive comparison)",
+        "1": "reversed which amount is larger",
+        "2": "added the factors instead of multiplying"
+      },
+      "choices": [
+        "36 is 4 more than 9",
+        "4 is 9 times as many as 36",
+        "36 is 13 times as many as 4",
+        "36 is 9 times as many as 4"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Which statement means the same as 36 = 4 × 9?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "plain",
+      "type": "mc",
+      "why": "36 is 9 times as many as 4, because 9 groups of 4 make 36."
+    },
+    {
+      "accept": [
+        "437"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A coding club prints 8 packs of robot stickers. Each pack has 64 stickers. The club hands out 75 stickers at a coding fair. How many stickers are left?",
+      "skill": "6-4",
+      "skillTitle": "Multiply 2-Digit by 1-Digit Factors",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "512"
+        },
+        {
+          "tag": "forgot to add the regrouped tens",
+          "value": "407"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "587"
+        }
+      ],
+      "type": "numeric",
+      "unit": "stickers",
+      "why": "First multiply: 8 times 64 is 480 plus 32, which is 512. Then subtract the 75 handed out: 512 minus 75 is 437 stickers."
+    },
+    {
+      "accept": [
+        "21,602"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Multiply: 3,086 × 7",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to add the regrouped tens",
+          "value": "21,062"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "3,093"
+        },
+        {
+          "tag": "multiplied only the thousands",
+          "value": "21,086"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiply each place: 7 times 3,000 is 21,000, 7 times 80 is 560, and 7 times 6 is 42. Add them: 21,000 plus 560 plus 42 is 21,602."
+    },
+    {
+      "accept": [
+        "30,000"
+      ],
+      "example": "To estimate 3 times 7,412, round 7,412 to the nearest thousand, which is 7,000. Then 3 times 7 thousands is 21 thousands, so the estimate is 21,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A space center tests 6 rocket engines. Each engine burns 4,815 liters of fuel. Estimate the total fuel by rounding 4,815 to the nearest thousand, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "24,000"
+        },
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "28,890"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "3,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "liters",
+      "why": "4,815 rounds up to 5,000 because the hundreds digit is 8. Then 6 times 5 thousands is 30 thousands, so the estimate is 30,000 liters."
+    },
+    {
+      "accept": [
+        "154"
+      ],
+      "example": "To find 13 times 12, break 12 into 10 and 2. 13 times 10 is 130 and 13 times 2 is 26. Add the parts: 130 plus 26 is 156.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A bike shop has 14 racks. Each rack holds 11 bikes. How many bikes can the racks hold?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "140"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "25"
+        },
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "104"
+        }
+      ],
+      "type": "numeric",
+      "unit": "bikes",
+      "why": "Break 11 into 10 and 1. 14 times 10 is 140 and 14 times 1 is 14. Add them: 140 plus 14 is 154 bikes."
+    }
+  ]
+}

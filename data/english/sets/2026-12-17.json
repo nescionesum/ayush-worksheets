@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-17",
+  "domain": "technology",
+  "level": 5.3,
+  "passage": "Sound travels in waves, and every wave has high parts and low parts. Noise-canceling headphones use that shape against the noise itself. A tiny microphone on the outside of each earcup listens to the rumble around you, such as the drone of an airplane engine. A small computer inside the headphone measures that wave and instantly builds a second wave that is its exact opposite, with a high part wherever the first wave has a low part. When the two waves meet at your ear, they flatten each other, and the rumble fades to almost nothing. The trick works best on steady, low sounds. A sudden voice or a clinking spoon changes too quickly for the computer to match.",
+  "passageTitle": "The Sound That Cancels Sound",
+  "questions": [
+    {
+      "answer": 3,
+      "choices": [
+        "students",
+        "tested",
+        "noisy",
+        "cafeteria"
+      ],
+      "italic": "The students tested the headphones in a noisy cafeteria.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Some nouns name a place. Which word in the sentence below names a place?",
+      "skill": "grammar",
+      "why": "Cafeteria names a place you can walk into, which is what makes it the place noun, while students names people and noisy only describes the room."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The second wave is upside down not louder.",
+        "The second wave is upside down, not louder.",
+        "The second wave, is upside down not louder.",
+        "The second wave is upside down not, louder."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When a sentence adds a contrast that begins with the word not, a comma comes right before it. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The comma belongs in front of the word not, so the correct sentence puts it right after upside down and leaves the rest alone."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "the musician's earpieces",
+        "the musicians earpieces'",
+        "the musicians' earpieces",
+        "the musicians's earpieces"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The word musicians is already plural, because it means more than one. To show that something belongs to all of them, add just an apostrophe after the s. Which phrase follows that rule?",
+      "skill": "possession",
+      "why": "Since musicians already ends in s for more than one, you add only an apostrophe after that s, which gives you the musicians' earpieces."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "against or opposite",
+        "under",
+        "again",
+        "many"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "Antifreeze works against freezing, and an antacid tablet works against the acid in your stomach. What does the Greek prefix anti mean?",
+      "skill": "vocabulary",
+      "why": "Antifreeze and antacid both work against something, so the prefix anti means against or opposite."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The new headphones arrived on a thursday in december.",
+        "The new headphones arrived on a Thursday in December.",
+        "The new Headphones arrived on a Thursday in december.",
+        "The new headphones arrived on a thursday in December."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "The names of days and months always begin with a capital letter. Which sentence is capitalized correctly?",
+      "skill": "grammar",
+      "why": "Thursday is the name of a day and December is the name of a month, so both need capital letters, while headphones is an ordinary word that stays small."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "drummer's",
+        "headphones",
+        "hung",
+        "neck"
+      ],
+      "italic": "The drummer's headphones hung around his neck.",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Read the sentence below. Which word names the owner, the one who has something?",
+      "skill": "possession",
+      "why": "The word drummer's is the owner, because the apostrophe and the s after drummer tell you the headphones belong to him."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "to pull",
+        "to cut",
+        "to carry",
+        "to push"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "Each pulse is one push of blood through your body, and a propeller pushes a boat forward. What does the Latin root pel or puls mean?",
+      "skill": "vocabulary",
+      "why": "A pulse pushes blood along and a propeller pushes a boat forward, so the root pel or puls means to push."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "It plays the music into your ear.",
+        "It listens to the noise around you.",
+        "It measures how loud your music is.",
+        "It turns the headphones on and off."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "What does the tiny microphone on the outside of each earcup do?",
+      "skill": "comprehension",
+      "why": "The passage says the tiny microphone on the outside listens to the rumble around you, like the drone of an airplane engine."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "It is much louder than the first wave.",
+        "It blocks the noise with thick padding.",
+        "Its high parts land where the first wave has low parts, so the two waves flatten each other.",
+        "It slows the first wave down until the wave stops moving."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "According to the passage, why does the second wave quiet the noise?",
+      "skill": "comprehension",
+      "why": "The computer builds the second wave as the exact opposite of the first, so its high parts land on the first wave's low parts and the two flatten each other at your ear."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The sound changes too quickly for the computer to match it.",
+        "The sound is too quiet for the microphone to hear.",
+        "Spoons are made of metal, and metal blocks sound waves.",
+        "The computer works only on sounds made by engines."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "Why do these headphones have trouble with the sound of a clinking spoon?",
+      "skill": "comprehension",
+      "why": "The passage says a sudden voice or a clinking spoon changes too quickly for the computer to build a matching opposite wave in time."
+    }
+  ]
+}
