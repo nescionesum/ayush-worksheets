@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-17",
+  "unit": "Unit 3, Day 13",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "female", "sentence": "The female bird sat on her eggs all day.", "kind": "new"},
+    {"word": "photos", "sentence": "Grandma keeps old photos in a big blue box.", "kind": "new"},
+    {"word": "opened", "sentence": "She opened the window to let in fresh air.", "kind": "new"},
+    {"word": "strain", "sentence": "Lifting that heavy box might strain your back.", "kind": "new"},
+    {"word": "freedom", "sentence": "The bird flew off and enjoyed its freedom.", "kind": "new"},
+    {"word": "holiday", "sentence": "Our favorite holiday comes with lots of good food.", "kind": "new"},
+    {"word": "perfect", "sentence": "He got a perfect score on his math quiz.", "kind": "new"},
+    {"word": "learn", "sentence": "I want to learn how to ride a skateboard.", "kind": "new"},
+    {"word": "butter", "sentence": "Spread some butter on your toast while it is warm.", "kind": "new"},
+    {"word": "returning", "sentence": "The class is returning from the field trip soon.", "kind": "review"},
+    {"word": "torture", "sentence": "Sitting still for two hours felt like torture.", "kind": "review"},
+    {"word": "twirl", "sentence": "My sister likes to twirl in her new dress.", "kind": "review"},
+    {"word": "hermit", "sentence": "The hermit lived alone in a cabin in the woods.", "kind": "review"},
+    {"word": "suburb", "sentence": "We live in a quiet suburb outside the city.", "kind": "review"},
+    {"word": "chapter", "sentence": "We read one chapter of the book before bed.", "kind": "review"},
+    {"word": "doctor", "sentence": "The doctor listened to my heart with a stethoscope.", "kind": "review"},
+    {"word": "circus", "sentence": "The clowns at the circus made everyone laugh.", "kind": "review"},
+    {"word": "unburden", "sentence": "Talking to a friend can unburden a worried mind.", "kind": "review"},
+    {"word": "laser", "sentence": "The cat chased the red laser dot across the floor.", "kind": "review"},
+    {"word": "stir", "sentence": "Please stir the soup so it does not burn.", "kind": "review"}
+  ]
+}
