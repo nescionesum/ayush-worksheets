@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-18",
+  "unit": "Unit 3, Day 14",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "female", "sentence": "The female lion hunted for food for her cubs.", "kind": "new"},
+    {"word": "photos", "sentence": "We took lots of photos at the beach this summer.", "kind": "new"},
+    {"word": "opened", "sentence": "He opened his lunch box and found a cookie.", "kind": "new"},
+    {"word": "strain", "sentence": "Reading in the dark can strain your eyes.", "kind": "new"},
+    {"word": "freedom", "sentence": "The puppy ran around the yard with great freedom.", "kind": "new"},
+    {"word": "holiday", "sentence": "School is closed today because it is a holiday.", "kind": "new"},
+    {"word": "perfect", "sentence": "The sunny day was perfect for flying a kite.", "kind": "new"},
+    {"word": "learn", "sentence": "Kids at school learn new words every week.", "kind": "new"},
+    {"word": "butter", "sentence": "Mom melted butter in the pan to cook eggs.", "kind": "new"},
+    {"word": "returning", "sentence": "The birds are returning to their nest at night.", "kind": "review"},
+    {"word": "torture", "sentence": "Waiting for my birthday party felt like torture.", "kind": "review"},
+    {"word": "twirl", "sentence": "Watch the dancer twirl around and around on stage.", "kind": "review"},
+    {"word": "hermit", "sentence": "A hermit crab lives inside an empty shell.", "kind": "review"},
+    {"word": "suburb", "sentence": "My cousin lives in a suburb with big yards.", "kind": "review"},
+    {"word": "winter", "sentence": "It snows a lot here in the winter.", "kind": "review"},
+    {"word": "color", "sentence": "My favorite color is bright green.", "kind": "review"},
+    {"word": "airplane", "sentence": "We flew on an airplane to visit my grandparents.", "kind": "review"},
+    {"word": "letter", "sentence": "I wrote a letter and put a stamp on it.", "kind": "review"},
+    {"word": "thirsty", "sentence": "After soccer practice I was very thirsty for water.", "kind": "review"},
+    {"word": "harvested", "sentence": "The farmer harvested the corn at the end of summer.", "kind": "review"}
+  ]
+}
