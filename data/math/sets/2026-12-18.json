@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-18",
+  "leap": [
+    "6-2",
+    "6-7"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "rounded in the wrong direction",
+        "1": "cut off digits instead of rounding",
+        "3": "rounded to the wrong place"
+      },
+      "choices": [
+        "54,872",
+        "65,310",
+        "56,409",
+        "605,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which number rounds to 60,000 when you round to the nearest ten thousand?",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "56,409 rounds to 60,000. Its thousands digit is 6, which is 5 or more, so we round the ten thousands up from 50,000 to 60,000."
+    },
+    {
+      "accept": [
+        "76,000"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Estimate 47,382 + 28,619 by rounding each number to the nearest thousand, then adding.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "75,000"
+        },
+        {
+          "tag": "found the exact sum instead of estimating",
+          "value": "76,001"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "80,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "47,382 rounds to 47,000 and 28,619 rounds up to 29,000. Then 47,000 plus 29,000 is 76,000."
+    },
+    {
+      "accept": [
+        "7,648"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Ayush's karate school raised 4,650 dollars at a fair and 2,998 dollars at a tournament. How many dollars did it raise in all? Hint: 2,998 is 2 less than 3,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "7,650"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "7,652"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "7,548"
+        }
+      ],
+      "type": "numeric",
+      "unit": "dollars",
+      "why": "4,650 plus 3,000 is 7,650. We added 2 too many, so take 2 away to get 7,648 dollars."
+    },
+    {
+      "accept": [
+        "71"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Dad's Android phone has 64 photos. He takes 25 more at the park. Then he deletes 18 blurry ones. How many photos are on the phone now?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "89"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "107"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "21"
+        }
+      ],
+      "type": "numeric",
+      "unit": "photos",
+      "why": "First add: 64 plus 25 is 89 photos. Then subtract the 18 he deleted: 89 minus 18 is 71 photos."
+    },
+    {
+      "accept": [
+        "8"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's piano teacher has played in 72 concerts. That is 9 times as many concerts as Ayush has played in. How many concerts has Ayush played in?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "63"
+        },
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "648"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "81"
+        }
+      ],
+      "type": "numeric",
+      "unit": "concerts",
+      "why": "9 times as many means we divide. 72 divided by 9 is 8, so Ayush has played in 8 concerts."
+    },
+    {
+      "accept": [
+        "63"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush writes a coding loop. It starts with the number 3. Each time the loop runs, the rule is multiply by 2, then add 1. What is the 5th number in the pattern, counting 3 as the 1st?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "counted one term too few",
+          "value": "31"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "127"
+        },
+        {
+          "tag": "forgot part of the rule",
+          "value": "48"
+        }
+      ],
+      "type": "numeric",
+      "why": "The numbers go 3, 7, 15, 31, 63. Each one is double the last number plus 1, so the 5th number is 63."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "multiplied only one part",
+        "2": "treated the tens digit as ones",
+        "3": "added instead of multiplying"
+      },
+      "choices": [
+        "7 × 400 + 86",
+        "7 × 400 + 7 × 80 + 7 × 6",
+        "7 × 4 + 7 × 8 + 7 × 6",
+        "7 + 400 + 7 + 80 + 7 + 6"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Which shows a correct way to find 7 × 486 using the distributive property?",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "plain",
+      "type": "mc",
+      "why": "Break 486 into 400, 80 and 6, and multiply every part by 7. So 7 times 400, plus 7 times 80, plus 7 times 6 is the right way."
+    },
+    {
+      "accept": [
+        "2,300"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A rocket launch viewing area has 70 rows of seats. Each row has 40 seats. On launch day, 500 seats are empty. How many seats are filled?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "2,800"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "3,300"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "27,500"
+        }
+      ],
+      "type": "numeric",
+      "unit": "seats",
+      "why": "70 times 40 is 7 times 4 with two zeros, which is 2,800 seats. Then 2,800 minus 500 empty seats leaves 2,300 filled seats."
+    },
+    {
+      "accept": [
+        "35,000"
+      ],
+      "example": "To estimate 4 times 3,815, round 3,815 to the nearest thousand, which is 4,000. Then 4 times 4 thousands is 16 thousands, so the estimate is 16,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Estimate 5 × 6,742 by rounding 6,742 to the nearest thousand, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "30,000"
+        },
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "33,710"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "3,500"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "33,500"
+        }
+      ],
+      "type": "numeric",
+      "why": "6,742 rounds up to 7,000 because the hundreds digit is 7. Then 5 times 7 thousands is 35 thousands, so the estimate is 35,000."
+    },
+    {
+      "accept": [
+        "182"
+      ],
+      "example": "To find 12 times 15, break 12 into 10 and 2. 10 times 15 is 150 and 2 times 15 is 30. Add them: 150 plus 30 is 180.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Ayush's Linux laptop has 13 music folders. Each folder holds 14 songs. How many songs are on the laptop?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "112"
+        },
+        {
+          "tag": "multiplied only the ones",
+          "value": "52"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "27"
+        },
+        {
+          "tag": "left out a partial product",
+          "value": "140"
+        }
+      ],
+      "type": "numeric",
+      "unit": "songs",
+      "why": "Break 13 into 10 and 3. 10 times 14 is 140 and 3 times 14 is 42. Add them: 140 plus 42 is 182 songs."
+    }
+  ]
+}

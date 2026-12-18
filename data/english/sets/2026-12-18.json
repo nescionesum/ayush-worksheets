@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-18",
+  "domain": "science",
+  "level": 5.3,
+  "passage": "A snowflake begins as a speck of dust floating high inside a cold cloud. Water vapor freezes onto that speck, and the first tiny crystal always grows with six sides, because of the way water molecules lock together. As the crystal drifts downward it passes through layers of air that differ in temperature and moisture, and each layer tells the crystal how to grow. In one layer it spreads into flat plates, and in a colder layer it sprouts feathery arms. All six arms meet the same air at the same moment, so all six grow into the same pattern. Two flakes almost never fall by exactly the same path, which is why nearly every finished snowflake looks different from the rest.",
+  "passageTitle": "The Six Arms of a Snowflake",
+  "questions": [
+    {
+      "answer": 0,
+      "choices": [
+        "How many sides does a new snow crystal have?",
+        "Count the sides of the new snow crystal.",
+        "The new snow crystal has six sides.",
+        "What a strange little crystal this is!"
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Sentences can do different jobs. One kind of sentence asks the reader for information. Which sentence below asks for information?",
+      "skill": "grammar",
+      "why": "Asking how many sides a new snow crystal has is a request for a fact, so that sentence is the one asking for information, while the others give an order, state a fact, or show surprise."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Because the air was dry the snow stayed powdery all week.",
+        "Because, the air was dry the snow stayed powdery all week.",
+        "Because the air was dry, the snow stayed powdery all week.",
+        "Because the air was dry, and the snow stayed powdery all week."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When a sentence starts with a word group that cannot stand alone, such as one beginning with because or although, a comma goes right after that word group. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The words because the air was dry cannot stand alone as a sentence, so a comma belongs right after dry and before the rest of the sentence begins."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "the skiers goggles",
+        "the skiers' goggles",
+        "the skier's goggles",
+        "the skiers's goggles"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The word skiers already means more than one, and it already ends in the letter s. To show that something belongs to all of them, the apostrophe goes after that s. Which phrase below follows that rule?",
+      "skill": "possession",
+      "why": "Skiers is already plural and already ends in s, so goggles belonging to all of them are written skiers with an apostrophe after the s and no extra letter added."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "cold",
+        "clean",
+        "air",
+        "water"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "A fire hydrant pours out water, and a dehydrated plant has lost its water. What does the Greek root hydr mean?",
+      "skill": "vocabulary",
+      "why": "A fire hydrant sends out water and a dehydrated plant has lost its water, so the Greek root hydr means water."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "a",
+        "snow",
+        "against",
+        "night"
+      ],
+      "italic": "Snow piled against a fence post all night.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "The words a, an, and the are called articles, and an article always sits right before a noun. Which word in the sentence below is an article?",
+      "skill": "grammar",
+      "why": "The small word a sits right in front of the noun fence post, which is exactly where an article belongs."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "the snowplow's blades",
+        "the snowplows blades",
+        "the snowplows's blades",
+        "the snowplows' blades"
+      ],
+      "italic": "the snowplow's blade",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The phrase below talks about the blade that belongs to one snowplow. Which phrase talks about the blades that belong to several snowplows?",
+      "skill": "possession",
+      "why": "Several snowplows makes the owner word snowplows, and because that word already ends in s the apostrophe goes after the s."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "to bend",
+        "to break",
+        "to melt",
+        "to join"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A fracture is a broken bone, and a fragment is a piece broken off something larger. What does the Latin root fract or frag mean?",
+      "skill": "vocabulary",
+      "why": "A fracture is a broken bone and a fragment is a piece broken off something bigger, so the Latin root fract or frag means to break."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "a drop of rain that freezes solid",
+        "a flat plate of ice near the ground",
+        "a speck of dust floating high inside a cold cloud",
+        "a feathery arm that breaks off a larger flake"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what does a snowflake begin as?",
+      "skill": "comprehension",
+      "why": "The passage says a snowflake begins as a speck of dust floating high inside a cold cloud, and water vapor freezes onto that speck."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "All six arms pass through the same air at the same moment.",
+        "Each arm copies the arm next to it as it grows.",
+        "The six arms freeze together after they finish growing.",
+        "Wind pushes the arms into matching shapes."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why do all six arms of one snowflake grow into the same pattern?",
+      "skill": "comprehension",
+      "why": "All six arms travel through the same layers of air at the same moment, so the same temperature and moisture shape every arm the same way."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Falling takes a long time, so the flakes grow heavier along the way.",
+        "A flake's shape comes from the layers of air it passes through, so a different path builds a different shape.",
+        "Flakes that fall near each other bump together and chip.",
+        "Only flakes that fall straight down are able to keep six arms."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says two flakes almost never fall by exactly the same path. Which choice best explains why that makes nearly every snowflake different?",
+      "skill": "comprehension",
+      "why": "Each layer of air tells the crystal how to grow, so a flake that takes a different path meets different layers and ends up with a different shape."
+    }
+  ]
+}
