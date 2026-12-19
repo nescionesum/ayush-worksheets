@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-19",
+  "leap": [
+    "6-2",
+    "6-7"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "compared the first digits without checking the next place",
+        "1": "compared only the first three digits",
+        "2": "thought the same digits make the same number"
+      },
+      "choices": [
+        "701,995",
+        "731,050",
+        "703,195",
+        "729,860"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which number is greater than 703,519 but less than 730,159?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "729,860 is the answer. It has 2 ten thousands, which is more than the 0 ten thousands in 703,519, and it has 29 thousands, which is less than the 30 thousands in 730,159."
+    },
+    {
+      "accept": [
+        "34,626"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A zoo had 15,420 visitors in June. In July it had 3,786 more visitors than in June. How many visitors did the zoo have in June and July together?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "19,206"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "11,634"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "24,626"
+        }
+      ],
+      "type": "numeric",
+      "why": "First find July: 15,420 plus 3,786 is 19,206. Then add June and July: 15,420 plus 19,206 is 34,626 visitors."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "added instead of multiplying (additive comparison)",
+        "2": "reversed which amount is larger",
+        "3": "subtracted instead of multiplying"
+      },
+      "choices": [
+        "c = 4 × 3",
+        "c = 4 + 3",
+        "3 = 4 × c",
+        "c = 4 − 3"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Dad's Android phone charger cable is 3 feet long. His new cable is 4 times as long. Which equation can you use to find c, the length of the new cable in feet?",
+      "skill": "4-2",
+      "skillTitle": "Represent Comparison Problems",
+      "theme": "phones",
+      "type": "mc",
+      "why": "The new cable is 4 times as long as the 3 foot cable, so c equals 4 times 3. That makes the new cable 12 feet long."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A school gym has 45 basketballs. That is 5 times as many as the number of footballs. How many footballs does the gym have?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "225"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "40"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "50"
+        }
+      ],
+      "type": "numeric",
+      "why": "45 is 5 times as many as the footballs, so divide 45 by 5. The gym has 9 footballs."
+    },
+    {
+      "accept": [
+        "5"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "How many prime numbers are there from 30 to 50?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "10"
+        },
+        {
+          "tag": "thought a square number like 49 is prime",
+          "value": "6"
+        },
+        {
+          "tag": "missed a prime number",
+          "value": "4"
+        }
+      ],
+      "type": "numeric",
+      "why": "The prime numbers from 30 to 50 are 31, 37, 41, 43, and 47. That is 5 prime numbers. Numbers like 33, 39, and 49 are odd but have other factors, so they are composite."
+    },
+    {
+      "accept": [
+        "4"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Two satellites start beeping at the same time. One beeps every 8 minutes. The other beeps every 12 minutes. In the first 100 minutes after they start, how many times do they beep at the same time?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "found the smallest common multiple instead of counting",
+          "value": "24"
+        },
+        {
+          "tag": "found a multiple of only one number",
+          "value": "12"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "1"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiples of both 8 and 12 are 24, 48, 72, and 96. All four are 100 or less, so the satellites beep together 4 times."
+    },
+    {
+      "accept": [
+        "5,000"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A drone light show has 9 drones. Each drone carries 600 lights. During the show, 400 lights stop working. How many lights are still working?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "5,400"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "140"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "5,800"
+        }
+      ],
+      "type": "numeric",
+      "why": "9 times 6 hundreds is 54 hundreds, which is 5,400 lights. Then 5,400 minus 400 is 5,000 lights still working."
+    },
+    {
+      "accept": [
+        "14,100"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Ayush's bike team rides 6 laps around a lake. Each lap is 2,350 meters. Use the distributive property: 6 × 2,350 = 6 × 2,000 + 6 × 300 + 6 × 50. How many meters do they ride?",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "13,800"
+        },
+        {
+          "tag": "multiplied only one part",
+          "value": "12,350"
+        },
+        {
+          "tag": "forgot to multiply the tens",
+          "value": "13,850"
+        }
+      ],
+      "type": "numeric",
+      "why": "6 times 2,000 is 12,000. 6 times 300 is 1,800. 6 times 50 is 300. Add them: 12,000 plus 1,800 plus 300 is 14,100 meters."
+    },
+    {
+      "accept": [
+        "32,000"
+      ],
+      "example": "To estimate 3 times 4,812, round 4,812 to the nearest thousand, which is 5,000. Then 3 times 5 thousands is 15 thousands, so the estimate is 15,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A karate tournament sells 7,586 tickets each day for 4 days. Estimate the total tickets by rounding 7,586 to the nearest thousand, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "28,000"
+        },
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "30,344"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "30,400"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "3,200"
+        }
+      ],
+      "type": "numeric",
+      "why": "7,586 rounds up to 8,000 because the hundreds digit is 5. Then 4 times 8 thousands is 32 thousands, so the estimate is 32,000 tickets."
+    },
+    {
+      "accept": [
+        "195"
+      ],
+      "example": "To find 12 times 14, break 14 into 10 and 4. 12 times 10 is 120, and 12 times 4 is 48. Add them to get 120 plus 48, which is 168.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A robot coding kit has 15 bags of parts. Each bag has 13 parts. How many parts are in the kit?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "added instead of multiplying",
+          "value": "28"
+        },
+        {
+          "tag": "multiplied only the ones",
+          "value": "45"
+        },
+        {
+          "tag": "left out a partial product",
+          "value": "150"
+        },
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "115"
+        }
+      ],
+      "type": "numeric",
+      "why": "Break 13 into 10 and 3. 15 times 10 is 150 and 15 times 3 is 45. Add them: 150 plus 45 is 195 parts."
+    }
+  ]
+}

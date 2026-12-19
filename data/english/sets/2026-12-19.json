@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-19",
+  "domain": "history",
+  "level": 5.3,
+  "passage": "In 1860, a letter mailed in Missouri took about three weeks to reach California by stagecoach. A new company promised to carry one there in ten days. It hired light riders, bought fast horses, and built more than one hundred and fifty stations along the route. A rider galloped about fifteen miles, swung his leather mail pouch onto a fresh horse at a station, and rode on. After roughly seventy-five miles, another rider took the pouch and kept going. Day and night, through mountain snow and desert heat, the mail kept moving. The Pony Express did what it promised, yet it lasted only eighteen months. In October 1861, telegraph wires reached California, and a message could cross the country in minutes.",
+  "passageTitle": "Ten Days to California",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "riders",
+        "changed",
+        "often",
+        "dusty"
+      ],
+      "italic": "The riders changed horses often along the dusty trail.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Some adverbs tell how often something happens. Which single word in the sentence below tells how often?",
+      "skill": "grammar",
+      "why": "The word often tells how many times the riders changed horses, so often is the adverb that tells how often."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The mail crossed the plains all through the winter of 61'.",
+        "The mail crossed the plains all through the winter of '61.",
+        "The mail crossed the plains all through the winter of 61.",
+        "The mail crossed the plains all through the winter of '61'."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "An apostrophe can stand in for numbers that are left out of a year. Which sentence writes the shortened year correctly?",
+      "skill": "punctuation",
+      "why": "The apostrophe takes the place of the one and the eight that were left off the front of the year, so it belongs in front of the sixty-one and nowhere else."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Keep the word ponies just as it is and add an apostrophe after the s, so you get ponies' saddles.",
+        "Change ponies back to pony and add an apostrophe and an s, so you get pony's saddles.",
+        "Add an apostrophe before the s in ponies, so you get ponie's saddles.",
+        "Leave ponies alone and add no apostrophe at all, so you get ponies saddles."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The word ponies already means more than one pony. To show that the saddles belong to all of them, which set of steps is correct?",
+      "skill": "possession",
+      "why": "Ponies already ends in s because it means more than one, so all you add is an apostrophe after that s."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "carry by hand",
+        "hurry",
+        "copy",
+        "send"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "To transmit a message is to send it along a wire, and a space mission sends a crew out to do a job. What does the Latin root mit or miss mean?",
+      "skill": "vocabulary",
+      "why": "Transmit and mission both describe something being sent out, so the root mit or miss means send."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Eighty",
+        "riders",
+        "carried",
+        "open"
+      ],
+      "italic": "Eighty riders carried the mail across the open country.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "An adjective can tell how many. Which word in the sentence below tells how many?",
+      "skill": "grammar",
+      "why": "The word eighty tells you how many riders there were, so eighty is the adjective that tells how many."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Is saddlebags a long word or a short word?",
+        "Which letter does the word messengers start with?",
+        "How many messengers are we talking about?",
+        "Does the sentence end with a period?"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "You want to add an apostrophe to the phrase the messengers saddlebags, but first you have to know one thing. Which question would help you decide where the apostrophe goes?",
+      "skill": "possession",
+      "why": "The apostrophe goes before the s when there is one messenger and after the s when there are many, so you first need to know how many messengers there are."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "water",
+        "earth or land",
+        "heat",
+        "sound"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A territory is a stretch of land, and a terrace is a flat shelf of ground cut into a hillside. What does the Latin root terr mean?",
+      "skill": "vocabulary",
+      "why": "A territory and a terrace are both pieces of ground, so the root terr means earth or land."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "About ten days",
+        "About eighteen months",
+        "A few minutes",
+        "About three weeks"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, how long did a letter take to reach California before the Pony Express began?",
+      "skill": "comprehension",
+      "why": "The passage says a letter mailed in Missouri took about three weeks to reach California by stagecoach, and the new company promised ten days instead."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "So a rider could trade a tired horse for a fresh one and keep the mail moving",
+        "So travelers heading west had somewhere to sleep at night",
+        "So the telegraph wires would have poles to hang from",
+        "So the horses could be sold at the end of the trip"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why did the company build more than one hundred and fifty stations along the route?",
+      "skill": "comprehension",
+      "why": "The passage says a rider swung his pouch onto a fresh horse at a station, so the stations kept fast horses ready and the mail moving."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The riders grew too old to ride such long distances",
+        "A telegraph message crossed the country in minutes, so galloping horses were no longer the fastest way to send news",
+        "The stations ran out of room for all the mail pouches",
+        "Snow in the mountains closed the trail for good"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says telegraph wires reached California in October 1861. Which choice best explains why the Pony Express ended soon after?",
+      "skill": "comprehension",
+      "why": "A telegraph message took minutes while the fastest horses took ten days, so there was no longer a reason to pay riders to carry the mail."
+    }
+  ]
+}
