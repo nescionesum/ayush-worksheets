@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-20",
+  "domain": "technology",
+  "level": 5.2,
+  "passage": "Heat always moves from something warm toward something cooler. A thermos works by making that trip as hard as possible. Inside the outer shell sits a second bottle, and almost all of the air has been pumped out of the narrow space between the two walls. Heat needs something to move through, and in that nearly empty gap there is almost nothing left to carry it. The inner bottle also wears a thin mirror coating, which bounces heat waves back toward the soup instead of letting them slip away. The two walls touch each other only at the neck, near the lid, so very little warmth leaks out through the metal. Nothing stays hot forever, but a good thermos can slow the loss for most of a day.",
+  "passageTitle": "The Bottle That Holds Its Heat",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "soup",
+        "inside",
+        "is",
+        "hot"
+      ],
+      "italic": "The soup inside the thermos is still hot at lunchtime.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Some verbs do not show any action at all. They simply link the subject to a word that tells more about it. Which word in the sentence below is that kind of verb?",
+      "skill": "grammar",
+      "why": "The word is shows no action; it only links the soup to the word hot, which tells us more about the soup."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The double walled bottle kept the soup hot.",
+        "The double-walled bottle kept the soup hot.",
+        "The double-walled-bottle kept the soup hot.",
+        "The double walled-bottle kept the soup hot."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When two words work together as a single description sitting in front of a noun, a hyphen joins those two words. Which sentence uses the hyphen correctly?",
+      "skill": "punctuation",
+      "why": "Double and walled work together to describe the bottle, so the hyphen belongs between double and walled and nowhere else."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "the climber's jackets",
+        "the climbers jackets",
+        "the climbers's jackets",
+        "the climbers' jackets"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "Count the owners first, then decide where the apostrophe goes. The jackets belong to all of the climbers. Which phrase is written correctly?",
+      "skill": "possession",
+      "why": "Climbers already means more than one and it ends in s, so the apostrophe goes after that s to show the jackets belong to all of them."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "heat",
+        "water",
+        "light",
+        "weather"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "A thermometer tells you how warm something is, and a thermal blanket holds in the warmth of your body. What does the Greek root therm mean?",
+      "skill": "vocabulary",
+      "why": "Therm means heat, which is why a thermometer measures how hot something is and a thermal blanket keeps your warmth close to you."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "keeps",
+        "but",
+        "lets",
+        "stay"
+      ],
+      "italic": "The thermos keeps the soup hot but lets your hands stay cool.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "The words and, but, and or join parts of a sentence together. Which word in the sentence below does that joining?",
+      "skill": "grammar",
+      "why": "But is the joining word, because it connects the part about the hot soup to the part about your cool hands."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Mias thermos sat on the bench.",
+        "Mias' thermos sat on the bench.",
+        "Mia's thermos sat on the bench.",
+        "Mia thermos's sat on the bench."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "Adding an apostrophe and the letter s to a name shows that something belongs to that person. Which sentence shows the thermos that belongs to Mia?",
+      "skill": "possession",
+      "why": "Mia is one person, so an apostrophe and an s right after her name show that the thermos is hers."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "store",
+        "open",
+        "measure",
+        "carry"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A porter carries bags at a train station, and a portable speaker is one you can carry anywhere. What does the Latin root port mean?",
+      "skill": "vocabulary",
+      "why": "Port means carry, which is why a porter carries your bags and a portable speaker is easy to carry along with you."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "A thermos keeps food hot by blocking the different ways heat escapes.",
+        "A thermos is built out of metal instead of plastic.",
+        "Heat waves bounce off mirrors more easily than off cloth.",
+        "Soup tastes better when it is eaten warm instead of cold."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "What is the main idea of the passage?",
+      "skill": "comprehension",
+      "why": "The whole passage explains the tricks a thermos uses to stop heat from getting out, so blocking the ways heat escapes is the main idea."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The missing air makes the thermos lighter to carry.",
+        "Heat needs something to move through, and almost nothing is left in that space to carry it.",
+        "Air inside that space would freeze and crack the bottle.",
+        "The empty space leaves more room for soup."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "The passage says almost all of the air has been pumped out of the space between the two walls. Why does that help keep the soup hot?",
+      "skill": "comprehension",
+      "why": "Heat has to travel through something, and with the air pumped out there is almost nothing left in that gap to carry the heat away."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The neck is the strongest part of the whole bottle.",
+        "The lid needs a flat place to screw onto.",
+        "Touching walls would smudge the mirror coating.",
+        "Every spot where the walls touch gives heat a path out."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "Based on the passage, why does it matter that the two walls touch each other only at the neck?",
+      "skill": "comprehension",
+      "why": "Heat can travel through anything solid, so the fewer places the two walls touch, the fewer paths heat has for sneaking out."
+    }
+  ]
+}

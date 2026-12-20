@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-20",
+  "leap": [
+    "6-6",
+    "6-8"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "put a digit in the wrong place",
+        "1": "dropped a place value",
+        "3": "put a digit in the wrong place"
+      },
+      "choices": [
+        "600,000 + 40,000 + 50",
+        "60,000 + 4,000 + 50",
+        "600,000 + 4,000 + 50",
+        "600,000 + 4,000 + 500"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which shows 604,050 in expanded form?",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "type": "mc",
+      "why": "604,050 is 600,000 plus 4,000 plus 50. The 6 is in the hundred thousands place, the 4 is in the thousands place, and the 5 is in the tens place."
+    },
+    {
+      "accept": [
+        "460,000"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A new Android app has been downloaded 456,738 times. Round 456,738 to the nearest ten thousand.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "cut off digits instead of rounding",
+          "value": "450,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "500,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "457,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "Look at the thousands digit, which is 6. Since 6 is 5 or more, round the ten thousands up from 5 to 6. The answer is 460,000."
+    },
+    {
+      "accept": [
+        "4,000"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A school library has 9,271 books. 4,648 of them are fiction. Estimate how many books are not fiction by rounding each number to the nearest thousand, then subtracting.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact difference instead of estimating",
+          "value": "4,623"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "5,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "4,700"
+        }
+      ],
+      "type": "numeric",
+      "why": "9,271 rounds to 9,000 and 4,648 rounds up to 5,000. Then 9,000 minus 5,000 is 4,000 books."
+    },
+    {
+      "accept": [
+        "7,221"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Add: 4,736 + 2,485",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "6,111"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "2,251"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "6,221"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add each place and regroup. 6 plus 5 is 11, so write 1 and carry 1 ten. Keep going and you get 7,221."
+    },
+    {
+      "accept": [
+        "30,356"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's Linux laptop has a drive that holds 80,000 megabytes. His apps use 37,064 megabytes and his photos use 12,580 megabytes. How many megabytes are still free?",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "42,936"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "67,420"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "49,644"
+        }
+      ],
+      "type": "numeric",
+      "unit": "MB",
+      "why": "First, 80,000 minus 37,064 is 42,936. Then 42,936 minus 12,580 is 30,356 megabytes still free."
+    },
+    {
+      "accept": [
+        "8"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A farm has 32 chickens. That is 4 times as many as the number of goats. How many goats does the farm have?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "128"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "28"
+        },
+        {
+          "tag": "added instead of dividing (additive comparison)",
+          "value": "36"
+        }
+      ],
+      "type": "numeric",
+      "why": "32 is 4 times the number of goats, so divide 32 by 4. 32 divided by 4 is 8, so the farm has 8 goats."
+    },
+    {
+      "accept": [
+        "30"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "At karate, Ayush claps on every 3rd kick and stomps on every 5th kick. On which kick between 20 and 40 does he clap and stomp at the same time?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "found a common multiple outside the range",
+          "value": "15"
+        },
+        {
+          "tag": "added instead of finding a common multiple",
+          "value": "8"
+        },
+        {
+          "tag": "found a multiple of only one number",
+          "value": "21"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiples of 3 between 20 and 40 include 21, 24, 27, 30, and 33. Multiples of 5 include 25, 30, and 35. The only one on both lists is 30."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "used only the first two terms to find the rule",
+        "2": "doubled instead of using the rule",
+        "3": "thought every pattern grows by adding"
+      },
+      "choices": [
+        "Every number in the pattern is even, and the next one will be even too.",
+        "The rule could also be add 4, because 2 plus 4 is 6.",
+        "The next number in the pattern is 108.",
+        "The numbers go up by the same amount each time."
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A space probe sends signals in a pattern: 2, 6, 18, 54. The rule is multiply by 3. Which statement about the pattern is true?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "space",
+      "type": "mc",
+      "why": "The true statement is that every number is even. An even number times 3 is always even, so the next number, 162, is even too."
+    },
+    {
+      "accept": [
+        "1,800"
+      ],
+      "example": "To find 40 times 70, first do 4 times 7, which is 28. There are two zeros in 40 and 70, so put two zeros after 28. That makes 2,800.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A piano concert hall has 60 rows. Each row has 30 seats. How many seats are in the hall?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "180"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "90"
+        },
+        {
+          "tag": "wrote too many zeros",
+          "value": "18,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "First, 6 times 3 is 18. Then count the zeros in 60 and 30. There are two zeros, so 60 times 30 is 1,800 seats."
+    },
+    {
+      "accept": [
+        "3,000"
+      ],
+      "example": "A box has 3 rows of 5 crayons. How many crayons are in 2 boxes? First, 3 times 5 is 15 crayons in one box. Then 15 times 2 is 30 crayons.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Ayush rides 4 laps around the park each day. Each lap is 250 meters. How many meters does he ride in 3 days?",
+      "skill": "6-8",
+      "skillTitle": "Solve Multi-Step Problems Involving Multiplication",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "1,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "257"
+        },
+        {
+          "tag": "used only two of the numbers",
+          "value": "750"
+        }
+      ],
+      "type": "numeric",
+      "unit": "m",
+      "why": "First find one day: 4 times 250 is 1,000 meters. Then multiply by 3 days: 1,000 times 3 is 3,000 meters."
+    }
+  ]
+}
