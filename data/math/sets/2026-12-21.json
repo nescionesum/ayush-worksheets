@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-21",
+  "leap": [
+    "6-6",
+    "6-8"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "thought the same digit means the same value",
+        "2": "counted one place too many",
+        "3": "added instead of multiplying (additive comparison)"
+      },
+      "choices": [
+        "It is worth the same amount.",
+        "It is worth 10 times as much.",
+        "It is worth 100 times as much.",
+        "It is worth 10 more."
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Look at the 8 in 83,150 and the 8 in 28,406. How does the 8 in 83,150 compare with the 8 in 28,406?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "In 83,150 the 8 is worth 80,000. In 28,406 the 8 is worth 8,000. 80,000 is 10 times as much as 8,000, so the first 8 is worth 10 times as much."
+    },
+    {
+      "accept": [
+        "84,400"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A satellite has taken 84,362 pictures of Earth. Round 84,362 to the nearest hundred.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "84,300"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "84,360"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "84,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "The hundreds digit is 3. Look at the digit to its right, which is 6. Since 6 is 5 or more, the 3 rounds up to 4, and the answer is 84,400."
+    },
+    {
+      "accept": [
+        "9,100"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A bakery made 3,862 cookies in November and 5,217 cookies in December. Estimate the total by rounding each number to the nearest hundred, then adding.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact sum instead of estimating",
+          "value": "9,079"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "9,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "9,200"
+        }
+      ],
+      "type": "numeric",
+      "unit": "cookies",
+      "why": "3,862 rounds up to 3,900 and 5,217 rounds down to 5,200. Then 3,900 plus 5,200 is 9,100, so the bakery made about 9,100 cookies."
+    },
+    {
+      "accept": [
+        "8,430"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Dad's Android phone counted 3,750 steps in the morning and 4,680 steps in the afternoon. How many steps did it count in all?",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "7,330"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "7,430"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "930"
+        }
+      ],
+      "type": "numeric",
+      "unit": "steps",
+      "why": "Add the parts. 3,000 plus 4,000 is 7,000, 700 plus 600 is 1,300, and 50 plus 80 is 130. Put them together to get 8,430 steps."
+    },
+    {
+      "accept": [
+        "253,524"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Add: 167,548 + 85,976",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "142,414"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "253,514"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "81,572"
+        }
+      ],
+      "type": "numeric",
+      "why": "Line up the places and start with the ones. 8 plus 6 is 14, so write 4 and carry 1 ten. Keep adding and carrying in each place, and the sum is 253,524."
+    },
+    {
+      "accept": [
+        "22,310"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "An online coding contest had 12,480 players in its first year. In its second year it had 2,650 fewer players than in its first year. How many players did it have in both years together?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "9,830"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "27,610"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "15,130"
+        }
+      ],
+      "type": "numeric",
+      "unit": "players",
+      "why": "First find the second year: 12,480 minus 2,650 is 9,830 players. Then add both years: 12,480 plus 9,830 is 22,310 players."
+    },
+    {
+      "accept": [
+        "135"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush does 24 kicks to warm up for karate. His sensei does 5 times as many kicks as Ayush, and then does 15 more. How many kicks does his sensei do in all?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "120"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "44"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "105"
+        }
+      ],
+      "type": "numeric",
+      "unit": "kicks",
+      "why": "5 times as many as 24 is 5 times 24, which is 120 kicks. Then add the 15 extra kicks to get 135 kicks."
+    },
+    {
+      "accept": [
+        "776"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Multiply: 97 × 8",
+      "skill": "6-4",
+      "skillTitle": "Multiply 2-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to add the regrouped tens",
+          "value": "726"
+        },
+        {
+          "tag": "left out a partial product",
+          "value": "720"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "105"
+        }
+      ],
+      "type": "numeric",
+      "why": "Break 97 into 90 and 7. 8 times 90 is 720 and 8 times 7 is 56. Add them: 720 plus 56 is 776."
+    },
+    {
+      "accept": [
+        "4,000"
+      ],
+      "example": "To find 40 times 50, first do the basic fact 4 times 5, which is 20. There is one zero in 40 and one zero in 50, so write two more zeros after the 20. That makes 2,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A factory packs 80 bike bells in each box. How many bike bells are in 50 boxes?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "400"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "40,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "130"
+        }
+      ],
+      "type": "numeric",
+      "unit": "bells",
+      "why": "The basic fact is 5 times 8, which is 40. Then write two more zeros, one from 50 and one from 80, after the 40. That makes 4,000 bells. The zero in 40 comes from the basic fact, so keep it too."
+    },
+    {
+      "accept": [
+        "78"
+      ],
+      "example": "There are 4 boxes with 12 toy cars in each box, and 5 more cars on the floor. First multiply to find the cars in the boxes: 4 times 12 is 48. Then add the 5 extra cars: 48 plus 5 is 53 cars.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A lunchroom has 5 tables with 14 chairs at each table. There are 8 more chairs along the wall. How many chairs are there in all?",
+      "skill": "6-8",
+      "skillTitle": "Solve Multi-Step Problems Involving Multiplication",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "70"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "27"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "62"
+        }
+      ],
+      "type": "numeric",
+      "unit": "chairs",
+      "why": "First find the chairs at the tables: 5 times 14 is 70. Then add the 8 chairs along the wall. 70 plus 8 is 78 chairs."
+    }
+  ]
+}

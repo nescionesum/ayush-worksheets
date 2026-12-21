@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-21",
+  "domain": "science",
+  "level": 5.2,
+  "passage": "A tall oak can lift more than a hundred gallons of water from the soil to its highest leaves in a single day, and it does this without a pump or a motor. Inside the trunk run thousands of narrow tubes, each one thinner than a hair. Water molecules cling to one another, so the water inside those tubes behaves like a long rope instead of loose drops. On a warm afternoon, tiny holes on the underside of each leaf open, and water escapes into the air. Every molecule that leaves tugs the one behind it, and that tug travels all the way down to the roots. The sun does the work, and the tree simply holds the rope.",
+  "passageTitle": "The Rope Inside a Tree",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "The tall oak",
+        "drinks from the soil",
+        "tall",
+        "from the soil"
+      ],
+      "italic": "The tall oak drinks from the soil.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Every sentence has two parts. The subject names who or what the sentence is about, and the predicate tells what the subject does. Which words below are the predicate?",
+      "skill": "grammar",
+      "why": "The predicate is drinks from the soil, because those words tell what the oak does."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "My neighbor a forester measured the oak in the front yard.",
+        "My neighbor, a forester measured the oak in the front yard.",
+        "My neighbor a forester, measured the oak in the front yard.",
+        "My neighbor, a forester, measured the oak in the front yard."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When a sentence renames a noun with a few extra words right after it, a comma goes before those words and another comma goes after them. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The extra words a forester rename the neighbor, so a comma belongs on each side of them, like this: My neighbor, a forester, measured the oak in the front yard."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the woodpeckers' nests",
+        "the woodpecker's nests",
+        "the woodpeckers nests'",
+        "the woodpeckers's nests"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "Rewrite these words so that one word shows owning. The words are the nests of the woodpeckers. Which rewrite is correct?",
+      "skill": "possession",
+      "why": "More than one woodpecker owns the nests, and the word woodpeckers already ends in the letter s, so the apostrophe goes right after that s."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "under",
+        "again",
+        "across",
+        "without"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "A transfer moves a player across to a new team, and a transatlantic flight crosses all the way over the Atlantic Ocean. What does the Latin prefix trans mean?",
+      "skill": "vocabulary",
+      "why": "Trans means across, which is why a transfer moves someone across from one place to another."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The oak is taller than the maple, and it is the tallest tree on the whole street.",
+        "The oak is tallest than the maple, and it is the taller tree on the whole street.",
+        "The oak is more tall than the maple, and it is the most tall tree on the whole street.",
+        "The oak is taller than the maple, and it is the taller tree on the whole street."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Add er to an adjective when you compare two things, and add est when you compare three or more. Which sentence uses both endings correctly?",
+      "skill": "grammar",
+      "why": "Two trees are compared with the word taller, and then every tree on the street is compared with the word tallest, so both endings are in the right spots."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The tree lost it's leaves in one windy week.",
+        "The tree lost its leaves in one windy week.",
+        "The tree lost its' leaves in one windy week.",
+        "The tree lost it is leaves in one windy week."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The word its shows owning and never takes an apostrophe. The word it's is short for it is. Which sentence uses its correctly?",
+      "skill": "possession",
+      "why": "The leaves belong to the tree, and the owning word its never takes an apostrophe, so the tree lost its leaves is the right way to write it."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "around",
+        "before",
+        "between",
+        "under"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A submarine travels under the water, and subsoil is the layer of dirt that sits under the topsoil. What does the Latin prefix sub mean?",
+      "skill": "vocabulary",
+      "why": "Sub means under, which is why a submarine travels under the surface of the water."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The tubes are thinner than a hair.",
+        "A tall oak can lift more than a hundred gallons of water in a day.",
+        "Water molecules cling to one another instead of falling apart into loose drops.",
+        "Tiny holes open on the underside of each leaf."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "The passage compares the water inside the tubes to a long rope. Which detail from the passage explains why that comparison fits?",
+      "skill": "comprehension",
+      "why": "Water molecules hold on to one another, so the water in a tube stays in one connected line the way a rope does."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The roots push the water upward from below.",
+        "Water escapes from tiny holes in the leaves, and each molecule that leaves tugs the one behind it.",
+        "The trunk squeezes the tubes the way a hand squeezes a straw.",
+        "Rain soaking into the soil presses the water into the tubes."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "What starts the water moving up the trunk on a warm afternoon?",
+      "skill": "comprehension",
+      "why": "Water leaving the tiny holes in the leaves pulls on the water behind it, and that pull travels all the way down to the roots."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The tree needs no pump of its own, because warmth from the sun pulls the water up for it.",
+        "The tree can only move water at night, when the air is cool.",
+        "The tree makes its own heat to push the water higher.",
+        "The tree stores sunlight inside its tubes instead of water."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage ends by saying the sun does the work. What does that tell you about the tree?",
+      "skill": "comprehension",
+      "why": "Warmth from the sun pulls water out of the leaves, so the tree gets its water lifted without any pump or motor of its own."
+    }
+  ]
+}
