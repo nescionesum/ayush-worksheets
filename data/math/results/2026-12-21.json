@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-21",
+  "score": 5,
+  "total": 8,
+  "leapRight": 1,
+  "leapTotal": 2,
+  "perSkill": {
+    "2-1": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand the Structure of Multi-Digit Numbers"
+    },
+    "2-4": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Round Multi-Digit Numbers"
+    },
+    "3-1": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Estimate Sums or Differences"
+    },
+    "3-2": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Strategies to Add Multi-Digit Numbers"
+    },
+    "3-4": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand an Addition Algorithm Involving Regrouping"
+    },
+    "3-9": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Solve Multi-Step Problems Involving Addition and Subtraction"
+    },
+    "4-3": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Solve Comparison Problems Using Multiplication"
+    },
+    "6-4": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Multiply 2-Digit by 1-Digit Factors"
+    },
+    "6-6": {
+      "right": 1,
+      "total": 1,
+      "kind": "leap",
+      "title": "Multiply Two Multiples of 10"
+    },
+    "6-8": {
+      "right": 0,
+      "total": 1,
+      "kind": "leap",
+      "title": "Solve Multi-Step Problems Involving Multiplication"
+    }
+  },
+  "responses": [
+    {
+      "n": 1,
+      "skill": "2-1",
+      "kind": "review",
+      "type": "mc",
+      "given": 1,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 2,
+      "skill": "2-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "84400",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 3,
+      "skill": "3-1",
+      "kind": "review",
+      "type": "numeric",
+      "given": "91,00",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 4,
+      "skill": "3-2",
+      "kind": "review",
+      "type": "numeric",
+      "given": "8410",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 5,
+      "skill": "3-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "25324",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 6,
+      "skill": "3-9",
+      "kind": "review",
+      "type": "numeric",
+      "given": "15130",
+      "correct": false,
+      "errorTag": "added instead of subtracting"
+    },
+    {
+      "n": 7,
+      "skill": "4-3",
+      "kind": "review",
+      "type": "numeric",
+      "given": "135",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 8,
+      "skill": "6-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "776",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 9,
+      "skill": "6-6",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "4000",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 10,
+      "skill": "6-8",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "70",
+      "correct": false,
+      "errorTag": "stopped after the first step"
+    }
+  ],
+  "felt": "right",
+  "completedAt": "2026-12-21T23:54:18.079Z",
+  "source": "app",
+  "late": false
+}
