@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-22",
+  "domain": "history",
+  "level": 5.2,
+  "passage": "In September 1783, a crowd gathered at the palace of Versailles in France to watch a strange experiment. Two brothers, Joseph and Etienne Montgolfier, had built a huge balloon of paper and cloth and filled it with hot air from a fire. Nobody knew yet whether the air high above the ground was safe to breathe, so the brothers did not send a person up first. They hung a basket under the balloon and placed three animals inside it: a sheep, a duck, and a rooster. The balloon rose about fifteen hundred feet, drifted for eight minutes, and came down in a nearby wood. All three animals walked away unharmed. Two months later, the first human passengers climbed into a Montgolfier balloon and floated over Paris.",
+  "passageTitle": "The First Passengers Were Farm Animals",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "filled",
+        "had",
+        "arrived",
+        "crowd"
+      ],
+      "italic": "The brothers had filled the balloon with hot air before the crowd arrived.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Some sentences use two verbs together. The helping verb comes first and helps the main verb tell when the action happened. Which word in the sentence below is the helping verb?",
+      "skill": "grammar",
+      "why": "The word had sits in front of the main verb filled and helps it show that the filling happened earlier, so had is the helping verb."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "On September 19 1783 the balloon rose above the palace.",
+        "On September 19, 1783 the balloon rose above the palace.",
+        "On September 19, 1783, the balloon rose above the palace.",
+        "On September, 19, 1783 the balloon rose above the palace."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When you write a full date inside a sentence, a comma goes after the day and another comma goes after the year if the sentence keeps going. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Writing September 19, 1783, with one comma after the day and one after the year is correct, because more words come after the date."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the children's scarves",
+        "the childrens' scarves",
+        "the childrens scarves",
+        "the children scarf's"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The word children already means more than one, but it does not end in the letter s. To show owning, add an apostrophe and then an s. Which phrase shows the scarves that belong to all of the children?",
+      "skill": "possession",
+      "why": "Children is already a plural word that does not end in s, so owning is shown by adding an apostrophe and then an s, which gives you the children's scarves."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "fire",
+        "cloth",
+        "height",
+        "air"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "An aerial photograph is taken from high above the ground, and an aeronaut is a person who travels through the sky in a balloon. What does the Greek root aer mean?",
+      "skill": "vocabulary",
+      "why": "Both of those words describe something up in the sky, so the root aer means air."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The balloon flied over the treetops for eight minutes.",
+        "The balloon flew over the treetops for eight minutes.",
+        "The balloon flyed over the treetops for eight minutes.",
+        "The balloon flowed over the treetops for eight minutes."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Some verbs do not add ed to tell about the past. They change into a whole new word instead. Which sentence uses the past tense of the verb fly correctly?",
+      "skill": "grammar",
+      "why": "The past tense of fly is flew, a brand new word instead of fly with ed on the end, so the balloon flew over the treetops is correct."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Charles's kite",
+        "Charles kite's",
+        "Charleses kite",
+        "Charles kites"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "When one person's name already ends in the letter s, you can still show owning by adding an apostrophe and one more s. Only one boy named Charles is in the story. Which phrase shows the kite that belongs to him?",
+      "skill": "possession",
+      "why": "Charles is one person, so owning is shown by adding an apostrophe and one more s right after his name, which gives you Charles's kite."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The basket held: a sheep, a duck, and a rooster.",
+        "The brothers packed: paper, cloth, and rope.",
+        "Inside the basket were: a sheep, a duck, and a rooster.",
+        "The basket held three animals: a sheep, a duck, and a rooster."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "A colon can introduce a list, but only when the words in front of it already make a complete sentence. Which sentence uses the colon correctly?",
+      "skill": "punctuation",
+      "why": "The words in front of the colon, the basket held three animals, already make a complete sentence, so the colon can lead into the list that names them."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The balloon was too small to lift a grown person.",
+        "The crowd at Versailles had asked to watch farm animals fly.",
+        "No one knew yet whether the air that high up was safe to breathe.",
+        "The brothers were not sure the basket would stay tied to the balloon."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "Why did the brothers put animals in the basket instead of a person?",
+      "skill": "comprehension",
+      "why": "The passage says nobody knew yet whether the air high above the ground was safe to breathe, so the brothers sent animals up before risking a person."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Hot air from a fire, which filled the paper and cloth balloon.",
+        "A strong wind that pushed it off the palace lawn.",
+        "Ropes that the crowd pulled from below.",
+        "A light gas pumped in from a tank under the basket."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "According to the passage, what lifted the balloon off the ground?",
+      "skill": "comprehension",
+      "why": "The passage says the brothers filled the balloon with hot air from a fire, and that hot air is what carried it up."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The animals had learned to steer the balloon, so people copied them.",
+        "Animals coming back unhurt was a sign that a person could survive the trip too.",
+        "The brothers needed two months to build a basket big enough for people.",
+        "The people of Paris refused to watch any flight that carried animals."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says all three animals walked away unharmed, and that human passengers flew two months later. How are those two facts connected?",
+      "skill": "comprehension",
+      "why": "The animals were a test, so when they came down safely it showed the brothers that a person could breathe up there and come home unhurt."
+    }
+  ]
+}

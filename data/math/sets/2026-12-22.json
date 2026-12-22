@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-22",
+  "leap": [
+    "6-6",
+    "6-8"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "9,321"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Add: 6,325 + 2,996. Hint: 2,996 is 4 less than 3,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "9,329"
+        },
+        {
+          "tag": "forgot to adjust after rounding",
+          "value": "9,325"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "8,211"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add 3,000 to 6,325 to get 9,325. You added 4 too many, so take 4 away. The answer is 9,321."
+    },
+    {
+      "accept": [
+        "84,461"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A space probe flew 45,867 kilometers on Monday and 38,594 kilometers on Tuesday. How many kilometers did it fly in all?",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "73,351"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "7,273"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "83,461"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "Line up the places and add from the ones. Regroup every time a place adds up to 10 or more. The probe flew 84,461 kilometers."
+    },
+    {
+      "accept": [
+        "16,955"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A library had 18,250 books. It gave away 3,475 old books. Then it bought 2,180 new books. How many books does the library have now?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "23,905"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "14,775"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "12,595"
+        }
+      ],
+      "type": "numeric",
+      "unit": "books",
+      "why": "First subtract the books given away: 18,250 minus 3,475 is 14,775. Then add the new books: 14,775 plus 2,180 is 16,955."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "added instead of multiplying (additive comparison)",
+        "1": "reversed which amount is larger",
+        "3": "joined two groups instead of comparing"
+      },
+      "choices": [
+        "A tree is 8 feet tall. A pole is 5 feet taller, so the pole is 40 feet tall.",
+        "A tree is 40 feet tall. A pole is 5 times as tall, so the pole is 8 feet tall.",
+        "A tree is 8 feet tall. A building is 5 times as tall, so the building is 40 feet tall.",
+        "Sam has 5 pencils and 8 crayons, so he has 40 things in all."
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Which sentence matches the equation 5 × 8 = 40 as a comparison?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "plain",
+      "type": "mc",
+      "why": "Five times as tall as 8 feet means 5 groups of 8, which is 40 feet. The sentence about the building that is 5 times as tall as the 8 foot tree matches."
+    },
+    {
+      "accept": [
+        "7"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush's karate teacher has 35 trophies. That is 5 times as many trophies as Ayush has. How many trophies does Ayush have?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "175"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "30"
+        },
+        {
+          "tag": "added instead of dividing",
+          "value": "40"
+        }
+      ],
+      "type": "numeric",
+      "unit": "trophies",
+      "why": "The teacher has 5 times as many, so Ayush has the smaller amount. Divide 35 by 5 to get 7. Ayush has 7 trophies."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "thought odd numbers are always prime",
+        "2": "confused a sum with a factor pair",
+        "3": "thought 1 and the number itself make it composite"
+      },
+      "choices": [
+        "51 = 3 × 17",
+        "51 is an odd number",
+        "51 = 50 + 1",
+        "51 = 1 × 51"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Mia says 51 is a prime number because it is odd. Which fact shows that 51 is really composite?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "A composite number has a factor other than 1 and itself. Since 3 times 17 is 51, the number 51 has factors 3 and 17, so it is composite."
+    },
+    {
+      "accept": [
+        "60"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush's Android tablet shows a battery reminder every 4 minutes and a homework reminder every 6 minutes. Both pop up together at minute 12. What is the first minute after minute 50 when both pop up together?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "found a multiple of only one number",
+          "value": "52"
+        },
+        {
+          "tag": "found a multiple of only one number",
+          "value": "54"
+        },
+        {
+          "tag": "skipped a multiple",
+          "value": "72"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiples of 4 and 6 that match are 12, 24, 36, 48, and then 60. So 60 is the first one after 50."
+    },
+    {
+      "accept": [
+        "106"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A pattern starts at 7. The rule is add 9. What is the 12th number in the pattern?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "115"
+        },
+        {
+          "tag": "multiplied the term number by the rule",
+          "value": "108"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "97"
+        }
+      ],
+      "type": "numeric",
+      "why": "The first number is 7, and you add 9 eleven times to reach the 12th number. 9 times 11 is 99, and 7 plus 99 is 106."
+    },
+    {
+      "accept": [
+        "5,400"
+      ],
+      "example": "To find 30 times 70, first do the basic fact 3 times 7, which is 21. Count the zeros: one in 30 and one in 70, so add two zeros. That makes 2,100.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A coding program prints 60 lines on the screen every second. How many lines does it print in 90 seconds?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "540"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "54,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "150"
+        }
+      ],
+      "type": "numeric",
+      "unit": "lines",
+      "why": "The basic fact is 6 times 9, which is 54. There is one zero in 60 and one zero in 90, so write two zeros after 54. That makes 5,400 lines."
+    },
+    {
+      "accept": [
+        "110"
+      ],
+      "example": "Lily reads 12 pages a day for 4 days, then reads 10 more pages. First multiply 12 times 4 to get 48. Then add 10 to get 58 pages.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Ayush practices piano for 15 minutes each day for 6 days. He also has one 20 minute lesson with his teacher. How many minutes of piano is that in all?",
+      "skill": "6-8",
+      "skillTitle": "Solve Multi-Step Problems Involving Multiplication",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "90"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "41"
+        },
+        {
+          "tag": "multiplied instead of adding",
+          "value": "1,800"
+        }
+      ],
+      "type": "numeric",
+      "unit": "minutes",
+      "why": "First multiply: 15 minutes times 6 days is 90 minutes. Then add the 20 minute lesson. 90 plus 20 is 110 minutes."
+    }
+  ]
+}
