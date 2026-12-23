@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-23",
+  "domain": "technology",
+  "level": 5.2,
+  "passage": "Look into the keyhole of an ordinary door lock and you are looking at a row of small metal pins. Each pin is cut into two pieces, a short piece and a long piece, and a spring pushes both of them down into the round plug that the key slides into. While the pins hang down across that plug, the plug cannot turn, so the door stays shut. The jagged top edge of the right key lifts every pin by exactly the right amount. When all of the cuts line up along the seam of the plug, nothing crosses it anymore, and the plug turns freely. A wrong key lifts some pins too far and others not far enough.",
+  "passageTitle": "The Pins Inside a Lock",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "The pin lift when the key slides in.",
+        "The pins lift when the key slides in.",
+        "The pins lifts when the key slides in.",
+        "The pin lifting when the key slides in."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A subject that names only one thing takes a verb that ends in s. A subject that names more than one takes a verb without the s. Which sentence below is correct?",
+      "skill": "grammar",
+      "why": "The word pins names more than one thing, so the verb lift is right without an s on the end."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The key slid in, and turned the plug.",
+        "The locksmith cut a new key and, the customer paid for it.",
+        "The spring pushed the pin down the plug held still.",
+        "The spring pushed the pin down, and the plug held still."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "Use a comma before the word and when it joins two complete thoughts. Leave the comma out when and only joins two actions that share one subject. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "A complete thought sits on each side of the word and, so a comma belongs right in front of it."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "the locksmith's tools",
+        "the locksmiths tools",
+        "the locksmiths' tools",
+        "the locksmiths's tools"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "Three locksmiths left their tools on the same bench. The word locksmiths already ends in the letter s, so the apostrophe goes after it. Which phrase shows the tools that belong to all three?",
+      "skill": "possession",
+      "why": "All three locksmiths own the tools, so the word locksmiths keeps its s and takes an apostrophe right after it."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "to shut or close",
+        "to build or make",
+        "to hide or cover",
+        "to leave or go away"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "When you exclude someone you shut them out, and a secluded cabin sits shut away from everything around it. What does the Latin root clud or clus mean?",
+      "skill": "vocabulary",
+      "why": "Both of those words are about shutting something, so the root clud or clus means to shut or close."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "winter",
+        "Jordan",
+        "key",
+        "shed"
+      ],
+      "italic": "Last winter Jordan lost the key to the garden shed.",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "A proper noun names one particular person, place, or thing, and it always begins with a capital letter. Which word in the sentence below is the proper noun?",
+      "skill": "grammar",
+      "why": "The word Jordan names one particular person, so it is the proper noun and it needs a capital letter."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "You're key is stuck in the front door.",
+        "Your going to need a new key for this lock.",
+        "Your welcome to borrow the spare one.",
+        "Your key fits the back door too."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The word your shows owning. The words you're are short for you are. Which sentence uses your correctly?",
+      "skill": "possession",
+      "why": "The key belongs to you, so the owning word your is the one that fits."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "\"Which key opens this door?\" asked Jordan.",
+        "\"Which key opens this door\"? asked Jordan.",
+        "\"Which key opens this door?\" Asked Jordan.",
+        "\"Which key opens this door?,\" asked Jordan."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "When the words inside quotation marks ask a question, the question mark goes inside the closing marks, and the words telling who spoke stay lowercase. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The question belongs to the speaker, so the question mark stays inside the quotation marks and the word asked stays lowercase."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The pins hang down across the plug and block it.",
+        "The springs are wound too tightly for the plug to move.",
+        "The plug is one solid piece of metal with no cuts in it.",
+        "The jagged edge of the key is still outside the lock."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what keeps the plug from turning before the right key goes in?",
+      "skill": "comprehension",
+      "why": "The passage says the plug cannot turn while the pins hang down across it, so the pins are what block it."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "So the springs have somewhere to sit inside the lock.",
+        "So the cut can line up with the seam and let the plug turn.",
+        "So the pins stay light enough for a key to lift them.",
+        "So a locksmith can replace one broken half instead of a whole pin."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why does each pin need to be cut into two pieces?",
+      "skill": "comprehension",
+      "why": "A pin in one piece would always cross the seam, so the cut is what lets the plug come free once it lines up."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The wrong key is too short to reach the last pin in the row.",
+        "The springs push the wrong key back out of the keyhole.",
+        "At least one cut misses the seam, so a pin still crosses it.",
+        "The plug turns, but it turns the wrong way."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a wrong key lifts some pins too far and others not far enough. Based on that, why does a wrong key fail to open the lock?",
+      "skill": "comprehension",
+      "why": "Every cut has to land on the seam at the same moment, so one pin left in the wrong spot is enough to hold the plug still."
+    }
+  ]
+}

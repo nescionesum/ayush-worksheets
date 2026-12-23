@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-23",
+  "leap": [
+    "6-6",
+    "6-8"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "compared the ones digits first",
+        "2": "compared the first digits without checking the number of digits",
+        "3": "reversed which amount is larger"
+      },
+      "choices": [
+        "45,839 then 405,983 then 405,398 then 450,389",
+        "45,839 then 405,398 then 405,983 then 450,389",
+        "405,398 then 405,983 then 450,389 then 45,839",
+        "450,389 then 405,983 then 405,398 then 45,839"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which list shows these four numbers in order from least to greatest? 405,398 and 450,389 and 405,983 and 45,839",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "45,839 has only five digits, so it is the smallest. 405,398 and 405,983 match until the hundreds place, and 3 hundreds is less than 9 hundreds. 450,389 has 5 ten thousands, so it is the largest. The right order is 45,839, then 405,398, then 405,983, then 450,389."
+    },
+    {
+      "accept": [
+        "6,445"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A space telescope took 3,465 pictures of stars in January and 2,980 pictures in February. How many pictures did it take in all? Hint: 2,980 is 20 less than 3,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "5,345"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "6,485"
+        },
+        {
+          "tag": "forgot to adjust after rounding",
+          "value": "6,465"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "485"
+        }
+      ],
+      "type": "numeric",
+      "unit": "pictures",
+      "why": "Add 3,000 to 3,465 to get 6,465. You added 20 too many, so take 20 away. The answer is 6,445 pictures."
+    },
+    {
+      "accept": [
+        "63,536"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Add: 37,689 + 25,847",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "52,426"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "62,536"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "11,842"
+        }
+      ],
+      "type": "numeric",
+      "why": "Start with the ones: 9 plus 7 is 16, write 6 and regroup 1 ten. Keep regrouping in the tens, hundreds, and thousands places. The sum is 63,536."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "added instead of multiplying (additive comparison)",
+        "1": "reversed which amount is larger",
+        "3": "subtracted instead of multiplying"
+      },
+      "choices": [
+        "s = 7 + 9",
+        "7 = 9 × s",
+        "s = 9 × 7",
+        "s = 9 − 7"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush has learned 7 piano songs. His teacher has learned 9 times as many songs as Ayush. Which equation shows s, the number of songs his teacher has learned?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "piano",
+      "type": "mc",
+      "why": "Nine times as many as 7 means 9 groups of 7. So the equation is s equals 9 times 7, and the teacher has learned 63 songs."
+    },
+    {
+      "accept": [
+        "97"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "What is the largest prime number that is less than 100?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "99"
+        },
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "91"
+        },
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "95"
+        }
+      ],
+      "type": "numeric",
+      "why": "99 is 9 times 11, 95 is 5 times 19, and 91 is 7 times 13, so they are composite. 97 has only two factors, 1 and 97. So 97 is the largest prime less than 100."
+    },
+    {
+      "accept": [
+        "12"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "On a 75 kilometer bike tour, there is a rest stop at every multiple of 6 kilometers: at kilometer 6, 12, 18, and so on. How many rest stops are on the tour?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "13"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "11"
+        },
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "450"
+        }
+      ],
+      "type": "numeric",
+      "unit": "rest stops",
+      "why": "The multiples of 6 up to 75 are 6, 12, 18, and so on up to 72. 6 times 12 is 72, and the next multiple, 78, is past the end. So there are 12 rest stops."
+    },
+    {
+      "accept": [
+        "124"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush's Linux computer has 250 files in a folder on day 1. Each day a cleanup script deletes 18 files. The rule is subtract 18. How many files are in the folder on day 8?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "106"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "142"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "376"
+        }
+      ],
+      "type": "numeric",
+      "unit": "files",
+      "why": "Day 8 is 7 steps after day 1. 7 times 18 is 126, and 250 minus 126 is 124. So there are 124 files on day 8."
+    },
+    {
+      "accept": [
+        "864"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A karate tournament has 24 mats. Each mat hosts 36 matches during the day. How many matches are there in all?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "624"
+        },
+        {
+          "tag": "left out a partial product",
+          "value": "144"
+        },
+        {
+          "tag": "left out a zero placeholder",
+          "value": "216"
+        }
+      ],
+      "type": "numeric",
+      "unit": "matches",
+      "why": "Break 36 into 30 and 6. 24 times 30 is 720, and 24 times 6 is 144. 720 plus 144 is 864 matches."
+    },
+    {
+      "accept": [
+        "4,200"
+      ],
+      "example": "To find 40 times 50, first do the basic fact 4 times 5, which is 20. Keep the zero in 20, then add the two zeros from 40 and 50. That makes 2,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A phone store gets 60 boxes of earbuds. Each box holds 70 pairs of earbuds. How many pairs of earbuds does the store get?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "420"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "42,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "130"
+        }
+      ],
+      "type": "numeric",
+      "unit": "pairs",
+      "why": "The basic fact is 6 times 7, which is 42. There is one zero in 60 and one zero in 70, so write two zeros after 42. That makes 4,200 pairs."
+    },
+    {
+      "accept": [
+        "27"
+      ],
+      "example": "Sam has 3 bags with 6 marbles in each bag. He gives away 2 marbles. First multiply 3 times 6 to get 18, then subtract 2 to get 16 marbles.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A bookshelf has 4 shelves. Each shelf holds 8 books. Ayush takes 5 books off to read. How many books are still on the bookshelf?",
+      "skill": "6-8",
+      "skillTitle": "Solve Multi-Step Problems Involving Multiplication",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "32"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "37"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "7"
+        }
+      ],
+      "type": "numeric",
+      "unit": "books",
+      "why": "First multiply: 4 shelves times 8 books is 32 books. Then subtract the 5 books Ayush took. 32 minus 5 is 27 books."
+    }
+  ]
+}
