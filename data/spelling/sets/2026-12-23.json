@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-23",
+  "unit": "Unit 3, review",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {
+      "word": "perfect",
+      "sentence": "She drew a perfect circle on the first try.",
+      "kind": "review"
+    },
+    {
+      "word": "holiday",
+      "sentence": "We bake cookies together every holiday in December.",
+      "kind": "review"
+    },
+    {
+      "word": "returning",
+      "sentence": "After lunch, the class is returning to the library.",
+      "kind": "review"
+    },
+    {
+      "word": "torture",
+      "sentence": "Sitting still during the long car ride felt like torture.",
+      "kind": "review"
+    },
+    {
+      "word": "twirl",
+      "sentence": "My little sister likes to twirl in her new dress.",
+      "kind": "review"
+    },
+    {
+      "word": "hermit",
+      "sentence": "The hermit crab carried its shell across the sand.",
+      "kind": "review"
+    },
+    {
+      "word": "suburb",
+      "sentence": "We moved to a quiet suburb with big green yards.",
+      "kind": "review"
+    }
+  ]
+}
