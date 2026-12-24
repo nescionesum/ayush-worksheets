@@ -1,0 +1,274 @@
+{
+  "date": "2026-12-24",
+  "leap": [
+    "6-6",
+    "6-8"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "dropped a place value",
+        "1": "put a digit in the wrong place",
+        "2": "wrote each part separately"
+      },
+      "choices": [
+        "63,408",
+        "630,480",
+        "600,030,408",
+        "630,408"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which shows six hundred thirty thousand, four hundred eight written with digits?",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "type": "mc",
+      "why": "Six hundred thirty thousand is 630 in the thousands period. Four hundred eight means 4 hundreds, 0 tens, and 8 ones, so the last three digits are 408. The number is 630,408."
+    },
+    {
+      "accept": [
+        "9,485"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Add: 5,487 + 3,998. Hint: 3,998 is 2 less than 4,000.",
+      "skill": "3-2",
+      "skillTitle": "Strategies to Add Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to adjust after rounding",
+          "value": "9,487"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "9,489"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "8,375"
+        }
+      ],
+      "type": "numeric",
+      "why": "First add 4,000 to 5,487 to get 9,487. You added 2 too many, so take 2 away. The answer is 9,485."
+    },
+    {
+      "accept": [
+        "42,825"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A space museum had 24,350 visitors in October. In November it had 5,875 fewer visitors than in October. How many visitors did the museum have in October and November altogether?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "18,475"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "54,575"
+        }
+      ],
+      "type": "numeric",
+      "unit": "visitors",
+      "why": "First find November by subtracting: 24,350 minus 5,875 is 18,475. Then add both months: 24,350 plus 18,475 is 42,825 visitors."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's bike club rode 63 kilometers on a trail this month. That is 7 times as far as his little cousin rode. How many kilometers did his cousin ride?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "441"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "56"
+        },
+        {
+          "tag": "added instead of dividing (additive comparison)",
+          "value": "70"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "The club rode 7 times as far, so the cousin's distance is the smaller amount. Divide 63 by 7 to get 9. His cousin rode 9 kilometers."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "missed a factor pair",
+        "2": "left out 1 and the number itself",
+        "3": "listed multiples instead of factors"
+      },
+      "choices": [
+        "1, 2, 3, 4, 6, 8, 12, 16, 24, 48",
+        "1, 2, 4, 6, 8, 12, 24, 48",
+        "2, 3, 4, 6, 8, 12, 16, 24",
+        "48, 96, 144, 192"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Sensei wants to line up 48 karate students in equal rows with no one left over. Which list shows every number of students that could be in one row?",
+      "skill": "5-1",
+      "skillTitle": "Understand Factors of a Number",
+      "theme": "karate",
+      "type": "mc",
+      "why": "Find every pair of numbers that multiply to 48: 1 and 48, 2 and 24, 3 and 16, 4 and 12, 6 and 8. So a row could have 1, 2, 3, 4, 6, 8, 12, 16, 24, or 48 students."
+    },
+    {
+      "accept": [
+        "243"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush's piano app gives him 15 stars on day 1. The rule is add 12 stars each day. How many stars will he have on day 20?",
+      "skill": "5-5",
+      "skillTitle": "Generate a Pattern",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "255"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "231"
+        },
+        {
+          "tag": "multiplied the term number by the rule",
+          "value": "240"
+        }
+      ],
+      "type": "numeric",
+      "unit": "stars",
+      "why": "From day 1 to day 20 there are 19 jumps of 12. 19 times 12 is 228. Add the 15 stars he started with to get 243 stars."
+    },
+    {
+      "accept": [
+        "24,000"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Estimate 38 × 612 by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "23,256"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "2,400"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "18,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "38 rounds up to 40, and 612 rounds down to 600. 4 times 6 is 24, then add the three zeros. The estimate is 24,000."
+    },
+    {
+      "accept": [
+        "1,316"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Ayush's coding club meets for 28 weeks. Each week the club writes 47 lines of code. How many lines of code does the club write in all?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "added instead of multiplying",
+          "value": "75"
+        },
+        {
+          "tag": "left out a partial product",
+          "value": "1,120"
+        },
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "856"
+        }
+      ],
+      "type": "numeric",
+      "unit": "lines",
+      "why": "Break 47 into 40 and 7. 28 times 40 is 1,120, and 28 times 7 is 196. Add them: 1,120 plus 196 is 1,316 lines."
+    },
+    {
+      "accept": [
+        "4,000"
+      ],
+      "example": "To find 60 times 50, first do the basic fact 6 times 5, which is 30. Keep the zero in 30, then add the two zeros from 60 and 50. That makes 3,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A karate school orders 50 boxes of new belts. Each box holds 80 belts. How many belts does the school get?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "400"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "40,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "130"
+        }
+      ],
+      "type": "numeric",
+      "unit": "belts",
+      "why": "The basic fact is 5 times 8, which is 40. Keep the zero in 40, then add one zero from 50 and one zero from 80. That makes 4,000 belts."
+    },
+    {
+      "accept": [
+        "22"
+      ],
+      "example": "Mia has 2 bags with 5 apples in each bag. She picks 3 more apples. First do 2 times 5 to get 10, then add 3 to get 13 apples.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Ayush has 3 packs of trading cards. Each pack has 6 cards. His friend gives him 4 more cards. How many cards does Ayush have now?",
+      "skill": "6-8",
+      "skillTitle": "Solve Multi-Step Problems Involving Multiplication",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "18"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "13"
+        },
+        {
+          "tag": "multiplied instead of adding",
+          "value": "72"
+        }
+      ],
+      "type": "numeric",
+      "unit": "cards",
+      "why": "First multiply to find the cards in the packs: 3 times 6 is 18. Then add the 4 cards from his friend. 18 plus 4 is 22 cards."
+    }
+  ]
+}

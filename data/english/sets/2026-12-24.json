@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-24",
+  "domain": "science",
+  "level": 5.2,
+  "passage": "Ice looks still, but it is busy. Water molecules are always leaving the ice and joining it again, and on a freezing day the two happen at the same speed, so the ice stays. Spread salt on the road and the balance breaks. Salt dissolves in the thin film of water on top of the ice, and the crowd of salt pieces gets in the way of the water molecules trying to lock back on. Molecules keep leaving, fewer return, and the ice turns to liquid. Freezing still happens, but only at a colder temperature, near fifteen degrees Fahrenheit instead of thirty two. That is why crews switch to sand when the night gets very cold. Salt needs a little water to work at all.",
+  "passageTitle": "Why Salt Melts the Ice on a Road",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "The plow cleared both benchs near the bus stop.",
+        "The plow cleared both benchies near the bus stop.",
+        "The plow cleared both benches near the bus stop.",
+        "The plow cleared both bench's near the bus stop."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A noun that ends in ch, sh, s, or x adds es to mean more than one. Which sentence spells the plural noun correctly?",
+      "skill": "grammar",
+      "why": "The word bench ends in ch, so it takes es on the end, which spells benches."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The salt arrived from Cleveland, Ohio, on a Tuesday morning.",
+        "The salt arrived from Cleveland Ohio, on a Tuesday morning.",
+        "The salt arrived from Cleveland, Ohio on a Tuesday morning.",
+        "The salt arrived from, Cleveland Ohio, on a Tuesday morning."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "A comma goes between the name of a city and the name of a state, and another comma follows the state when the sentence keeps going. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "One comma separates Cleveland from Ohio, and a second comma comes after Ohio because the sentence keeps going."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The neighbor's shovels leaned against the fence.",
+        "The neighbors shovels leaned against the fence.",
+        "The neighbors's shovels leaned against the fence.",
+        "The neighbors' shovels leaned against the fence."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The word neighbors already ends in the letter s and means more than one. Which sentence shows shovels that belong to all of the neighbors?",
+      "skill": "possession",
+      "why": "The word neighbors already ends in s because there is more than one, so the apostrophe goes right after that s to show the shovels belong to all of them."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "to freeze",
+        "to loosen",
+        "to stir",
+        "to measure"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "When salt dissolves it comes apart into pieces too small to see, and a solvent is a liquid that loosens other things apart. What does the Latin root solv mean?",
+      "skill": "vocabulary",
+      "why": "The root solv means to loosen, which is why salt that dissolves has been loosened apart into tiny pieces."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Salt on the icy road near the school.",
+        "Because the truck came by before sunrise.",
+        "Spreading sand across the long hill.",
+        "The truck spread salt before sunrise."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "A complete sentence has a subject and a verb and tells a whole thought. Which group of words below is a complete sentence?",
+      "skill": "grammar",
+      "why": "The truck spread salt before sunrise tells a whole thought, because the truck is the subject and spread is the verb."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The driver whose truck carries the salt starts work at four.",
+        "The driver who's truck carries the salt starts work at four.",
+        "Whose driving the truck that carries the salt today?",
+        "I know who's boots those are by the door."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The word whose shows owning. The words who is can be shortened to who's. Which sentence uses whose correctly?",
+      "skill": "possession",
+      "why": "The truck belongs to the driver, so the owning word whose is the one that fits in front of truck."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Maya the sidewalk is slippery near the steps.",
+        "Maya, the sidewalk is slippery near the steps.",
+        "Maya the sidewalk, is slippery near the steps.",
+        "Maya the sidewalk is slippery, near the steps."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "When you speak straight to someone and use their name, a comma sets that name off from the rest of the sentence. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The speaker is talking straight to Maya, so a comma goes right after her name."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Salt dissolves in the film of water and sand sinks into it.",
+        "The road warms up and the layer of ice grows thicker.",
+        "Water molecules leave the ice and other molecules join it.",
+        "The film of water spreads out and the salt crowds into it."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what two things happen at the same speed on a freezing day?",
+      "skill": "comprehension",
+      "why": "On a freezing day molecules leave the ice just as fast as other molecules join it, so the ice stays the way it is."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The crowd of salt pieces gets in their way.",
+        "The salt makes the film of water warmer than the ice.",
+        "The salt sticks to the ice and seals the surface shut.",
+        "The salt pushes the water molecules down into the road."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why does dissolved salt keep water molecules from locking back onto the ice?",
+      "skill": "comprehension",
+      "why": "The passage says the crowd of salt pieces gets in the way of the water molecules that are trying to lock back on."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Sand costs less to buy in the middle of winter than salt does.",
+        "Sand dissolves faster than salt does in a thin film of water.",
+        "Salt freezes into a solid block before it can reach the road.",
+        "Below about fifteen degrees the salt stops melting ice, so sand is spread for grip."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says crews switch to sand when the night gets very cold. Which choice best explains why?",
+      "skill": "comprehension",
+      "why": "Salt only holds off freezing down to about fifteen degrees, so on a colder night it stops melting the ice and sand is spread to give tires something to grip."
+    }
+  ]
+}
