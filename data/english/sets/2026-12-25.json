@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-25",
+  "domain": "history",
+  "level": 5.2,
+  "passage": "The Great Wall of China is not one wall. It is hundreds of walls, built by different rulers across almost two thousand years, and together they stretch more than thirteen thousand miles across northern China. The earliest sections were packed earth, pressed between wooden frames until it hardened. Later builders faced the wall with brick.\n\nSoldiers lived in watchtowers spaced close enough that each tower could see the next. When a guard spotted riders approaching, he lit a fire of straw and dry dung, which burned with thick smoke. The next tower saw the smoke and lit a fire of its own, and then the next, and the next. A warning could cross hundreds of miles in a single day, far faster than any rider could carry it.",
+  "passageTitle": "The Wall That Carried Smoke",
+  "questions": [
+    {
+      "answer": 3,
+      "choices": [
+        "guards",
+        "watched",
+        "hills",
+        "beyond"
+      ],
+      "italic": "The guards watched the hills beyond the wall.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A preposition is a small word that shows where something is. Which word in the sentence below is the preposition?",
+      "skill": "grammar",
+      "why": "Beyond is the preposition because it tells where the hills are, sitting just past the wall."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The builders used earth stone and brick.",
+        "The builders used earth, stone, and brick.",
+        "The builders used, earth, stone, and brick.",
+        "The builders, used earth, stone and brick."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When you name three or more things in a sentence, a comma goes after every item except the last one. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The right sentence puts a comma after earth and a comma after stone, because every item in a list needs a comma after it except the last one."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the villages' road",
+        "the village's road",
+        "the villages road",
+        "the villages's road"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "Twelve villages shared one road. The word villages already means more than one and already ends in the letter s. Which phrase shows the road that all twelve villages shared?",
+      "skill": "possession",
+      "why": "Villages already ends in the letter s, so the apostrophe goes after that s, and it stays there even though the twelve villages share only one road."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "to break apart",
+        "to measure",
+        "to build",
+        "to protect"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "To construct a building is to put it together, and a structure is something that has been built. What does the Latin root struct mean?",
+      "skill": "vocabulary",
+      "why": "The root struct means to build, which is why you construct a house and why anything that has been built is called a structure."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Mia and me walked along the wall, and the guide waved at Mia and I.",
+        "Me and Mia walked along the wall, and the guide waved at Mia and me.",
+        "Mia and I walked along the wall, and the guide waved at Mia and I.",
+        "Mia and I walked along the wall, and the guide waved at Mia and me."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 5,
+      "prompt": "Use I for the person doing the action, and use me when the action happens to the person. Which sentence uses both words correctly?",
+      "skill": "grammar",
+      "why": "I does the walking in the first half of the sentence, and me receives the wave in the second half, so the correct sentence is Mia and I walked along the wall, and the guide waved at Mia and me."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The soldiers left their helmets by the gate.",
+        "The soldiers left they're helmets by the gate.",
+        "The soldiers left there helmets by the gate.",
+        "The soldiers left theirs' helmets by the gate."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The word their shows owning. The words they are can be shortened to they're. The word there tells where something is. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "Their is the spelling that shows owning, so their helmets means the helmets belong to the soldiers."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The soldiers climbed a steep, stone staircase.",
+        "The soldiers climbed a steep, narrow staircase.",
+        "The soldiers climbed a steep narrow staircase.",
+        "The soldiers, climbed a steep narrow staircase."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 7,
+      "prompt": "When two describing words each describe the noun on their own, a comma goes between them. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Steep and narrow each describe the staircase on their own, so a comma belongs between them, and the right sentence is the soldiers climbed a steep, narrow staircase."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "It was never finished, so large pieces of it are still missing.",
+        "Only the brick parts count as a real wall, and the earth parts do not.",
+        "Each new ruler tore down the old wall before building a new one.",
+        "It is hundreds of separate walls, built by different rulers over almost two thousand years."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, why is it not quite right to call the Great Wall one wall?",
+      "skill": "comprehension",
+      "why": "The passage says the Great Wall is hundreds of walls built by different rulers across almost two thousand years, so it was never one single wall."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The smoke kept the soldiers warm through the cold night.",
+        "The smoke hid the watchtower from the riders below.",
+        "The smoke could be seen from the next tower, so the warning could be passed along.",
+        "The smoke showed the builders where to add more brick."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "The passage says the guard's fire burned with thick smoke. Why did the thick smoke matter?",
+      "skill": "comprehension",
+      "why": "Thick smoke mattered because it could be seen all the way from the next tower, and that tower then lit a fire of its own to pass the warning on."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Each tower lit its own fire as soon as it saw the smoke, so the warning moved as fast as the soldiers could see.",
+        "Soldiers rode fresh horses from tower to tower all day long.",
+        "The wall ran downhill, so a message picked up speed near the end.",
+        "Guards shouted the warning from one tower to the next."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a warning could cross hundreds of miles in a single day. Based on the passage, how was that possible?",
+      "skill": "comprehension",
+      "why": "Each tower lit its fire the moment it saw smoke from the tower before it, so the warning traveled as fast as the soldiers could see instead of as fast as a horse could run."
+    }
+  ]
+}
