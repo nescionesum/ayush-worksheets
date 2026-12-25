@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-25",
+  "unit": "Unit 3, review",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {
+      "word": "perfect",
+      "sentence": "She drew a perfect circle on her math paper.",
+      "kind": "review"
+    },
+    {
+      "word": "holiday",
+      "sentence": "We decorate the tree before the big holiday.",
+      "kind": "review"
+    },
+    {
+      "word": "returning",
+      "sentence": "After the trip, we are returning home on Sunday.",
+      "kind": "review"
+    },
+    {
+      "word": "torture",
+      "sentence": "Sitting still through the long movie felt like torture.",
+      "kind": "review"
+    },
+    {
+      "word": "twirl",
+      "sentence": "Watch the leaves twirl as they fall from the tree.",
+      "kind": "review"
+    },
+    {
+      "word": "hermit",
+      "sentence": "The hermit crab hides inside a borrowed shell.",
+      "kind": "review"
+    },
+    {
+      "word": "suburb",
+      "sentence": "We moved to a quiet suburb with big backyards.",
+      "kind": "review"
+    }
+  ]
+}
