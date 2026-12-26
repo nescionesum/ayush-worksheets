@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-26",
+  "leap": [
+    "6-2",
+    "6-6"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "74,444"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "A music app played piano songs 46,758 times in June and 27,686 times in July. How many times did it play piano songs in all?",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "63,334"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "19,072"
+        },
+        {
+          "tag": "regrouped only some places",
+          "value": "73,444"
+        }
+      ],
+      "type": "numeric",
+      "unit": "plays",
+      "why": "Line up the places and add from the ones. Each place makes a new ten, so regroup every time. The total is 74,444 plays."
+    },
+    {
+      "accept": [
+        "32,008"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Subtract: 80,004 − 47,996. Hint: 47,996 is 4 less than 48,000.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "32,004"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "32,000"
+        },
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "47,992"
+        }
+      ],
+      "type": "numeric",
+      "why": "First take away 48,000 from 80,004 to get 32,004. We took away 4 too many, so add 4 back. The answer is 32,008."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Dad's Pixel phone has 36 apps. That is 4 times as many apps as Ayush's tablet has. How many apps does the tablet have?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "144"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "32"
+        },
+        {
+          "tag": "added instead of dividing (additive comparison)",
+          "value": "40"
+        }
+      ],
+      "type": "numeric",
+      "unit": "apps",
+      "why": "The phone has 4 times as many apps, so we split 36 into 4 equal groups. 36 divided by 4 is 9. The tablet has 9 apps."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "missed a factor pair",
+        "2": "thought 1 is a prime number",
+        "3": "thought odd numbers are always prime"
+      },
+      "choices": [
+        "91",
+        "53",
+        "1",
+        "87"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A space quiz says: pick the prime number to launch the rocket. Which number is prime?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "space",
+      "type": "mc",
+      "why": "A prime number has exactly two factors, 1 and itself. 53 cannot be split into equal groups any other way, so 53 is prime. 91 is 7 times 13, 87 is 3 times 29, and 1 has only one factor."
+    },
+    {
+      "accept": [
+        "11"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "In karate class, a timer beeps every 8 seconds: at 8 seconds, 16 seconds, 24 seconds, and so on. How many times does it beep in the first 90 seconds?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "12"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "10"
+        },
+        {
+          "tag": "subtracted instead of dividing",
+          "value": "82"
+        }
+      ],
+      "type": "numeric",
+      "unit": "beeps",
+      "why": "The beeps happen at the multiples of 8. The biggest multiple of 8 that is not more than 90 is 88, and 88 is 11 times 8. So the timer beeps 11 times."
+    },
+    {
+      "accept": [
+        "192"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A pattern starts at 3. The rule is multiply by 2. The pattern goes 3, 6, 12, 24, and so on. What is the 7th number in the pattern?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too few",
+          "value": "96"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "384"
+        },
+        {
+          "tag": "thought every pattern grows by adding",
+          "value": "15"
+        }
+      ],
+      "type": "numeric",
+      "why": "Keep doubling: 3, 6, 12, 24, 48, 96, 192. The 7th number is 192."
+    },
+    {
+      "accept": [
+        "25,228"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A space station uses 3,604 liters of water each week. How many liters does it use in 7 weeks? Use the distributive property: 7 × 3,000 + 7 × 600 + 7 × 4.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "21,028"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "25,200"
+        },
+        {
+          "tag": "multiplied only one part",
+          "value": "25,204"
+        }
+      ],
+      "type": "numeric",
+      "unit": "liters",
+      "why": "7 times 3,000 is 21,000. 7 times 600 is 4,200. 7 times 4 is 28. Add them up: 21,000 plus 4,200 plus 28 is 25,228 liters."
+    },
+    {
+      "accept": [
+        "54,776"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Multiply: 6,847 × 8",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "48,426"
+        },
+        {
+          "tag": "added the regrouped amount before multiplying",
+          "value": "144,026"
+        }
+      ],
+      "type": "numeric",
+      "why": "Multiply each place by 8, starting with the ones, and add the regrouped amount after you multiply. 6,847 times 8 is 54,776."
+    },
+    {
+      "accept": [
+        "35,000"
+      ],
+      "example": "To estimate 43 times 278, round 43 to 40 and round 278 up to 300. The basic fact 4 times 3 is 12. Add the three zeros to get about 12,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A coding website has 52 lessons. Each lesson has 687 lines of code. Estimate the total lines of code by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "30,000"
+        },
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "35,724"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "3,500"
+        }
+      ],
+      "type": "numeric",
+      "unit": "lines",
+      "why": "52 rounds to 50 and 687 rounds up to 700. The basic fact 5 times 7 is 35, then add three zeros. The estimate is 35,000 lines."
+    },
+    {
+      "accept": [
+        "2,700"
+      ],
+      "example": "To find 40 times 60, first do the basic fact 4 times 6, which is 24. There is one zero in 40 and one in 60, so add two zeros. That makes 2,400.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A school computer lab has 30 Linux laptops. Each laptop installs 90 updates this year. How many updates is that in all?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "270"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "27,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "120"
+        }
+      ],
+      "type": "numeric",
+      "unit": "updates",
+      "why": "The basic fact is 3 times 9, which is 27. Add one zero from 30 and one zero from 90. That makes 2,700 updates."
+    }
+  ]
+}

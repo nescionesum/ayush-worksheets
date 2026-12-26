@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-26",
+  "domain": "technology",
+  "level": 5.2,
+  "passage": "A zipper looks like one long strip, but it is really two rows of small teeth. Each tooth has a bump on top and a hollow dent underneath. The slider you pull is the only part doing any work. Inside it, a wedge splits the two rows apart on the way down and guides them back together on the way up. As the rows come together, the wedge tips each tooth sideways just enough for its bump to drop into the dent of the tooth across from it. Once a bump sits inside a dent, nothing can pull the two rows straight apart. That is why a zipper holds a heavy coat shut but opens the instant the slider moves.",
+  "passageTitle": "The Slider That Zips",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "Three factorys in the same town made zippers.",
+        "Three factories in the same town made zippers.",
+        "Three factoryes in the same town made zippers.",
+        "Three factory's in the same town made zippers."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "When a noun ends in a consonant and then the letter y, change the y to i and add es to mean more than one. Which sentence spells the plural noun correctly?",
+      "skill": "grammar",
+      "why": "Factory ends with a consonant and then y, so the y changes to i and es is added, which spells factories."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The teeth were crooked, so the slider was stuck.",
+        "The teeth was crooked, so the slider were stuck.",
+        "The teeth was crooked, so the slider was stuck.",
+        "The teeth were crooked, so the slider were stuck."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 2,
+      "prompt": "Use was when the subject names one thing, and use were when the subject names more than one. Which sentence uses both words correctly?",
+      "skill": "grammar",
+      "why": "Teeth means more than one, so it takes were, and slider names only one thing, so it takes was."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Jacket's zippers repaired here",
+        "Jackets zippers repaired here",
+        "Jackets's zippers repaired here",
+        "Jackets' zippers repaired here"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "A sign at the repair shop needs to say that the zippers belong to more than one jacket. The word jackets already means more than one and already ends in the letter s. Which sign is correct?",
+      "skill": "possession",
+      "why": "More than one jacket owns the zippers, and jackets already ends in s, so the apostrophe goes after that s, which spells jackets' zippers."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The slider jammed, Dad pulled harder.",
+        "The slider jammed Dad pulled harder.",
+        "The slider jammed, so Dad pulled harder.",
+        "The slider jammed, however Dad pulled harder."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 4,
+      "prompt": "Two complete thoughts cannot be joined with only a comma. They need a period, a semicolon, or a joining word after the comma. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Both halves are whole thoughts, so the comma needs a joining word after it, and the sentence that reads the slider jammed, so Dad pulled harder has one."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Maya said, \"The zipper teeth look like tiny hooks.\"",
+        "Maya said \"The zipper teeth look like tiny hooks.\"",
+        "Maya said: \"The zipper teeth look like tiny hooks\".",
+        "Maya, said \"The zipper teeth look like tiny hooks.\""
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 5,
+      "prompt": "When you name the speaker before the quoted words, a comma comes right before the opening quotation mark. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Maya is named before she speaks, so a comma goes right after the word said and before the quotation marks open."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Maya's and Ben's jacket hung by the door.",
+        "Maya and Ben jacket's hung by the door.",
+        "Maya's and Ben jacket hung by the door.",
+        "Maya and Ben's jacket hung by the door."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "When two people own one thing together, only the second name takes an apostrophe and s. Which sentence shows that Maya and Ben share one jacket?",
+      "skill": "possession",
+      "why": "Maya and Ben share the same single jacket, so only the second name, Ben, takes the apostrophe and s."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "cut",
+        "join",
+        "cover",
+        "turn"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A junction is the place where two roads join, and to conjoin two pieces is to join them together. What does the Latin root junct mean?",
+      "skill": "vocabulary",
+      "why": "Junct means join, which is why a junction is the spot where two roads join each other."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The two rows of teeth",
+        "The cloth strips sewn to the coat",
+        "The slider you pull",
+        "The bump on top of each tooth"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, which part of a zipper does all the work?",
+      "skill": "comprehension",
+      "why": "The passage says the slider you pull is the only part doing any work."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The slider holds the rows down from above.",
+        "The teeth are made of metal, which does not bend.",
+        "The cloth strips are sewn too tightly to spread.",
+        "Each bump is sitting inside the dent of the tooth across from it."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why can the two rows not be pulled straight apart once they are joined?",
+      "skill": "comprehension",
+      "why": "Every bump drops into the dent across from it, so the teeth are hooked together and cannot slip apart."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The teeth are strong enough to hold a coat but weak enough to break when pulled.",
+        "The hooked teeth hold no matter how hard the coat pulls, and only the wedge inside the slider lifts them apart.",
+        "The slider grows heavier as the coat grows heavier, which locks the teeth.",
+        "A heavy coat presses the rows together, so the teeth cannot move at all."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says a zipper holds a heavy coat shut but opens the instant the slider moves. Which choice best explains how both of those can be true?",
+      "skill": "comprehension",
+      "why": "A pull on the coat cannot unhook the bumps from the dents, but the wedge inside the slider separates the teeth as it travels, so the coat stays shut until the slider moves."
+    }
+  ]
+}
