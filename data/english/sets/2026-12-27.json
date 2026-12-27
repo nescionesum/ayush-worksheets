@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-27",
+  "domain": "science",
+  "level": 5.3,
+  "passage": "A popcorn kernel is not an empty shell. Inside its hard golden case sits a small drop of water, locked in a bed of dense starch. Field corn and sweet corn have cases that leak, so heat simply dries them out. Popcorn's case holds tight. As the pan climbs past three hundred degrees, the trapped water turns to steam with nowhere to escape. Pressure builds until the case finally splits. The steam rushes out, and the starch, now soft and stretched, puffs into the white shape you eat. The kernels left unpopped at the bottom of the pan are usually the ones that lost their water months earlier, in a dry room, long before they ever met the heat.",
+  "passageTitle": "Why Popcorn Pops",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "The baker put two loafs of bread on the shelf.",
+        "The baker put two loaves of bread on the shelf.",
+        "The baker put two loavs of bread on the shelf.",
+        "The baker put two loafes of bread on the shelf."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Many nouns that end in f or fe change the f to v and add es to mean more than one. Which sentence spells the plural noun correctly?",
+      "skill": "grammar",
+      "why": "Loaf changes its f to a v and adds es, so more than one loaf is spelled loaves."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "\"Watch the pan,\" Dad said, \"Or the kernels will burn.\"",
+        "\"Watch the pan\" Dad said, \"or the kernels will burn.\"",
+        "\"Watch the pan,\" Dad said \"or the kernels will burn.\"",
+        "\"Watch the pan,\" Dad said, \"or the kernels will burn.\""
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When words such as Dad said split a quotation into two parts, a comma ends the first part and the second part begins with a small letter. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The correct sentence puts a comma after the word pan, another comma after the words Dad said, and starts the word or with a small letter because the sentence is not finished yet."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the men's aprons",
+        "the mens' aprons",
+        "the mens aprons",
+        "the men aprons'"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The word men already means more than one man, but it does not end in the letter s. To show owning, add an apostrophe and then an s. Which phrase shows aprons that belong to all of the men?",
+      "skill": "possession",
+      "why": "Men already means more than one, so you add an apostrophe and then an s to get men's aprons."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "to melt",
+        "to shake",
+        "to burst or break open",
+        "to heat"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 4,
+      "prompt": "When a volcano erupts it bursts open, and a rupture in a water pipe is a spot where the pipe has burst. What does the Latin root rupt mean?",
+      "skill": "vocabulary",
+      "why": "The root rupt means to burst or break open, which is why a mountain that bursts out is said to erupt."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The farmer's loaded their wagons with corn.",
+        "The farmers loaded their wagons with corn.",
+        "The farmers' loaded their wagon's with corn.",
+        "The farmers loaded their wagon's with corn."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "A word that ends in s and only means more than one does not own anything, so it needs no apostrophe. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "Here the words farmers and wagons simply mean more than one and neither of them owns anything, so neither word takes an apostrophe."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Nina is a good cook, and she measures well.",
+        "Nina is a well cook, and she measures good.",
+        "Nina is a good cook, and she measures good.",
+        "Nina is a well cook, and she measures well."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 6,
+      "prompt": "Use good to describe a noun, and use well to tell how something is done. Which sentence uses both words correctly?",
+      "skill": "grammar",
+      "why": "The word good describes the noun cook, and the word well tells how Nina measures."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "That bowl is her's, and the big pot is our's.",
+        "That bowl is hers, and the big pot is our's.",
+        "That bowl is her's, and the big pot is ours.",
+        "That bowl is hers, and the big pot is ours."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 7,
+      "prompt": "The words ours, yours, hers, and theirs already show owning all by themselves, so they never take an apostrophe. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "The words hers and ours already show owning on their own, so the correct sentence spells both of them with no apostrophe."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "A pocket of air",
+        "A few drops of oil",
+        "A small drop of water held in dense starch",
+        "Nothing, because the kernel is hollow"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what is sealed inside a popcorn kernel before it is heated?",
+      "skill": "comprehension",
+      "why": "The passage says a small drop of water sits locked in a bed of dense starch inside the hard golden case."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Its case leaks, so the water escapes as the corn heats up",
+        "It holds no water at all",
+        "Its starch is too soft to stretch",
+        "It needs a far hotter pan than popcorn needs"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "According to the passage, why does field corn dry out instead of popping?",
+      "skill": "comprehension",
+      "why": "Field corn has a case that leaks, so the water slips out as the corn heats instead of being trapped inside."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "A dry kernel has a softer case that cannot split",
+        "With no water left inside, no steam can build up to burst the case open",
+        "A dry kernel cools down faster than the rest of the pan",
+        "An older kernel has lost most of its starch"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says the kernels left unpopped at the bottom of the pan usually lost their water months earlier. Which choice best explains why that keeps them from popping?",
+      "skill": "comprehension",
+      "why": "Popping depends on trapped water turning into steam, so a kernel that dried out months ago has nothing left inside to push its case open."
+    }
+  ]
+}

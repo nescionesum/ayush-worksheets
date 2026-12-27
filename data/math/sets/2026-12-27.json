@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-27",
+  "leap": [
+    "6-2",
+    "6-3"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "compared the first digits without checking the number of digits",
+        "1": "compared the first digits without checking the next place",
+        "3": "compared the ones digits first"
+      },
+      "choices": [
+        "86,532 > 156,320",
+        "402,915 > 420,159",
+        "731,064 < 731,640",
+        "95,871 < 95,817"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which comparison is true?",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "731,064 is less than 731,640 is true. The hundred thousands, ten thousands, and thousands match, so look at the hundreds. 0 hundreds is less than 6 hundreds."
+    },
+    {
+      "accept": [
+        "363,000"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A bike race series has had 362,681 riders so far. Round 362,681 to the nearest thousand.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "362,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "362,700"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "360,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "riders",
+      "why": "The thousands digit is 2. The digit to its right is 6, which is 5 or more, so round up. 362,681 rounds to 363,000."
+    },
+    {
+      "accept": [
+        "915"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A stadium had 4,250 tickets to sell for a game. It sold 1,875 tickets on Monday and 1,460 tickets on Tuesday. How many tickets are left?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "2,375"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "3,335"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "3,835"
+        }
+      ],
+      "type": "numeric",
+      "unit": "tickets",
+      "why": "First take away Monday: 4,250 minus 1,875 is 2,375. Then take away Tuesday: 2,375 minus 1,460 is 915. There are 915 tickets left."
+    },
+    {
+      "accept": [
+        "7"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A real rocket is 56 meters tall. That is 8 times as tall as a model rocket. How tall is the model rocket?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "448"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "48"
+        },
+        {
+          "tag": "added instead of dividing (additive comparison)",
+          "value": "64"
+        }
+      ],
+      "type": "numeric",
+      "unit": "meters",
+      "why": "8 times as tall means the real rocket is 8 groups of the model's height. Divide 56 by 8 to get 7. The model rocket is 7 meters tall."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "thought odd numbers are always prime",
+        "2": "thought 1 is a prime number",
+        "3": "thought a square number like 49 is prime"
+      },
+      "choices": [
+        "37",
+        "39",
+        "1",
+        "81"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A Linux quiz program asks Ayush to type a prime number. Which number should he type?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "linux",
+      "type": "mc",
+      "why": "37 is prime because its only factors are 1 and 37. 39 is 3 times 13, 81 is 9 times 9, and 1 has only one factor, so none of those are prime."
+    },
+    {
+      "accept": [
+        "7"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "In a piano song, Ayush plays a low note on every 4th beat: beat 4, beat 8, beat 12, and so on. How many low notes does he play in the first 30 beats?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "8"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "6"
+        },
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "120"
+        }
+      ],
+      "type": "numeric",
+      "unit": "notes",
+      "why": "The multiples of 4 up to 30 are 4, 8, 12, 16, 20, 24, and 28. The next one, 32, is too big. That is 7 low notes."
+    },
+    {
+      "accept": [
+        "82"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "A pattern starts at 5. The rule is add 7. The pattern goes 5, 12, 19, 26, and so on. What is the 12th number in the pattern?",
+      "skill": "5-4",
+      "skillTitle": "Number or Shape Patterns",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "89"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "75"
+        },
+        {
+          "tag": "multiplied the position by the rule",
+          "value": "84"
+        }
+      ],
+      "type": "numeric",
+      "why": "From the 1st number to the 12th number, you add 7 eleven times. 11 times 7 is 77, and 5 plus 77 is 82. The 12th number is 82."
+    },
+    {
+      "accept": [
+        "12,000"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A warehouse packs 800 boxes into each truck. It fills 9 trucks on Monday and 6 trucks on Tuesday. How many boxes does it pack in all?",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "7,200"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "1,200"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "120,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "boxes",
+      "why": "The warehouse fills 9 plus 6, which is 15 trucks. 15 times 8 is 120, and 800 has two zeros, so 15 times 800 is 12,000 boxes."
+    },
+    {
+      "accept": [
+        "12,000"
+      ],
+      "example": "To estimate 38 times 512, round 38 up to 40 and round 512 down to 500. The basic fact 4 times 5 is 20. Add the three zeros to get about 20,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Estimate 63 × 214 by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "21,000"
+        },
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "13,482"
+        },
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "1,200"
+        }
+      ],
+      "type": "numeric",
+      "why": "63 rounds down to 60 and 214 rounds down to 200. The basic fact 6 times 2 is 12, then add three zeros. The estimate is 12,000."
+    },
+    {
+      "accept": [
+        "18,882"
+      ],
+      "example": "To find 4 times 2,318, break 2,318 into 2,000 plus 300 plus 10 plus 8. Multiply each part by 4 to get 8,000, then 1,200, then 40, then 32. Add them to get 9,272.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A karate tournament lasts 6 days. Each day, 3,147 people come to watch. How many people watch in all? Use the distributive property: 6 × 3,000 + 6 × 100 + 6 × 40 + 6 × 7.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "18,840"
+        },
+        {
+          "tag": "multiplied only the thousands",
+          "value": "18,000"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "18,847"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "3,153"
+        }
+      ],
+      "type": "numeric",
+      "unit": "people",
+      "why": "6 times 3,000 is 18,000. 6 times 100 is 600, 6 times 40 is 240, and 6 times 7 is 42. Add them: 18,000 plus 600 plus 240 plus 42 is 18,882 people."
+    }
+  ]
+}
