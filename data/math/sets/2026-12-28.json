@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-28",
+  "leap": [
+    "6-2",
+    "6-3"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "chose a digit too far to the right",
+        "2": "chose a digit one place too far left",
+        "3": "thought the same digit means the same value"
+      },
+      "choices": [
+        "3,862",
+        "36,154",
+        "164,307",
+        "8,641"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "In 8,641 the digit 6 has a value of 600. In which number does the digit 6 have a value that is 10 times as much?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "The answer is 36,154. Ten times 600 is 6,000, and in 36,154 the 6 is in the thousands place, so it is worth 6,000."
+    },
+    {
+      "accept": [
+        "507,069"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A state park had five hundred seven thousand, sixty-nine visitors this year. Write this number using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "put a digit in the wrong place",
+          "value": "507,690"
+        },
+        {
+          "tag": "left out a zero placeholder",
+          "value": "57,069"
+        },
+        {
+          "tag": "put a digit in the wrong place",
+          "value": "507,609"
+        }
+      ],
+      "type": "numeric",
+      "unit": "visitors",
+      "why": "Five hundred seven thousand is 507 thousands, so start with 507 and a comma. Sixty-nine needs a zero in the hundreds place, so the number is 507,069."
+    },
+    {
+      "accept": [
+        "280"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Ayush's bike club raised 1,250 dollars at a bake sale and 875 dollars at a car wash. Then the club spent 1,460 dollars on new helmets and 385 dollars on bike lights. How many dollars does the club have left?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "2,125"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,050"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "665"
+        }
+      ],
+      "type": "numeric",
+      "unit": "dollars",
+      "why": "First add what the club raised: 1,250 plus 875 is 2,125. Then take away what it spent: 2,125 minus 1,460 is 665, and 665 minus 385 is 280. The club has 280 dollars left."
+    },
+    {
+      "accept": [
+        "228"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A school has 645 students. 238 students ride the bus home and 179 students walk home. The rest get picked up by car. How many students get picked up by car?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "407"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "586"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,062"
+        }
+      ],
+      "type": "numeric",
+      "unit": "students",
+      "why": "Take away the bus riders first: 645 minus 238 is 407. Then take away the walkers: 407 minus 179 is 228. So 228 students get picked up by car."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "added instead of multiplying (additive comparison)",
+        "1": "subtracted instead of multiplying",
+        "2": "reversed which amount is larger"
+      },
+      "choices": [
+        "6 + 8 = 14",
+        "8 − 6 = 2",
+        "6 = 8 × 48",
+        "6 × 8 = 48"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A small moon rover drove 6 kilometers. A big moon rover drove 8 times as far as the small rover. Which equation shows how far the big rover drove?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "space",
+      "type": "mc",
+      "why": "The answer is 6 times 8 equals 48. Times as far means you multiply, so the big rover drove 8 groups of 6 kilometers, which is 48 kilometers."
+    },
+    {
+      "accept": [
+        "45"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush's karate dojo has 9 green belts. It has 4 times as many white belts as green belts. How many white belts and green belts does the dojo have altogether?",
+      "skill": "4-2",
+      "skillTitle": "Represent Comparison Problems",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "36"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "13"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "22"
+        }
+      ],
+      "type": "numeric",
+      "unit": "belts",
+      "why": "4 times as many as 9 is 4 times 9, which is 36 white belts. Then add the 9 green belts: 36 plus 9 is 45 belts."
+    },
+    {
+      "accept": [
+        "42"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Count by 7s: 7, 14, 21, and so on. What is the 6th multiple of 7?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "49"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "35"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "13"
+        }
+      ],
+      "type": "numeric",
+      "why": "The 6th multiple of 7 is 6 times 7. That is 42. You can check by counting by 7s six times: 7, 14, 21, 28, 35, 42."
+    },
+    {
+      "accept": [
+        "0"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "In a coding game, your score follows a pattern. It starts at 4 and the rule is add 6: 4, 10, 16, 22, and so on. How many of the first 15 numbers in the pattern are odd?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "thought every pattern alternates odd and even",
+          "value": "7"
+        },
+        {
+          "tag": "thought every pattern alternates odd and even",
+          "value": "8"
+        },
+        {
+          "tag": "looked only at the first number",
+          "value": "15"
+        }
+      ],
+      "type": "numeric",
+      "unit": "numbers",
+      "why": "The answer is zero. The pattern starts with an even number, and adding 6, which is even, always gives another even number. So every number in the pattern is even."
+    },
+    {
+      "accept": [
+        "30,000"
+      ],
+      "example": "To estimate 72 times 315, round 72 to 70 and round 315 to 300. The basic fact 7 times 3 is 21. Add the three zeros to get about 21,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A music store sells 58 digital pianos. Each piano costs 489 dollars. Estimate the total cost by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "28,362"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "25,000"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "3,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "24,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "dollars",
+      "why": "Round 58 up to 60 and round 489 up to 500. The basic fact 6 times 5 is 30. Add the three zeros to get about 30,000 dollars."
+    },
+    {
+      "accept": [
+        "21,144"
+      ],
+      "example": "To find 3 times 1,452, break 1,452 into 1,000 plus 400 plus 50 plus 2. Multiply each part by 3 to get 3,000, then 1,200, then 150, then 6. Add them to get 4,356.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A new Android game gets 5,286 downloads each day for 4 days. How many downloads does it get in all? Use the distributive property: 4 × 5,000 + 4 × 200 + 4 × 80 + 4 × 6.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "21,120"
+        },
+        {
+          "tag": "multiplied only the thousands",
+          "value": "20,000"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "21,126"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "5,290"
+        }
+      ],
+      "type": "numeric",
+      "unit": "downloads",
+      "why": "4 times 5,000 is 20,000. 4 times 200 is 800, 4 times 80 is 320, and 4 times 6 is 24. Add them: 20,000 plus 800 plus 320 plus 24 is 21,144 downloads."
+    }
+  ]
+}

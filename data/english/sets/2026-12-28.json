@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-28",
+  "domain": "history",
+  "level": 5.3,
+  "passage": "In 1806 a young Boston merchant named Frederic Tudor filled a ship with blocks of ice cut from a frozen pond and sailed south to the Caribbean. Almost no one there had ever seen ice, and people laughed at him. Most of that first load melted before it could be sold, and Tudor lost money for years. Then he began packing the blocks in sawdust, a cheap leftover from sawmills. The sawdust trapped air around the ice and slowed the melting, so far more of each load arrived solid. Tudor also built thick icehouses in the warm ports where his ships landed. Within thirty years New England ice was crossing the ocean all the way to India.",
+  "passageTitle": "The Ships That Carried Ice",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "Tudor loaded an ship with a enormous block of ice.",
+        "Tudor loaded an ship with an enormous block of ice.",
+        "Tudor loaded a ship with an enormous block of ice.",
+        "Tudor loaded a ship with a enormous block of ice."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Use a before a word that starts with a consonant sound, and use an before a word that starts with a vowel sound. Which sentence uses both words correctly?",
+      "skill": "grammar",
+      "why": "Ship starts with the consonant sound sh, so it takes a, and enormous starts with a vowel sound, so it takes an."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The class read a short story called \"The Ice Cutters\" on Monday.",
+        "The class read a short story called The Ice Cutters on Monday.",
+        "The class read a short story called \"The Ice Cutters on Monday.\"",
+        "The class read a short story called \"the ice cutters\" on Monday."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "The title of a short story, a poem, or a song goes inside quotation marks, and the important words in the title start with capital letters. Which sentence is written correctly?",
+      "skill": "punctuation",
+      "why": "The title itself and nothing more belongs inside the quotation marks, and the words The, Ice, and Cutters each start with a capital letter."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "the sailor's crates",
+        "the sailors crates",
+        "the sailors's crates",
+        "the sailors' crates"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The crates belong to all of the sailors, not to just one sailor. When a plural owner already ends in the letter s, you add only an apostrophe after that s. Which phrase is written correctly?",
+      "skill": "possession",
+      "why": "Sailors already ends in s because there is more than one sailor, so the apostrophe goes after that s to show the crates belong to all of them."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Tudor cut the ice and loads it onto the ship.",
+        "Tudor cut the ice and loaded it onto the ship.",
+        "Tudor cuts the ice and loaded it onto the ship.",
+        "Tudor will cut the ice and loaded it onto the ship."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 4,
+      "prompt": "The verbs in one sentence should all tell about the same time. Which sentence stays in the past from beginning to end?",
+      "skill": "grammar",
+      "why": "Cut and loaded both tell about something that already happened, so the whole sentence stays in the past."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Their sawdust kept the ice cold, and the driest load was theirs.",
+        "Theirs sawdust kept the ice cold, and the driest load was their.",
+        "Theirs sawdust kept the ice cold, and the driest load was theirs.",
+        "Their sawdust kept the ice cold, and the driest load was their."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "The word their comes right before the thing that is owned. The word theirs stands alone when the thing owned is not named again. Which sentence uses both words correctly?",
+      "skill": "possession",
+      "why": "Their sits in front of the word sawdust to show who owns it, and theirs stands alone at the end because the thing owned is not named again."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "to store",
+        "fresh",
+        "cold",
+        "wet"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 6,
+      "prompt": "A refrigerator keeps food cold, and frigid air on a winter morning stings your face. What does the Latin root frig mean?",
+      "skill": "vocabulary",
+      "why": "The root frig means cold, which is why a refrigerator makes food cold and frigid air is very cold air."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The voyage south took six weeks time.",
+        "The voyage south took six weeks' time.",
+        "The voyage south took six week's time.",
+        "The voyage south took six weeks's time."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 7,
+      "prompt": "A length of time can own something too. When the time word is plural and already ends in the letter s, the apostrophe goes after that s. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "There are six weeks, so weeks is plural and already ends in s, and the apostrophe goes after that s to show the time the voyage took."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Straw from nearby farms",
+        "Thick wool blankets",
+        "Salt from the harbor",
+        "Sawdust left over from sawmills"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what did Tudor begin packing around the blocks of ice?",
+      "skill": "comprehension",
+      "why": "The passage says he began packing the blocks in sawdust, a cheap leftover from sawmills."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "It soaked up the water as the ice melted",
+        "It kept sunlight off the top of each block",
+        "It trapped air around the ice",
+        "It froze solid and sealed the blocks together"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "According to the passage, how did the sawdust slow the melting?",
+      "skill": "comprehension",
+      "why": "The passage says the sawdust trapped air around the ice, and that trapped air is what slowed the melting."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Ice that survived the voyage still needed a cool place to wait until buyers came for it",
+        "The sawdust needed somewhere dry to be stored between trips",
+        "Ice cannot be cut into blocks until it has been kept indoors for a while",
+        "The sailors needed shelter in the port before they could unload the ship"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says Tudor built thick icehouses in the warm ports where his ships landed. Which choice best explains why those icehouses mattered?",
+      "skill": "comprehension",
+      "why": "Ice that arrived solid would have melted standing in the warm air, so a thick icehouse kept it cold until someone bought it."
+    }
+  ]
+}
