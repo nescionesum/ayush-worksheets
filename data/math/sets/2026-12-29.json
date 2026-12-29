@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-29",
+  "leap": [
+    "6-2",
+    "6-3"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "600,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "A karate league has 584,962 members around the world. Round 584,962 to the nearest hundred thousand.",
+      "skill": "2-4",
+      "skillTitle": "Round Multi-Digit Numbers",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "500,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "585,000"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "580,000"
+        }
+      ],
+      "type": "numeric",
+      "why": "Look at the hundred thousands digit, which is 5, and the digit next to it, which is 8. Since 8 is 5 or more, round up to 600,000."
+    },
+    {
+      "accept": [
+        "4,005"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Subtract: 7,003 − 2,998.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "5,995"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "4,003"
+        },
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "4,001"
+        }
+      ],
+      "type": "numeric",
+      "why": "2,998 is 2 less than 3,000. 7,003 minus 3,000 is 4,003. You took away 2 too many, so add 2 back to get 4,005."
+    },
+    {
+      "accept": [
+        "125"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Dad's Linux laptop has 500 gigabytes of space. He uses 145 gigabytes for photos and 230 gigabytes for games. How many gigabytes are still free?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "355"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "270"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "875"
+        }
+      ],
+      "type": "numeric",
+      "unit": "gigabytes",
+      "why": "First add what is used: 145 plus 230 is 375. Then subtract from 500: 500 minus 375 is 125 gigabytes free."
+    },
+    {
+      "accept": [
+        "8"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A school bus can carry 48 kids. That is 6 times as many kids as a van can carry. How many kids can the van carry?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "288"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "42"
+        },
+        {
+          "tag": "added instead of dividing (additive comparison)",
+          "value": "54"
+        }
+      ],
+      "type": "numeric",
+      "unit": "kids",
+      "why": "The bus holds 6 times as many as the van, so the van holds the smaller amount. Divide 48 by 6 to get 8 kids."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "missed a factor pair",
+        "2": "thought odd numbers are never composite",
+        "3": "judged by the last digit only"
+      },
+      "choices": [
+        "51 is prime because its only factors are 1 and 51",
+        "51 is composite because 3 times 17 is 51",
+        "51 is neither prime nor composite because it is odd",
+        "51 is composite because it ends in 1"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush writes a computer program that checks numbers. He thinks 51 is a prime number because it is odd. Which statement is true?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "coding",
+      "type": "mc",
+      "why": "51 is composite. It has more than two factors, because 3 times 17 is 51, so 3 and 17 are factors along with 1 and 51."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "confused factors and multiples",
+        "1": "skip counted by the wrong number",
+        "3": "looked at the last digit only"
+      },
+      "choices": [
+        "1, 2, 4",
+        "4, 6, 8, 10",
+        "4, 8, 12, 16",
+        "4, 14, 24, 34"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Which list shows only multiples of 4?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "type": "mc",
+      "why": "Multiples of 4 are what you get when you count by 4s: 4, 8, 12, 16. The list 1, 2, 4 shows factors of 4, not multiples."
+    },
+    {
+      "accept": [
+        "15"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Ayush tracks his bike rides with a pattern. It starts at 3 and the rule is add 5: 3, 8, 13, 18, 23, and so on. How many of the first 30 numbers in the pattern end in 8?",
+      "skill": "5-6",
+      "skillTitle": "Analyze Features of a Pattern",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "counted every term",
+          "value": "30"
+        },
+        {
+          "tag": "counted one term too many",
+          "value": "16"
+        },
+        {
+          "tag": "used the rule number instead of the repeat length",
+          "value": "6"
+        }
+      ],
+      "type": "numeric",
+      "why": "The ones digits go 3, 8, 3, 8, so every second number ends in 8. Half of 30 is 15."
+    },
+    {
+      "accept": [
+        "400,000"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Multiply: 8 × 50,000.",
+      "skill": "6-1",
+      "skillTitle": "Multiply by Multiples of 10, 100, or 1,000",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "40,000"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "4,000,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "50,008"
+        }
+      ],
+      "type": "numeric",
+      "why": "The basic fact 8 times 5 is 40, which already has one zero. Then add the four zeros from 50,000 to get 400,000."
+    },
+    {
+      "accept": [
+        "35,000"
+      ],
+      "example": "To estimate 33 times 489, round 33 to 30 and round 489 to 500. The basic fact 3 times 5 is 15. Add the three zeros to get about 15,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A rocket company launches 46 rockets. Each rocket carries 721 kilograms of supplies. Estimate the total by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "33,166"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "28,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "40,000"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "3,500"
+        }
+      ],
+      "type": "numeric",
+      "unit": "kilograms",
+      "why": "Round 46 up to 50 and round 721 down to 700. The basic fact 5 times 7 is 35. Add the three zeros to get about 35,000 kilograms."
+    },
+    {
+      "accept": [
+        "3,808"
+      ],
+      "example": "To find 6 times 253, break 253 into 200 plus 50 plus 3. Then 6 times 200 is 1,200, 6 times 50 is 300, and 6 times 3 is 18. Add them to get 1,518.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A piano school has 8 classes. Each class practices 476 minutes this month. How many minutes is that in all? Use the distributive property: 8 × 400 + 8 × 70 + 8 × 6.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "3,760"
+        },
+        {
+          "tag": "forgot to multiply the ones",
+          "value": "3,766"
+        },
+        {
+          "tag": "multiplied only the hundreds",
+          "value": "3,200"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "484"
+        }
+      ],
+      "type": "numeric",
+      "unit": "minutes",
+      "why": "8 times 400 is 3,200, 8 times 70 is 560, and 8 times 6 is 48. Add the parts: 3,200 plus 560 plus 48 is 3,808 minutes."
+    }
+  ]
+}

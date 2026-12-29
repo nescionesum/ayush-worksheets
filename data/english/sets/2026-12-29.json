@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-29",
+  "domain": "technology",
+  "level": 5.3,
+  "passage": "A rider pushes on the pedals, but the pedals never touch the ground. A chain carries that push back to a set of metal rings on the rear wheel, and those rings are not all the same size. When the chain sits on a large ring, one turn of the pedals moves the wheel only a short way, so a steep hill can be climbed slowly without a hard push. When the chain shifts to a small ring, one turn of the pedals sends the wheel much farther, which suits flat ground and punishes a hill. Gears create no extra strength. They trade distance for ease, and the rider decides which trade the road in front of the bike calls for.",
+  "passageTitle": "Why a Bicycle Has Gears",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "The small gear is easier then the big one, and than my legs stopped burning.",
+        "The small gear is easier than the big one, and then my legs stopped burning.",
+        "The small gear is easier then the big one, and then my legs stopped burning.",
+        "The small gear is easier than the big one, and than my legs stopped burning."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "The word than compares two things. The word then tells when something happens. Which sentence uses both words correctly?",
+      "skill": "grammar",
+      "why": "The sentence compares two gears, so it needs than, and it tells what happened next, so it needs then."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "I shifted to the small gear, however the hill kept rising.",
+        "I shifted to the small gear however; the hill kept rising.",
+        "I shifted to the small gear, however, the hill kept rising.",
+        "I shifted to the small gear; however, the hill kept rising."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 2,
+      "prompt": "When a word such as however joins two complete thoughts, a semicolon goes before it and a comma goes after it. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Both halves could stand alone as their own sentences, so however needs a semicolon in front of it and a comma right after it."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The riders' helmets hung on a row of hooks.",
+        "The rider's helmets hung on a row of hooks.",
+        "The riders helmets hung on a row of hooks.",
+        "The riders's helmets hung on a row of hooks."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 3,
+      "prompt": "The helmets belong to all of the riders, not to one rider. When a plural word already ends in the letter s, you add only an apostrophe after that s. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "The word riders already means more than one and already ends in the letter s, so the apostrophe goes after that s and nothing else is added."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "My new bike has less gears, so I waste fewer energy on hills.",
+        "My new bike has less gears, so I waste less energy on hills.",
+        "My new bike has fewer gears, so I waste less energy on hills.",
+        "My new bike has fewer gears, so I waste fewer energy on hills."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 4,
+      "prompt": "Use fewer for things you can count one by one. Use less for an amount you cannot count. Which sentence uses both words correctly?",
+      "skill": "grammar",
+      "why": "Gears can be counted one by one, so the sentence needs fewer, and energy cannot be counted that way, so it needs less."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The wheels spokes caught the light, and the bikes leaned on the fence.",
+        "The wheel's spokes caught the light, and the bikes leaned on the fence.",
+        "The wheels' spokes caught the light, and the bike's leaned on the fence.",
+        "The wheel's spokes caught the light, and the bike's leaned on the fence."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "Adding just the letter s makes a word mean more than one. Adding an apostrophe and then an s shows owning. Which sentence uses both kinds of words correctly?",
+      "skill": "possession",
+      "why": "The spokes belong to one wheel, so wheel takes an apostrophe and an s, and the word bikes only means more than one bike, so it takes no apostrophe at all."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "circle or wheel",
+        "two or double",
+        "fast or quick",
+        "air or wind"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 6,
+      "prompt": "A bicycle rolls along on two wheels, and a cyclone is a storm that spins in a circle. What does the Greek root cycl mean?",
+      "skill": "vocabulary",
+      "why": "Both words turn around something round, so cycl means circle or wheel, which is why a bicycle is a machine with two wheels."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "racers'",
+        "bikes",
+        "whistles",
+        "coach's"
+      ],
+      "italic": "The racers' bikes filled the lot, and the two coach's whistles started the first lap.",
+      "label": "Possession",
+      "n": 7,
+      "prompt": "One word in the sentence below has its apostrophe in the wrong place. Which word is wrong?",
+      "skill": "possession",
+      "why": "The sentence says there are two coaches, so the word should be coaches with an apostrophe after the s, because coach's would mean only one coach."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The pedals press straight down on the ground.",
+        "The rider's hands pull hard on the handlebars.",
+        "A chain carries the push back to the rear wheel.",
+        "The front wheel pushes the back wheel along."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what carries the push from the pedals back to the rear wheel?",
+      "skill": "comprehension",
+      "why": "The passage says the pedals never touch the ground and that a chain carries that push back to the rings on the rear wheel."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "One turn of the pedals moves the wheel only a short way, so the rider does not need a hard push.",
+        "The large ring makes the rider's legs stronger than they were before.",
+        "The large ring sends the wheel much farther with every turn of the pedals.",
+        "The large ring keeps the chain from slipping off on a steep road."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "According to the passage, why is a steep hill easier when the chain sits on a large ring?",
+      "skill": "comprehension",
+      "why": "The passage says a large ring moves the wheel only a short way for each turn of the pedals, so the hill can be climbed slowly without a hard push."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "They store power on flat ground and give it back on a hill.",
+        "They make the whole bicycle lighter, so less power is needed.",
+        "They trade distance for ease, so the rider chooses how hard each push feels.",
+        "They let the rider stop pedaling on the steepest part of the hill."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says gears create no extra strength. Which choice best explains what gears do instead?",
+      "skill": "comprehension",
+      "why": "All of the power still comes from the rider, so gears only trade how far the wheel turns for how hard the push feels."
+    }
+  ]
+}
