@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-30",
+  "leap": [
+    "6-2",
+    "6-3"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "compared leading digits without lining up places",
+        "1": "ordered greatest to least",
+        "2": "compared the wrong place"
+      },
+      "choices": [
+        "408,519; 408,915; 480,159; 84,951",
+        "480,159; 408,915; 408,519; 84,951",
+        "84,951; 408,915; 408,519; 480,159",
+        "84,951; 408,519; 408,915; 480,159"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Which list shows these numbers in order from least to greatest? 408,519 and 480,159 and 408,915 and 84,951.",
+      "skill": "2-3",
+      "skillTitle": "Compare Multi-Digit Numbers",
+      "theme": "plain",
+      "type": "mc",
+      "why": "84,951 has only five digits, so it is the least. 408,519 and 408,915 both start with 408 thousand, and 5 hundreds is less than 9 hundreds. 480,159 has 8 ten thousands, so it is the greatest."
+    },
+    {
+      "accept": [
+        "89,000"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A phone company sold 48,712 Android phones in March, 26,385 in April, and 13,904 in May. Estimate the total by rounding each number to the nearest thousand, then adding.",
+      "skill": "3-1",
+      "skillTitle": "Estimate Sums or Differences",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "found the exact sum instead of estimating",
+          "value": "89,001"
+        },
+        {
+          "tag": "rounded to the wrong place",
+          "value": "90,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "87,000"
+        }
+      ],
+      "type": "numeric",
+      "unit": "phones",
+      "why": "48,712 rounds to 49,000, 26,385 rounds to 26,000, and 13,904 rounds to 14,000. Adding them gives about 89,000 phones."
+    },
+    {
+      "accept": [
+        "508"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Subtract: 805 − 297.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "502"
+        },
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "692"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,102"
+        }
+      ],
+      "type": "numeric",
+      "why": "297 is 3 less than 300. 805 minus 300 is 505. You took away 3 too many, so add 3 back to get 508."
+    },
+    {
+      "accept": [
+        "5,978"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "A space museum had 2,365 visitors on Friday. On Saturday it had 1,248 more visitors than on Friday. How many visitors came on Friday and Saturday in all?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "3,613"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "3,482"
+        }
+      ],
+      "type": "numeric",
+      "unit": "visitors",
+      "why": "First find Saturday: 2,365 plus 1,248 is 3,613. Then add Friday and Saturday: 2,365 plus 3,613 is 5,978 visitors."
+    },
+    {
+      "accept": [
+        "39"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A library cart has 150 books. Volunteers put away 64 books in the morning and 47 books in the afternoon. How many books are still on the cart?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "86"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "261"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "49"
+        }
+      ],
+      "type": "numeric",
+      "unit": "books",
+      "why": "Start with 150 and take away 64 to get 86. Then take away 47 more to get 39 books left on the cart."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush rode his bike 63 kilometers this month. That is 7 times as far as his friend Sam rode. How far did Sam ride?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "441"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "56"
+        }
+      ],
+      "type": "numeric",
+      "unit": "kilometers",
+      "why": "63 is 7 times as much as Sam's distance, so divide 63 by 7. Sam rode 9 kilometers."
+    },
+    {
+      "answer": 0,
+      "choiceTags": {
+        "1": "thought odd numbers are prime",
+        "2": "thought 1 is prime",
+        "3": "missed a factor pair"
+      },
+      "choices": [
+        "41",
+        "39",
+        "1",
+        "49"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "At karate class, Sensei puts a number on each mat. Ayush must stand on the mat with a prime number. Which mat should he stand on?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "karate",
+      "type": "mc",
+      "why": "41 is prime because its only factors are 1 and 41. 39 is 3 times 13, 49 is 7 times 7, and 1 has only one factor, so none of those are prime."
+    },
+    {
+      "accept": [
+        "48"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Lena counts by 6s: 6, 12, 18, and so on. What number does she say right after 42?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted by ones instead of skip counting",
+          "value": "43"
+        },
+        {
+          "tag": "skipped a multiple",
+          "value": "54"
+        },
+        {
+          "tag": "gave the number before",
+          "value": "36"
+        }
+      ],
+      "type": "numeric",
+      "why": "Counting by 6s means adding 6 each time. 42 plus 6 is 48."
+    },
+    {
+      "accept": [
+        "24,000"
+      ],
+      "example": "To estimate 72 times 385, round 72 to 70 and round 385 to 400. The basic fact 7 times 4 is 28. Add the three zeros to get about 28,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A Linux server room has 38 computers. Each computer has 612 gigabytes of storage. Estimate the total storage by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "23,256"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "18,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "28,000"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "2,400"
+        }
+      ],
+      "type": "numeric",
+      "unit": "gigabytes",
+      "why": "Round 38 up to 40 and round 612 down to 600. The basic fact 4 times 6 is 24. Add the three zeros to get about 24,000 gigabytes."
+    },
+    {
+      "accept": [
+        "16,506"
+      ],
+      "example": "To find 4 times 1,263, break 1,263 into 1,000 plus 200 plus 60 plus 3. Multiply each part by 4 to get 4,000, 800, 240 and 12. Add them to get 5,052.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Use the distributive property to find 7 × 2,358. Break 2,358 into 2,000 + 300 + 50 + 8, multiply each part by 7, then add.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "16,450"
+        },
+        {
+          "tag": "multiplied only the thousands",
+          "value": "14,358"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "2,365"
+        }
+      ],
+      "type": "numeric",
+      "why": "7 times 2,000 is 14,000, 7 times 300 is 2,100, 7 times 50 is 350, and 7 times 8 is 56. Add them all to get 16,506."
+    }
+  ]
+}

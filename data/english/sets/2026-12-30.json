@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-30",
+  "domain": "science",
+  "level": 5.3,
+  "passage": "A firefly carries a small lantern in the last few segments of its body. Inside those segments sits a chemical called luciferin. When the firefly lets oxygen flow into that space, the luciferin reacts and gives off light. Almost none of the energy escapes as heat, which is why scientists call it cold light. A light bulb wastes most of its energy warming the air around it, but a firefly wastes almost none. The insect controls the flow of oxygen, so it can switch its lantern on and off in a pattern. Each kind of firefly blinks its own pattern, and a firefly searching for a mate answers only the pattern it knows. On a July night, a field can hold hundreds of signals meant for someone in particular.",
+  "passageTitle": "How a Firefly Makes Cold Light",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "blinking",
+        "fireflies",
+        "they",
+        "grass"
+      ],
+      "italic": "The fireflies kept blinking until they faded into the tall grass.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "A pronoun takes the place of a noun. Which word in the sentence below is the pronoun?",
+      "skill": "grammar",
+      "why": "The word they stands in for the noun fireflies, so they is the pronoun."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the scientists' nets",
+        "the scientist's nets",
+        "the scientists nets",
+        "the scientists's nets"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "Which phrase means the nets that belong to more than one scientist?",
+      "skill": "possession",
+      "why": "The word scientists already means more than one and ends in the letter s, so you add just an apostrophe after that s to show the nets belong to all of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "We counted forty five blinks in one minute.",
+        "We counted forty, five blinks in one minute.",
+        "We counted forty-five-blinks in one minute.",
+        "We counted forty-five blinks in one minute."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "When you spell out a number from twenty-one through ninety-nine, a hyphen joins the two words. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "Forty-five is one number written as two words, so a hyphen joins forty and five and nothing goes between the number and the word blinks."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "fireflies",
+        "yesterday",
+        "blinking",
+        "pond"
+      ],
+      "italic": "The fireflies started blinking yesterday near the edge of the pond.",
+      "label": "Grammar",
+      "n": 4,
+      "prompt": "Some words tell when something happens. Which word in the sentence below tells when?",
+      "skill": "grammar",
+      "why": "The word yesterday tells when the fireflies started blinking, so yesterday is the word that tells when."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The firefly's glow lasted about one second.",
+        "The fireflys glow lasted about one second.",
+        "The fireflies glow lasted about one second.",
+        "The firefly glow's lasted about one second."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "The glow belongs to one firefly. When one owner owns something, add an apostrophe and then the letter s. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "One firefly owns the glow, so the owner word takes an apostrophe and then an s, which gives you the firefly's glow."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "heat",
+        "glass",
+        "light",
+        "night"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 6,
+      "prompt": "A luminous watch face glows in the dark, and a translucent curtain lets light pass through it. What does the Latin root lum or luc mean?",
+      "skill": "vocabulary",
+      "why": "A luminous watch face and a translucent curtain both have to do with light, so the root lum or luc means light."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "It's hard to spot a firefly during the day.",
+        "The beetle's wings opened before it flew.",
+        "We haven't caught a single one all week.",
+        "They're blinking over by the pond."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 7,
+      "prompt": "An apostrophe has two jobs. It can show owning, and it can stand in for letters that were left out. In which sentence does the apostrophe show owning?",
+      "skill": "possession",
+      "why": "The wings belong to the beetle, so the apostrophe in beetle's is doing the owning job, while the apostrophes in the other sentences stand in for missing letters."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "heat from the warm night air",
+        "water from the wet grass",
+        "sunlight it stored during the day",
+        "oxygen from inside its body"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "What has to reach the luciferin inside a firefly before its lantern lights up?",
+      "skill": "comprehension",
+      "why": "The passage says the light appears when the firefly lets oxygen flow in to meet the luciferin."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Fireflies only blink on cool summer nights.",
+        "The light looks pale blue instead of yellow.",
+        "Almost none of the energy turns into heat.",
+        "A firefly stays cooler than the air around it."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why does the passage call a firefly's glow cold light?",
+      "skill": "comprehension",
+      "why": "The passage says almost none of the energy escapes as heat, and light made with hardly any heat is what cold light means."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "A firefly can pick out a mate of its own kind in a field full of blinking insects.",
+        "A firefly can warn other insects to stay away from its lantern.",
+        "A firefly can save energy by blinking less often than its neighbors.",
+        "A firefly can light up the whole field at the same moment as the others."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "Based on the passage, why is it useful that each kind of firefly blinks its own pattern?",
+      "skill": "comprehension",
+      "why": "The passage says a firefly answers only the pattern it knows, so the pattern lets it find a mate of its own kind among all the other blinking insects."
+    }
+  ]
+}
