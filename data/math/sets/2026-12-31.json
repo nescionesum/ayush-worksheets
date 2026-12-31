@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-31",
+  "leap": [
+    "6-2",
+    "6-3"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "100"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Look at the 4 in 742,180 and the 4 in 31,450. The value of the first 4 is how many times the value of the second 4?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "counted one place too few",
+          "value": "10"
+        },
+        {
+          "tag": "counted one place too many",
+          "value": "1,000"
+        },
+        {
+          "tag": "subtracted instead of comparing with multiplication",
+          "value": "39,600"
+        }
+      ],
+      "type": "numeric",
+      "why": "In 742,180 the 4 is worth 40,000. In 31,450 the 4 is worth 400. 40,000 is 100 times 400, so the answer is 100."
+    },
+    {
+      "accept": [
+        "906,420"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A space probe is nine hundred six thousand, four hundred twenty kilometers from Earth. Write this number using digits.",
+      "skill": "2-2",
+      "skillTitle": "Read and Write Numbers to One Million",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "put a digit in the wrong place",
+          "value": "960,420"
+        },
+        {
+          "tag": "left out a zero placeholder",
+          "value": "96,420"
+        },
+        {
+          "tag": "wrote each part separately",
+          "value": "906,000,420"
+        }
+      ],
+      "type": "numeric",
+      "unit": "km",
+      "why": "Nine hundred six thousand is written 906 in the thousands period. Four hundred twenty goes in the ones period as 420. Together that is 906,420."
+    },
+    {
+      "accept": [
+        "104,031"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "A bike trail had 58,476 riders in spring, 36,857 riders in summer, and 8,698 riders in fall. How many riders used the trail in all three seasons?",
+      "skill": "3-4",
+      "skillTitle": "Understand an Addition Algorithm Involving Regrouping",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "95,333"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "82,811"
+        },
+        {
+          "tag": "subtracted instead of adding",
+          "value": "86,635"
+        }
+      ],
+      "type": "numeric",
+      "unit": "riders",
+      "why": "Add spring and summer first to get 95,333. Then add the fall riders to get 104,031. Remember to regroup in every place where a column adds up to ten or more."
+    },
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "added instead of multiplying (additive comparison)",
+        "2": "reversed which amount is larger",
+        "3": "subtracted instead of multiplying"
+      },
+      "choices": [
+        "a = 9 + 6",
+        "a = 6 × 9",
+        "9 = 6 × a",
+        "a = 9 − 6"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's tablet has 9 apps. His dad's Pixel phone has 6 times as many apps as the tablet. Which equation shows a, the number of apps on the phone?",
+      "skill": "4-1",
+      "skillTitle": "Understand Comparing with Multiplication",
+      "theme": "phones",
+      "type": "mc",
+      "why": "Six times as many means the phone has 6 groups of the tablet amount. So a equals 6 times 9, which is 54 apps."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "thought even numbers are never prime",
+        "1": "guessed a factor that does not divide evenly",
+        "3": "judged by the last digit only"
+      },
+      "choices": [
+        "2",
+        "13",
+        "27",
+        "31"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Sensei says the numbers 2, 13, 27 and 31 are all prime. One of them is really composite. Which one?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "karate",
+      "type": "mc",
+      "why": "27 is composite because 3 times 9 is 27, so it has more than two factors. The numbers 2, 13 and 31 each have only the factors 1 and themselves."
+    },
+    {
+      "accept": [
+        "45"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "A Linux computer saves a backup every 9 minutes: at minute 9, minute 18, minute 27, and so on. At which minute does it save its 5th backup?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "linux",
+      "traps": [
+        {
+          "tag": "counted one term too many",
+          "value": "54"
+        },
+        {
+          "tag": "counted one term too few",
+          "value": "36"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "14"
+        }
+      ],
+      "type": "numeric",
+      "unit": "minutes",
+      "why": "The 5th multiple of 9 is 5 times 9. That is 45, so the 5th backup happens at minute 45."
+    },
+    {
+      "accept": [
+        "28,254"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "Multiply: 4,709 × 6",
+      "skill": "6-5",
+      "skillTitle": "Multiply Multi-Digit by 1-Digit Factors",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "forgot to regroup",
+          "value": "4,204"
+        },
+        {
+          "tag": "multiplied only the thousands",
+          "value": "24,709"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "4,715"
+        }
+      ],
+      "type": "numeric",
+      "why": "6 times 9 is 54, so write 4 and regroup 5. 6 times 0 is 0, plus 5 is 5. 6 times 7 is 42, write 2 and regroup 4. 6 times 4 is 24, plus 4 is 28. The answer is 28,254."
+    },
+    {
+      "accept": [
+        "3,196"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "A space station has 47 rows of solar panels. Each row has 68 panels. How many solar panels does the station have?",
+      "skill": "6-7",
+      "skillTitle": "Multiply Two 2-Digit Factors",
+      "theme": "space",
+      "traps": [
+        {
+          "tag": "multiplied only tens by tens and ones by ones",
+          "value": "2,456"
+        },
+        {
+          "tag": "left out a partial product",
+          "value": "376"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "115"
+        }
+      ],
+      "type": "numeric",
+      "unit": "panels",
+      "why": "Find 47 times 8, which is 376, and 47 times 60, which is 2,820. Add the two partial products to get 3,196 panels."
+    },
+    {
+      "accept": [
+        "32,000"
+      ],
+      "example": "To estimate 29 times 715, round 29 to 30 and round 715 to 700. The basic fact 3 times 7 is 21. Add the three zeros to get about 21,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "Estimate 84 × 357 by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "29,988"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "36,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "24,000"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "3,200"
+        }
+      ],
+      "type": "numeric",
+      "why": "Round 84 down to 80 and round 357 up to 400. The basic fact 8 times 4 is 32. Add the three zeros to get about 32,000."
+    },
+    {
+      "accept": [
+        "11,082"
+      ],
+      "example": "To find 3 times 2,415, break 2,415 into 2,000 plus 400 plus 10 plus 5. Multiply each part by 3 to get 6,000, 1,200, 30 and 15. Add them to get 7,245.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "A coding robot takes 1,847 steps each time its program runs. The program runs 6 times. How many steps is that in all? Use the distributive property: 6 × 1,000 + 6 × 800 + 6 × 40 + 6 × 7.",
+      "skill": "6-3",
+      "skillTitle": "Use the Distributive Property to Multiply",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "left out a partial product",
+          "value": "11,040"
+        },
+        {
+          "tag": "multiplied only the thousands",
+          "value": "6,847"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "1,853"
+        }
+      ],
+      "type": "numeric",
+      "unit": "steps",
+      "why": "6 times 1,000 is 6,000, 6 times 800 is 4,800, 6 times 40 is 240, and 6 times 7 is 42. Add them all to get 11,082 steps."
+    }
+  ]
+}

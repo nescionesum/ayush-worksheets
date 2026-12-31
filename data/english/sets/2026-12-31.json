@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-31",
+  "domain": "history",
+  "level": 5.3,
+  "passage": "For hundreds of years, nobody alive could read Egyptian hieroglyphs. The picture writing covered temple walls and tombs, but its meaning had been lost. Then, in 1799, French soldiers digging near the town of Rosetta uncovered a slab of dark stone. Carved into it was one short message written three times, once in hieroglyphs, once in a later Egyptian script, and once in Greek. Scholars could still read Greek, and that gave them a key. A young Frenchman named Jean-Francois Champollion spent years matching the Greek words to the carved symbols. In 1822 he showed that hieroglyphs were not only pictures of things. Many of them stood for sounds, the way our letters do. A language that had been silent for centuries began to speak again.",
+  "passageTitle": "The Stone That Unlocked a Language",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "Too scholars traveled to the museum, and a third came to.",
+        "Two scholars traveled to the museum, and a third came too.",
+        "Two scholars traveled too the museum, and a third came to.",
+        "To scholars traveled to the museum, and a third came too."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "The word two is the number. The word too means also. The word to points toward a place or an action. Which sentence uses all three words correctly?",
+      "skill": "grammar",
+      "why": "Two is the number of scholars, to points toward the museum they traveled to, and too means the third one came also."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Workers cleared sand from the kings' tombs.",
+        "Workers cleared sand from the king's tombs.",
+        "Workers cleared sand from the kings tombs.",
+        "Workers cleared sand from the kings's tombs."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "The tombs belonged to all of the kings, not to one king. When the owner word is plural and already ends in the letter s, the apostrophe goes after that s. Which sentence is written correctly?",
+      "skill": "possession",
+      "why": "The word kings already means more than one and already ends in s, so the apostrophe goes after the s, giving the kings' tombs."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "In the summer of 1799 soldiers uncovered a heavy slab of stone.",
+        "In the summer of 1799 soldiers, uncovered a heavy slab of stone.",
+        "In the summer of 1799, soldiers uncovered a heavy slab of stone.",
+        "In, the summer of 1799 soldiers uncovered a heavy slab of stone."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "When a sentence begins with a phrase that tells when something happened, a comma comes right after that phrase. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The opening phrase tells when the stone was found, so the comma belongs right after 1799 and before the word soldiers."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Nobody could not read the picture writing anymore.",
+        "Scholars didn't have no way to read the picture writing.",
+        "Scholars couldn't find nothing that explained the symbols.",
+        "Scholars had no way to read the picture writing."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 4,
+      "prompt": "A sentence needs only one negative word. Not, never, nothing, and the n apostrophe t in didn't are all negative already, so adding a second negative word makes the sentence wrong. Which sentence is correct?",
+      "skill": "grammar",
+      "why": "Scholars had no way to read the picture writing uses just one negative word, no, while each of the others piles a second negative on top of one that is already there."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "museum",
+        "guards",
+        "keys",
+        "case"
+      ],
+      "italic": "The museum guards keys open the tall glass case.",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "One word in the sentence below is missing its apostrophe. Which word needs one?",
+      "skill": "possession",
+      "why": "The keys belong to the guards, so guards is the word that needs an apostrophe after its s to show owning."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "to write",
+        "to read out loud",
+        "to remember",
+        "to draw a picture"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 6,
+      "prompt": "To describe a place is to write about it, and a prescription is a note that a doctor writes. What does the Latin root scrib or script mean?",
+      "skill": "vocabulary",
+      "why": "Scrib and script both mean to write, which is why describing something and writing a prescription are both done with writing."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "peoples language",
+        "peoples' language",
+        "peoples's language",
+        "people's language"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 7,
+      "prompt": "A few owner words mean more than one without ending in the letter s. Those words take an apostrophe and then an s. Which spelling shows a language that belonged to all of the people?",
+      "skill": "possession",
+      "why": "People already means more than one without an s on the end, so it takes an apostrophe and then an s, giving people's language."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "It was carved in much larger letters than the other two kinds of writing.",
+        "It told the story of the town of Rosetta.",
+        "Scholars could still read Greek, so it told them what the other carvings said.",
+        "It listed the name of every Egyptian king."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, what made the Greek writing on the stone so useful?",
+      "skill": "comprehension",
+      "why": "Greek was a language scholars could still read, so the Greek part of the message told them the meaning of the same message carved in Egyptian."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "It meant the symbols could spell words, so the writing could be read instead of only looked at.",
+        "It proved that three different people had carved the stone.",
+        "It showed that Egyptian temples were older than anyone had thought.",
+        "It explained why the stone had been buried near Rosetta."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Why was the discovery that many hieroglyphs stand for sounds so important?",
+      "skill": "comprehension",
+      "why": "Once the symbols were known to stand for sounds, scholars could spell out words with them instead of guessing at pictures."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "People in Egypt started speaking the old language at home again.",
+        "Writing that nobody had been able to read could finally be understood.",
+        "The stone made a sound when scholars brushed the sand off it.",
+        "Scholars taught themselves to speak Greek from the carving."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage ends by saying a language silent for centuries began to speak again. Which choice best explains what that means?",
+      "skill": "comprehension",
+      "why": "The language speaks again because its writing could finally be understood, not because anyone started talking in it."
+    }
+  ]
+}
