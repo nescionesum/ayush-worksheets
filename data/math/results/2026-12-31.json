@@ -1,0 +1,165 @@
+{
+  "date": "2026-12-31",
+  "score": 4,
+  "total": 8,
+  "leapRight": 2,
+  "leapTotal": 2,
+  "perSkill": {
+    "2-1": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand the Structure of Multi-Digit Numbers"
+    },
+    "2-2": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Read and Write Numbers to One Million"
+    },
+    "3-4": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand an Addition Algorithm Involving Regrouping"
+    },
+    "4-1": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand Comparing with Multiplication"
+    },
+    "5-2": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand Prime and Composite Numbers"
+    },
+    "5-3": {
+      "right": 1,
+      "total": 1,
+      "kind": "review",
+      "title": "Understand Multiples"
+    },
+    "6-5": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Multiply Multi-Digit by 1-Digit Factors"
+    },
+    "6-7": {
+      "right": 0,
+      "total": 1,
+      "kind": "review",
+      "title": "Multiply Two 2-Digit Factors"
+    },
+    "6-2": {
+      "right": 1,
+      "total": 1,
+      "kind": "leap",
+      "title": "Estimate Products"
+    },
+    "6-3": {
+      "right": 1,
+      "total": 1,
+      "kind": "leap",
+      "title": "Use the Distributive Property to Multiply"
+    }
+  },
+  "responses": [
+    {
+      "n": 1,
+      "skill": "2-1",
+      "kind": "review",
+      "type": "numeric",
+      "given": "10",
+      "correct": false,
+      "errorTag": "counted one place too few"
+    },
+    {
+      "n": 2,
+      "skill": "2-2",
+      "kind": "review",
+      "type": "numeric",
+      "given": "906,420",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 3,
+      "skill": "3-4",
+      "kind": "review",
+      "type": "numeric",
+      "given": "103,031",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 4,
+      "skill": "4-1",
+      "kind": "review",
+      "type": "mc",
+      "given": 1,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 5,
+      "skill": "5-2",
+      "kind": "review",
+      "type": "mc",
+      "given": 2,
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 6,
+      "skill": "5-3",
+      "kind": "review",
+      "type": "numeric",
+      "given": "45",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 7,
+      "skill": "6-5",
+      "kind": "review",
+      "type": "numeric",
+      "given": "24,472",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 8,
+      "skill": "6-7",
+      "kind": "review",
+      "type": "numeric",
+      "given": "3008",
+      "correct": false,
+      "errorTag": "other"
+    },
+    {
+      "n": 9,
+      "skill": "6-2",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "32000",
+      "correct": true,
+      "errorTag": null
+    },
+    {
+      "n": 10,
+      "skill": "6-3",
+      "kind": "leap",
+      "type": "numeric",
+      "given": "11082",
+      "correct": true,
+      "errorTag": null
+    }
+  ],
+  "felt": "right",
+  "completedAt": "2026-12-31T22:13:35.556Z",
+  "source": "app",
+  "late": false
+}
