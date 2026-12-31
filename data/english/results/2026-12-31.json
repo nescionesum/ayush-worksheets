@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-31",
+  "score": 5,
+  "total": 10,
+  "level": 5.3,
+  "answers": [
+    0,
+    0,
+    2,
+    0,
+    1,
+    2,
+    1,
+    2,
+    0,
+    0
+  ],
+  "perSkill": {
+    "grammar": {
+      "right": 0,
+      "total": 2
+    },
+    "possession": {
+      "right": 2,
+      "total": 3
+    },
+    "punctuation": {
+      "right": 1,
+      "total": 1
+    },
+    "vocabulary": {
+      "right": 0,
+      "total": 1
+    },
+    "comprehension": {
+      "right": 2,
+      "total": 3
+    }
+  },
+  "felt": "right",
+  "completedAt": "2026-12-31T22:02:41.197Z",
+  "source": "app",
+  "late": false
+}
