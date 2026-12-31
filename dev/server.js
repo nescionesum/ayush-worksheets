@@ -18,8 +18,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const demo = process.argv.includes("--demo");
 const dataDir = demo ? path.join(root, "dev/.demo") : path.join(root, "data");
 const port = Number(process.env.PORT || 8787);
+const startedAt = Date.now();
 
-if (demo) { buildDemo(); addDemoSpelling(); }
+if (demo) { buildDemo(); addDemoSpelling(); addDemoNews(); }
 
 function buildDemo() {
   fs.rmSync(dataDir, { recursive: true, force: true });
@@ -49,6 +50,9 @@ function buildDemo() {
 function addDemoSpelling() {
   const src = path.join(root, "data/spelling/sets/2026-12-07.json");
   if (fs.existsSync(src)) write("spelling", "sets", "2026-12-06", { ...JSON.parse(fs.readFileSync(src, "utf8")), date: "2026-12-06" });
+}
+function addDemoNews() {
+  write("news", "sets", "2026-12-06", JSON.parse(fs.readFileSync(path.join(root, "dev/fixtures/news-sample.json"), "utf8")));
 }
 function next(d) {
   const t = new Date(d + "T00:00:00Z");
@@ -89,7 +93,8 @@ http.createServer(async (req, res) => {
     }
     const body = await new Promise((r) => { let b = ""; req.on("data", (c) => (b += c)); req.on("end", () => r(b)); });
     const request = new Request(url, { method: req.method, headers: req.headers, body: req.method === "GET" ? undefined : body });
-    const now = process.env.FAKE_NOW ? new Date(process.env.FAKE_NOW) : new Date();
+    // FAKE_NOW sets the starting time; the clock then runs forward normally.
+    const now = process.env.FAKE_NOW ? new Date(Date.parse(process.env.FAKE_NOW) + (Date.now() - startedAt)) : new Date();
     const response = await handleApi(request, store, now);
     res.writeHead(response.status, Object.fromEntries(response.headers));
     return res.end(await response.text());

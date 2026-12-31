@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "title": "The Kids' Tech and Science Times",
+  "shorter": true,
+  "note": "Sample paper for the local demo. Three stories about things that are always true, not news.",
+  "stories": [
+    {
+      "n": 1,
+      "headline": "An Octopus Can Taste With Its Arms",
+      "deck": "Its suckers do much more than hold on.",
+      "desk": "Science Desk",
+      "paragraphs": [
+        "An octopus has eight arms, and each one is lined with suckers. Those suckers grip rocks and shells, but they also do something surprising. They can taste. Scientists found that the suckers carry special sensors that notice chemicals, a little like taste buds on your tongue [1].",
+        "That means an octopus can poke an arm into a crack in a rock and know whether a crab is hiding there, without even looking. The arm feels and tastes at the same time.",
+        "The arms are clever in another way too. About two out of every three nerve cells in an octopus are in its arms, not its head [1]. Each arm can make some small choices on its own, like which way to curl, while the brain plans the big picture.",
+        "Scientists who build soft robots study octopus arms closely. A robot arm that can bend anywhere and sense what it touches could help with delicate jobs, like picking fruit without bruising it."
+      ],
+      "question": {
+        "prompt": "How can an octopus find a crab hiding in a crack without seeing it?",
+        "choices": ["It listens for the crab's heartbeat", "Its suckers can taste chemicals from the crab", "It sprays ink into the crack", "It waits until the crab gets hungry"],
+        "answer": 1,
+        "why": "The story says octopus suckers carry sensors that notice chemicals, so an arm can taste that a crab is there."
+      }
+    },
+    {
+      "n": 2,
+      "headline": "Why the Moon Changes Shape",
+      "deck": "The Moon is not really shrinking or growing.",
+      "desk": "Science Desk",
+      "paragraphs": [
+        "Some nights the Moon is a full circle. Other nights it is a thin curve, and some nights you cannot see it at all. The Moon itself never changes shape. What changes is how much of its sunny side we can see [2].",
+        "The Sun always lights up half of the Moon, the half facing the Sun. As the Moon travels around Earth, about once a month, we look at that lit half from different angles.",
+        "When the Moon is on the far side of Earth from the Sun, we see the whole lit half. That is a full moon. When the Moon is between Earth and the Sun, the lit half faces away from us, and we see almost nothing. That is a new moon.",
+        "In between, we see part of the lit half. A thin curve is called a crescent. Try it at home with a lamp and a ball, and walk the ball in a circle around your head."
+      ],
+      "question": {
+        "prompt": "Why do we see a full moon on some nights?",
+        "choices": ["The Moon grows bigger once a month", "Clouds move away from the Moon", "We can see the whole half of the Moon that the Sun lights up", "The Moon makes its own light at night"],
+        "answer": 2,
+        "why": "The Sun always lights half the Moon, and at full moon we are looking straight at that whole lit half."
+      }
+    },
+    {
+      "n": 3,
+      "headline": "How Your Phone Knows Where Your Finger Is",
+      "deck": "A touchscreen feels a tiny bit of electricity in your body.",
+      "desk": "Technology Desk",
+      "paragraphs": [
+        "Tap a phone screen and it knows exactly where you touched. It is not feeling how hard you press. Most phone screens notice electricity instead [3].",
+        "Under the glass is a grid of see-through wires carrying a tiny electric charge. Your body can carry a little electricity too. When your fingertip comes close, it pulls on the charge in the wires right under it. The phone checks the grid many times a second and finds the spot that changed.",
+        "That is why a regular glove stops the screen from working. The cloth does not carry electricity, so the screen cannot feel your finger. Special touchscreen gloves have threads that carry electricity sewn into the fingertips.",
+        "A stylus for a phone works the same way. Its tip is made of a material that carries electricity, so the screen treats it like a finger."
+      ],
+      "question": {
+        "prompt": "Why does a phone screen not work through a regular glove?",
+        "choices": ["The glove is too soft to press the glass", "The cloth does not carry electricity, so the screen cannot feel the finger", "The glove makes the finger too cold", "The screen only works with a stylus"],
+        "answer": 1,
+        "why": "The screen feels the tiny bit of electricity your finger carries, and regular cloth blocks it."
+      }
+    }
+  ],
+  "wordLab": [
+    { "word": "sensor", "meaning": "a part that notices something, like light, heat or chemicals" },
+    { "word": "crescent", "meaning": "a thin curved shape, like the Moon on some nights" },
+    { "word": "stylus", "meaning": "a pen-shaped tool for tapping or drawing on a screen" }
+  ],
+  "thinkingQuestion": "If you could give a robot one octopus superpower, which would you pick and what job would the robot do?",
+  "references": [
+    { "n": 1, "title": "Octopus biology overview", "source": "sample", "url": "" },
+    { "n": 2, "title": "Moon phases explained", "source": "sample", "url": "" },
+    { "n": 3, "title": "How capacitive touchscreens work", "source": "sample", "url": "" }
+  ]
+}

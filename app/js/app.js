@@ -4,14 +4,16 @@
 //   #/day/2026-12-03       one day
 //   #/english/2026-12-03   a worksheet (also #/math/..., #/spelling/...)
 //   #/practice/<id>        a random review of old spelling words
+//   #/news/2026-12-03      that day's Kids Tech Times (#/news/<date>/<n> for one story)
 
 import { el, clear, lsGet, lsSet, api, prettyDate, shortDate, dowShort, dayNum, monthShort } from "./util.js";
 import { renderSheet } from "./player.js";
 import { renderSpelling } from "./spelling.js";
+import { renderPaper, renderStory } from "./news.js";
 
 const app = document.getElementById("app");
 const SUBJECT_NAME = { english: "Morning English", math: "Morning Math", spelling: "Spelling" };
-const SUBJECT_COLOR = { english: "#0f6e6a", math: "#2f5fb3", spelling: "#b4532a" };
+const SUBJECT_COLOR = { english: "#0f6e6a", math: "#2f5fb3", spelling: "#b4532a", news: "#4a5663" };
 let status = null;
 
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
@@ -24,12 +26,16 @@ async function route() {
   document.body.classList.remove("has-kbd");
   window.scrollTo(0, 0);
   if (!lsGet("appKey")) return setup();
-  const [, kind, date] = (location.hash || "#/").slice(1).split("/");
+  const [, kind, date, extra] = (location.hash || "#/").slice(1).split("/");
   try {
     if (kind === "day" && date) return await dayView(date);
     if (kind === "spelling" && date) {
       document.body.dataset.subject = "spelling";
       return await renderSpelling(app, date, { backTo: `#/day/${date}` });
+    }
+    if (kind === "news" && date) {
+      document.body.dataset.subject = "news";
+      return extra ? await renderStory(app, date, extra) : await renderPaper(app, date);
     }
     if (kind === "practice" && date) {
       document.body.dataset.subject = "spelling";
@@ -243,6 +249,26 @@ async function dayView(date) {
         st.textContent = answered ? `${answered} of ${n} answered.` : `${n} questions.`;
         go.textContent = answered ? "Keep going" : "Start";
       }
+    }).catch((e) => { st.textContent = e.message; });
+  }
+
+  // The daily paper. Separate from the streak and the day colours.
+  if (d.offered && d.offered.news) {
+    const c = el("button", "sheetcard");
+    c.style.setProperty("--c", SUBJECT_COLOR.news);
+    const left = el("div");
+    left.appendChild(el("b", null, "Kids Tech Times"));
+    const st = el("span", "st", "Loading.");
+    left.appendChild(st);
+    c.appendChild(left);
+    const go = el("span", "go", "");
+    c.appendChild(go);
+    app.appendChild(c);
+    c.addEventListener("click", () => (location.hash = `#/news/${date}`));
+    api(`news/${date}`).then((p) => {
+      if (p.read === p.total) { st.textContent = `All ${p.total} stories read. ${p.right} of ${p.total} questions right.`; go.textContent = "Look back"; }
+      else if (!p.editable) { st.textContent = `${p.read} of ${p.total} stories read.`; go.textContent = "Read"; }
+      else { st.textContent = p.read ? `${p.read} of ${p.total} stories read.` : `${p.total} stories today.`; go.textContent = p.read ? "Keep reading" : "Read"; }
     }).catch((e) => { st.textContent = e.message; });
   }
 }

@@ -8,9 +8,10 @@
 //   progressGet(key) / progressPut(key, obj) / progressDel(key)
 
 import { todayET, minutesNowET, isEditable, weekClosed, mondayOf, addDays, CUTOFF_HOUR, CUTOFF_MINUTE } from "./time.js";
-import { grade, reveal, stripQuestion, buildResult } from "./grade.js";
+import { grade, reveal, stripQuestion, buildResult, gradeNews, newsReveal, stripNewsQuestion } from "./grade.js";
 import { checkSpelling, buildSpellingResult, wordDone } from "./spelling.js";
 import { pickRandomOld, RANDOM_SIZE } from "./srs.js";
+import { NEWS, minSeconds, wordCount, SLACK_SECONDS, emptyProgress, progressFromResult, buildNewsResult } from "./news.js";
 
 // English and Math decide the day colour and the streak. Spelling is separate.
 export const SUBJECTS = ["english", "math"];
@@ -72,6 +73,7 @@ async function buildStatus(store, now) {
     const [sets, results] = await Promise.all([store.listDates(s, "sets"), store.listDates(s, "results")]);
     lists[s] = { sets: new Set(sets), results: new Set(results) };
   }
+  const newsSets = new Set(await store.listDates(NEWS, "sets"));
   const allSetDates = SUBJECTS.flatMap((s) => [...lists[s].sets]).sort();
   const thisMonday = mondayOf(today);
   let start = addDays(thisMonday, -7 * (HISTORY_WEEKS - 1));
@@ -86,6 +88,7 @@ async function buildStatus(store, now) {
       offered[s] = lists[s].sets.has(d);
       done[s] = lists[s].results.has(d);
     }
+    offered.news = newsSets.has(d);
     days.push({ date: d, state: dayState(offered, done), offered, done, editable: isEditable(d, now) });
   }
   const pad = (n) => String(n).padStart(2, "0");
@@ -285,6 +288,85 @@ async function finishPractice(store, id, body, now) {
   return { result };
 }
 
+// ---------- Kids Tech Times ----------
+// One question per story, shown once he has scrolled to the end and spent
+// minSeconds on it. The answer marks the story read. Only the first answer
+// counts. The result file is rewritten after every answer, so the Sunday
+// email sees partial days too.
+
+async function loadNews(store, date) {
+  const set = await store.getJson(NEWS, "sets", date);
+  if (!set || !Array.isArray(set.stories)) throw new HttpError(404, "No paper for that day.");
+  const result = await store.getJson(NEWS, "results", date);
+  const progress = (await store.progressGet(`news:${date}`)) || (result ? progressFromResult(set, result) : emptyProgress(set));
+  return { set, result, progress };
+}
+
+async function getNews(store, date, now) {
+  const { set, progress } = await loadNews(store, date);
+  const editable = isEditable(date, now);
+  const stories = set.stories.map((st, i) => {
+    const p = progress.stories[i] || {};
+    const read = p.answeredAt != null;
+    const q = st.question;
+    return {
+      n: i + 1, headline: st.headline, deck: st.deck, desk: st.desk, paragraphs: st.paragraphs,
+      words: wordCount(st), minSeconds: minSeconds(st),
+      question: q ? stripNewsQuestion(q) : null,
+      opened: p.openedAt != null, read,
+      given: read ? p.given : null, correct: read ? p.correct : null,
+      // the answer only once he has answered, or the week is closed
+      reveal: q && (read || !editable) ? newsReveal(q) : null,
+    };
+  });
+  return {
+    date, editable, title: set.title, shorter: !!set.shorter, note: set.note || "",
+    stories, wordLab: set.wordLab || [], thinkingQuestion: set.thinkingQuestion || "",
+    references: (set.references || []).map((r) => ({ n: r.n, title: r.title, source: r.source || "" })),
+    read: stories.filter((s) => s.read).length, right: stories.filter((s) => s.correct).length, total: stories.length,
+  };
+}
+
+function storyIndex(set, n) {
+  const i = Number(n) - 1;
+  if (!set.stories[i]) throw new HttpError(400, "No such story.");
+  return i;
+}
+
+async function openNews(store, date, body, now) {
+  if (!isEditable(date, now)) return { ok: true, closed: true };
+  const { set, progress } = await loadNews(store, date);
+  const i = storyIndex(set, body.n);
+  if (!progress.stories[i].openedAt) {
+    progress.stories[i].openedAt = now.toISOString();
+    await store.progressPut(`news:${date}`, progress);
+  }
+  return { ok: true };
+}
+
+async function answerNews(store, date, body, now) {
+  if (!isEditable(date, now)) throw new HttpError(409, "This week is closed.");
+  const { set, progress } = await loadNews(store, date);
+  const i = storyIndex(set, body.n);
+  const st = set.stories[i], p = progress.stories[i], q = st.question;
+  if (!q) throw new HttpError(400, "This story has no question.");
+  if (p.answeredAt) return { correct: p.correct, given: p.given, reveal: newsReveal(q), repeat: true };
+  const opened = p.openedAt ? Date.parse(p.openedAt) : null;
+  if (opened == null || (now.getTime() - opened) / 1000 < minSeconds(st) - SLACK_SECONDS) {
+    throw new HttpError(409, "Finish reading the story first.");
+  }
+  const g = gradeNews(q, body.given);
+  const secs = Number(body.seconds);
+  Object.assign(p, {
+    answeredAt: now.toISOString(), given: g.stored.given, correct: g.correct,
+    seconds: Number.isFinite(secs) && secs >= 0 ? Math.min(Math.round(secs), 3600) : null,
+    late: date !== todayET(now),
+  });
+  await store.progressPut(`news:${date}`, progress);
+  await store.putJson(NEWS, "results", date, buildNewsResult(set, progress, now.toISOString()));
+  return { correct: g.correct, given: g.stored.given, reveal: g.reveal };
+}
+
 // ---------- router ----------
 
 export async function handleApi(request, store, now = new Date(), rand = Math.random) {
@@ -301,6 +383,14 @@ export async function handleApi(request, store, now = new Date(), rand = Math.ra
       if (request.method === "GET" && parts.length === 2) return json(await getPractice(store, id));
       if (request.method === "POST" && parts[2] === "check") return json(await checkPractice(store, id, await request.json()));
       if (request.method === "POST" && parts[2] === "finish") return json(await finishPractice(store, id, await request.json(), now));
+      throw new HttpError(404, "Not found.");
+    }
+    if (parts[0] === NEWS) {
+      const date = parts[1];
+      if (!isDate(date)) throw new HttpError(404, "Not found.");
+      if (request.method === "GET" && parts.length === 2) return json(await getNews(store, date, now));
+      if (request.method === "POST" && parts[2] === "open") return json(await openNews(store, date, await request.json(), now));
+      if (request.method === "POST" && parts[2] === "answer") return json(await answerNews(store, date, await request.json(), now));
       throw new HttpError(404, "Not found.");
     }
     const [action, subject, date] = parts;

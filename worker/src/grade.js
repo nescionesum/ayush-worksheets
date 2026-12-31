@@ -75,6 +75,20 @@ export function gradeMath(q, given) {
   return { stored, reveal: mathReveal(q), correct: stored.correct };
 }
 
+// ---------- Kids Tech Times (one question per story) ----------
+export function newsReveal(q) {
+  return { answer: q.answer, answerText: `${LETTERS[q.answer]}, ${q.choices[q.answer]}`, why: q.why };
+}
+export function gradeNews(q, given) {
+  const choice = Number(given);
+  const correct = Number.isInteger(choice) && choice === q.answer;
+  return { stored: { given: choice, correct }, reveal: newsReveal(q), correct };
+}
+// The question as the phone may see it before answering.
+export function stripNewsQuestion(q) {
+  return { prompt: q.prompt, choices: q.choices };
+}
+
 // ---------- shared ----------
 export function grade(subject, q, given) {
   return subject === "english" ? gradeEnglish(q, given) : gradeMath(q, given);
