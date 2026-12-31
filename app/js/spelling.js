@@ -50,8 +50,13 @@ function keyboard(press) {
   return kb;
 }
 
+// opts.practiceId set: a random review of old words (its own API routes, no day).
 export async function renderSpelling(root, date, opts) {
-  const sheet = await api(`sheet/spelling/${date}`);
+  const pid = opts.practiceId;
+  const paths = pid
+    ? { sheet: `practice/${pid}`, check: `practice/${pid}/check`, finish: `practice/${pid}/finish` }
+    : { sheet: `sheet/spelling/${date}`, check: `check/spelling/${date}`, finish: `finish/spelling/${date}` };
+  const sheet = await api(paths.sheet);
   const words = sheet.set.words;
   const attempts = sheet.attempts.map((a) => (a ? a.slice() : []));
   let result = sheet.result;
@@ -72,10 +77,11 @@ export async function renderSpelling(root, date, opts) {
   tools.appendChild(back);
   head.appendChild(tools);
   const tr = el("div", "titlerow");
-  tr.appendChild(el("h1", null, "Spelling"));
-  tr.appendChild(el("span", "datestamp", prettyDate(date)));
+  tr.appendChild(el("h1", null, pid ? "Review old words" : "Spelling"));
+  tr.appendChild(el("span", "datestamp", prettyDate(sheet.date || date)));
   head.appendChild(tr);
-  if (sheet.set.unit) head.appendChild(el("p", "note", sheet.set.unit));
+  if (pid) head.appendChild(el("p", "note", "Words from earlier lists. Just for practice: it does not change the streak."));
+  else if (sheet.set.unit) head.appendChild(el("p", "note", sheet.set.unit));
   const pips = el("div", "progress");
   pips.setAttribute("aria-hidden", "true");
   head.appendChild(pips);
@@ -107,7 +113,7 @@ export async function renderSpelling(root, date, opts) {
     clear(stage);
     drawPips(i);
     const doneCount = words.filter((_, k) => isDone(k)).length;
-    stage.appendChild(el("span", "eyebrow", `Word ${doneCount + 1} of ${words.length}${tryNo > 1 ? ` · try ${tryNo} of ${MAX_TRIES}` : ""}${w.kind === "review" ? " · review" : ""}`));
+    stage.appendChild(el("span", "eyebrow", `Word ${doneCount + 1} of ${words.length}${tryNo > 1 ? ` · try ${tryNo} of ${MAX_TRIES}` : ""}${w.kind === "review" && !pid ? " · review" : ""}`));
 
     const hear = el("button", "btn hear", "Hear the word");
     hear.type = "button";
@@ -157,7 +163,7 @@ export async function renderSpelling(root, date, opts) {
       if (busy || !inp.value.trim()) return;
       busy = true; check.disabled = true; check.textContent = "Checking";
       try {
-        const r = await api(`check/spelling/${date}`, { n: i + 1, given: inp.value });
+        const r = await api(paths.check, { n: i + 1, given: inp.value });
         if (!r.repeat) attempts[i].push(inp.value.trim());
         busy = false;
         showVerdict(i, inp.value.trim(), r);
@@ -205,7 +211,7 @@ export async function renderSpelling(root, date, opts) {
       clear(stage);
       stage.appendChild(el("p", "note", "Saving."));
       try {
-        result = (await api(`finish/spelling/${date}`, {})).result;
+        result = (await api(paths.finish, {})).result;
       } catch (e) {
         clear(stage);
         stage.appendChild(el("p", "error", e.message));
@@ -228,6 +234,12 @@ export async function renderSpelling(root, date, opts) {
       line.appendChild(el("span", "bignum", `${result.score}/${result.total}`));
       line.appendChild(el("span", "note", "right on the first try"));
       stage.appendChild(line);
+      if (pid && opts.onAgain) {
+        const again = el("button", "btn ghost", "Another set of old words");
+        again.type = "button";
+        again.addEventListener("click", opts.onAgain);
+        stage.appendChild(again);
+      }
     } else {
       stage.appendChild(el("span", "eyebrow", "Closed"));
       stage.appendChild(el("p", "note", "This one was not finished, and the week is over."));
@@ -237,7 +249,7 @@ export async function renderSpelling(root, date, opts) {
       const row = el("div", "skillrow");
       const left = el("div", "skillname");
       left.appendChild(document.createTextNode(w.word));
-      if (w.kind === "review") { left.appendChild(document.createTextNode(" ")); left.appendChild(el("span", "chip", "review")); }
+      if (w.kind === "review" && !pid) { left.appendChild(document.createTextNode(" ")); left.appendChild(el("span", "chip", "review")); }
       row.appendChild(left);
       const a = attempts[i];
       let status = "not done";

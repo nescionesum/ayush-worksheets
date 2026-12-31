@@ -5,6 +5,7 @@ Ayush's Morning English and Morning Math, as an app on his phone.
 - Home screen: current and longest streak, this week's seven days, and a history grid. Blue means both worksheets are done, orange means still to do, half and half means one is done.
 - Tap a day to open its worksheets. Days in the current week can be finished until Sunday 7:52 PM, when the weekly summary goes out.
 - Answers are checked by the server. Only the first answer counts.
+- Spelling: a daily list of new words plus review words picked by spaced repetition (each word comes back after 1, 3, 7, 14, 30, 60, then 120 days while he keeps getting it right). "Review old words" on the home screen gives 10 random old words any time, just for practice.
 
 See `CLAUDE.md` for how it works inside.
 

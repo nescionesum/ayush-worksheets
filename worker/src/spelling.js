@@ -6,6 +6,8 @@
 //   {date, unit, words: [{word, sentence, kind: "new" | "review"}]}
 // Result    data/spelling/results/YYYY-MM-DD.json
 //   {date, unit, score, total, words: [{word, kind, attempts: [..], firstTry, gotIt}], completedAt, source, late}
+// Random review results go to data/spelling/practice/<id>.json (see core.js);
+// which words are due for review is worked out in srs.js.
 
 export const MAX_TRIES = 3;
 

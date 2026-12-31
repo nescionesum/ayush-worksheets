@@ -2,7 +2,8 @@
 // Routes live in the address hash so Android's back button works:
 //   #/                     home
 //   #/day/2026-12-03       one day
-//   #/english/2026-12-03   a worksheet (also #/math/...)
+//   #/english/2026-12-03   a worksheet (also #/math/..., #/spelling/...)
+//   #/practice/<id>        a random review of old spelling words
 
 import { el, clear, lsGet, lsSet, api, prettyDate, shortDate, dowShort, dayNum, monthShort } from "./util.js";
 import { renderSheet } from "./player.js";
@@ -30,6 +31,10 @@ async function route() {
       document.body.dataset.subject = "spelling";
       return await renderSpelling(app, date, { backTo: `#/day/${date}` });
     }
+    if (kind === "practice" && date) {
+      document.body.dataset.subject = "spelling";
+      return await renderSpelling(app, null, { backTo: "#/", practiceId: date, onAgain: startPractice });
+    }
     if ((kind === "english" || kind === "math") && date) {
       document.body.dataset.subject = kind;
       return await renderSheet(app, kind, date, { backTo: `#/day/${date}`, title: SUBJECT_NAME[kind] });
@@ -50,6 +55,18 @@ function showError(msg) {
   b.addEventListener("click", route);
   c.appendChild(b);
   app.appendChild(c);
+}
+
+// Starts (or picks up) a random review of old spelling words.
+async function startPractice() {
+  try {
+    const r = await api("practice/start", {});
+    const target = `#/practice/${r.id}`;
+    if (location.hash === target) route(); else location.hash = target;
+  } catch (e) {
+    if (e.status === 401) { lsSet("appKey", ""); return setup("That app key did not work."); }
+    showError(e.message);
+  }
 }
 
 // ---------- first open ----------
@@ -104,6 +121,17 @@ async function home() {
   wk.appendChild(row);
   wk.appendChild(el("p", "note", "Tap a day to open its worksheets."));
   app.appendChild(wk);
+
+  // extra practice, any time
+  const pr = el("button", "sheetcard");
+  pr.style.setProperty("--c", SUBJECT_COLOR.spelling);
+  const prl = el("div");
+  prl.appendChild(el("b", null, "Review old words"));
+  prl.appendChild(el("span", "st", "10 spelling words from earlier lists. Just for practice."));
+  pr.appendChild(prl);
+  pr.appendChild(el("span", "go", "Start"));
+  pr.addEventListener("click", () => { pr.disabled = true; startPractice(); });
+  app.appendChild(pr);
 
   // history grid: columns are weeks, rows are Monday to Sunday
   const hist = el("div", "card");

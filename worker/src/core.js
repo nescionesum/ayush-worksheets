@@ -7,9 +7,10 @@
 //   putJson(subject, kind, date, obj)   -> void
 //   progressGet(key) / progressPut(key, obj) / progressDel(key)
 
-import { todayET, isEditable, weekClosed, mondayOf, addDays, CUTOFF_HOUR, CUTOFF_MINUTE } from "./time.js";
+import { todayET, minutesNowET, isEditable, weekClosed, mondayOf, addDays, CUTOFF_HOUR, CUTOFF_MINUTE } from "./time.js";
 import { grade, reveal, stripQuestion, buildResult } from "./grade.js";
 import { checkSpelling, buildSpellingResult, wordDone } from "./spelling.js";
+import { pickRandomOld, RANDOM_SIZE } from "./srs.js";
 
 // English and Math decide the day colour and the streak. Spelling is separate.
 export const SUBJECTS = ["english", "math"];
@@ -200,14 +201,107 @@ async function getSpelling(store, date, now) {
   };
 }
 
+// ---------- random review of old spelling words ----------
+// Extra practice he starts himself from the home screen. Not tied to a day,
+// never closes, and does not count for the streak or the day colours.
+// Words come from data/spelling/meta/srs.json (written each morning by the
+// daily task). A miss here sends the word back to the 1-day gap; a right
+// answer does not move it forward early (see srs.js).
+// Result file: data/spelling/practice/<id>.json, with mode "random".
+
+const OPEN_KEY = "practice:open";
+const isPracticeId = (s) => /^\d{4}-\d{2}-\d{2}-\d{6}$/.test(s || "");
+
+function newPracticeId(now) {
+  const m = minutesNowET(now);
+  const pad = (n) => String(n).padStart(2, "0");
+  return `${todayET(now)}-${pad(Math.floor(m / 60))}${pad(m % 60)}${pad(now.getUTCSeconds())}`;
+}
+
+async function startPractice(store, now, rand) {
+  const openId = await store.progressGet(OPEN_KEY);
+  if (openId && openId.id && (await store.progressGet(`practice:${openId.id}`))) return { id: openId.id, resumed: true };
+  const meta = await store.getJson("spelling", "meta", "srs");
+  const picked = meta ? pickRandomOld(meta.words || [], todayET(now), RANDOM_SIZE, rand) : [];
+  if (!picked.length) throw new HttpError(404, "No old words to review yet.");
+  let id = newPracticeId(now);
+  for (let k = 1; (await store.getJson("spelling", "practice", id)) || (await store.progressGet(`practice:${id}`)); k++) {
+    id = newPracticeId(new Date(now.getTime() + k * 1000));
+  }
+  const set = {
+    date: todayET(now), id, mode: "random", unit: "Random review of old words",
+    words: picked.map((w) => ({ word: w.word, sentence: w.sentence, kind: "review" })),
+  };
+  await store.progressPut(`practice:${id}`, { set, attempts: set.words.map(() => []) });
+  await store.progressPut(OPEN_KEY, { id });
+  return { id, resumed: false };
+}
+
+async function loadPractice(store, id) {
+  const result = await store.getJson("spelling", "practice", id);
+  const progress = result ? null : await store.progressGet(`practice:${id}`);
+  if (!result && !progress) throw new HttpError(404, "That review is gone. Start a new one.");
+  return { result, progress };
+}
+
+async function getPractice(store, id) {
+  const { result, progress } = await loadPractice(store, id);
+  const set = result
+    ? { date: result.date, id, mode: "random", unit: result.unit, words: result.words.map((w) => ({ word: w.word, sentence: w.sentence || "", kind: "review" })) }
+    : progress.set;
+  return {
+    subject: "spelling", mode: "random", id, date: set.date,
+    editable: !result, completed: !!result, set,
+    attempts: result ? result.words.map((w) => w.attempts) : progress.attempts,
+    result: result ? { score: result.score, total: result.total, felt: result.felt } : null,
+  };
+}
+
+async function checkPractice(store, id, body) {
+  const { result, progress } = await loadPractice(store, id);
+  if (result) throw new HttpError(409, "Already finished.");
+  const r = checkSpelling(progress.set, progress, body.n, body.given);
+  if (r.error) throw new HttpError(400, r.error);
+  if (!r.repeat) await store.progressPut(`practice:${id}`, progress);
+  return r;
+}
+
+async function finishPractice(store, id, body, now) {
+  const { result: done, progress } = await loadPractice(store, id);
+  if (done) throw new HttpError(409, "Already finished.");
+  const set = progress.set;
+  if (set.words.some((w, i) => !wordDone(w.word, progress.attempts[i]))) throw new HttpError(400, "Finish every word first.");
+  const felt = ["hard", "right", "easy"].includes(body.felt) ? body.felt : null;
+  const base = buildSpellingResult(set, progress, felt, todayET(now), now.toISOString());
+  const result = {
+    ...base, id, mode: "random",
+    words: base.words.map((w, i) => ({ ...w, sentence: set.words[i].sentence })),
+  };
+  delete result.late;
+  await store.putJson("spelling", "practice", id, result);
+  await store.progressDel(`practice:${id}`);
+  const open = await store.progressGet(OPEN_KEY);
+  if (open && open.id === id) await store.progressDel(OPEN_KEY);
+  return { result };
+}
+
 // ---------- router ----------
 
-export async function handleApi(request, store, now = new Date()) {
+export async function handleApi(request, store, now = new Date(), rand = Math.random) {
   const url = new URL(request.url);
   const parts = url.pathname.replace(/^\/api\/?/, "").split("/").filter(Boolean);
   try {
     if (request.method === "GET" && parts[0] === "status") {
       return json(await buildStatus(store, now));
+    }
+    if (parts[0] === "practice") {
+      if (request.method === "POST" && parts[1] === "start" && parts.length === 2) return json(await startPractice(store, now, rand));
+      const id = parts[1];
+      if (!isPracticeId(id)) throw new HttpError(404, "Not found.");
+      if (request.method === "GET" && parts.length === 2) return json(await getPractice(store, id));
+      if (request.method === "POST" && parts[2] === "check") return json(await checkPractice(store, id, await request.json()));
+      if (request.method === "POST" && parts[2] === "finish") return json(await finishPractice(store, id, await request.json(), now));
+      throw new HttpError(404, "Not found.");
     }
     const [action, subject, date] = parts;
     if (!ALL_SUBJECTS.includes(subject) || !isDate(date)) throw new HttpError(404, "Not found.");

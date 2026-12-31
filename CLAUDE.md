@@ -11,6 +11,8 @@ Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his 
   - Spelling sets come from the "Spelling daily set" task (4:53 AM). The "Ayush weekly practice PDF" task (Sun 8:21 PM) saves a packet to Google Drive "Ayu Worksheets" and emails V and Kavya.
   - `data/<subject>/results/YYYY-MM-DD.json` written by the Worker when he presses Finish. Same shape the old Claude pages wrote, plus `source: "app"` and `late: true|false`.
   - `data/spelling/sets|results/` spelling sets `{date, unit, words:[{word, sentence, kind}]}` and results (see `worker/src/spelling.js`).
+  - `data/spelling/practice/<YYYY-MM-DD-HHMMSS>.json` results of "Review old words" (random review), same shape as spelling results plus `id`, `mode: "random"` and each word's `sentence`, no `late`.
+  - `data/spelling/meta/srs.json` each word's spaced-repetition step, written each morning by the spelling task with `node scripts/spelling-plan.js --write`. The Worker reads it to pick random review words.
   - `data/<subject>/meta/*.json` difficulty levels (English) and skill tracking (Math), owned by the 5 AM tasks.
 - Half-finished worksheets live in Workers KV (`PROGRESS`) until Finish.
 - The weekly summary email (Sundays 7:52 PM ET) still reads the old Claude page databases, which the sync keeps current. It does not include spelling yet.
@@ -23,14 +25,17 @@ Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his 
 - Late days count the same as on-time days.
 - Only the first answer to each question counts. No redo after finishing.
 - Streak: each fully done day adds one; unfinished days in the open week do not break it yet; once the week closes, any unfinished day breaks it; days with no worksheet are skipped.
-- Spelling is a third activity, separate from the streak and day colours. The phone says word, sentence, word; he types it; feedback after each word. A missed word comes back at the end, at most 3 tries in all. Score = first-try correct. Words come from Kavya's list in the Todoist task "Ayush: spelling (Unit N)": that day's new words plus review of earlier words, weighted to past misses. After the list's last day, daily review of missed words until the next sheet.
+- Spelling is a third activity, separate from the streak and day colours. The phone says word, sentence, word; he types it; feedback after each word. A missed word comes back at the end, at most 3 tries in all. Score = first-try correct. Words come from Kavya's list in the Todoist task "Ayush: spelling (Unit N)": that day's new words plus review words.
+- Spelling review uses spaced repetition (agreed with V, Dec 31 2026; logic only in `worker/src/srs.js`). Steps with gaps of 1, 3, 7, 14, 30, 60, 120 days, then learned. Right on the first try once the gap is up: next step. Right early: no change. Wrong on the first try: back to the 1-day step (shaky). Gaps are spread about 15% either way, decided by the word so it is the same every run. A daily list has shaky words first (at most 10), then at most 5 spaced words that are due, oldest first; the rest wait. Words from all past units stay in the ladder. A day with nothing due has no spelling list.
+- "Review old words" on the home screen: 10 random words he has practiced before, favouring ones not seen for a while; skips shaky words. Any time, as often as he likes, no effect on the streak. A miss sends the word back to the 1-day step; a right answer never moves it up early.
 - Android only for now. iPad maybe later (the PWA already works in Safari).
 
 ## Commands
 
 - `npm run demo` local copy with sample data at http://localhost:8787 (app key `dev`).
 - `npm run dev` same, but against the real `data/` folder.
-- `npm test` date, streak and grading tests.
+- `npm test` date, streak, grading and spaced-repetition tests.
+- `node scripts/spelling-plan.js [--exclude w1,w2] [--write]` today's due spelling review words.
 - `npm run deploy` deploy the Worker (needs Cloudflare login; see README).
 
 ## Conventions
