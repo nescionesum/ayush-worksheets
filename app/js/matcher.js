@@ -5,12 +5,13 @@
 // that text up with the story and decides which words were read.
 //
 // Rules:
-//  - Words are judged in order. The first word that was skipped or said wrong
-//    stops the reader there, even if the words after it were right.
+//  - Nothing stops the reader. A word he read past without saying right is a miss.
+//    Going back and reading it right fixes it.
+//  - Moving past a word needs proof: enough words after it read right.
 //  - Names and numbers are judged loosely, because the speech model often
 //    spells names its own way and writes numbers several ways. A name still has
 //    to sound roughly right: "Je, je" is not "Jezero".
-//  - A missing or swapped "a", "an" or "the" does not stop the reader once the
+//  - A missing or swapped "a", "an" or "the" is not a miss once the
 //    next word is right. The model mixes those up by itself too often.
 //  - "It's" and "it is" count as the same, and so do other short forms.
 
@@ -131,7 +132,8 @@ export function heardWords(text) {
 function matchScore(e, h, j, k) {
   const first = h[j];
   const joined = k === 1 ? first : h.slice(j, j + k).join("");
-  if (sameWord(e.norm, joined)) return 2 - 0.05 * (k - 1);
+  // "a" and "the" are everywhere, so matching one proves little
+  if (sameWord(e.norm, joined)) return (ARTICLES.has(e.norm) ? 1 : 2) - 0.05 * (k - 1);
   if (k === 2 && SHORT.get(`${first} ${h[j + 1]}`) === e.norm) return 1.95;
   if (e.kind === "number") {
     if (!isNumberish(first) || !isNumberish(h[j + k - 1])) return null;
@@ -152,14 +154,13 @@ const LOOK_BACK = 25, LOOK_AHEAD = 12, MAX_JOIN = 8;
 
 // Lines up heard text with the story.
 //   cursor   index of the next word to read
-// Returns { cursor, missed, tried, heardAs, passed }
-//   cursor   where the reader is now (never goes backward)
-//   missed   index of the word that stopped him, or null
+// Returns { tried, reads, wrong, tail }
 //   tried    false when nothing in the text looked like reading the story
-//   passed   true when he missed a word and kept reading past it
-//   heardAs  what was heard where the missed word should be ("" = nothing)
+//   reads    indexes of the story words read right, in order (may be before the cursor)
+//   wrong    Map index -> what was heard in its place ("" = nothing)
+//   tail     what was heard after the last right word, or "" (a try at the next word)
 export function follow(words, cursor, text, { partial = false } = {}) {
-  const none = { cursor, missed: null, tried: false, heardAs: "", passed: false };
+  const none = { tried: false, reads: [], wrong: new Map(), tail: "" };
   const h = heardWords(text);
   // The last word of unfinished speech may be cut in half.
   if (partial) h.pop();
@@ -212,99 +213,114 @@ export function follow(words, cursor, text, { partial = false } = {}) {
   // More than a few words with little in common with the story is just talking.
   if (m > 3 && reads.length < m * 0.25) return none;
   // One to three words that do not match are a try at the next word.
-  if (!reads.length) return { ...none, missed: cursor, tried: true, heardAs: h.join(" ") };
+  if (!reads.length) return { ...none, tried: true, tail: h.join(" ") };
   const last = path.lastIndexOf(reads[reads.length - 1]);
 
-  let at = cursor;
+  const got = [], wrong = new Map();
   for (let x = 0; x <= last; x++) {
-    const p = path[x];
-    if (lo + p.i2 <= cursor || p.op === "extra") continue;
-    const idx = lo + p.i;
-    if (p.op === "read" || (p.op !== "extra" && ARTICLES.has(words[idx].norm))) { at = lo + p.i2; continue; }
-    const before = path[x - 1];
-    const heardAs = p.op === "wrong" ? h[p.j] : before && before.op === "extra" ? h[before.j] : "";
-    return { cursor: idx, missed: idx, tried: true, heardAs, passed: true };
+    const p = path[x], before = path[x - 1];
+    if (p.op === "read") for (let i = p.i; i < p.i2; i++) got.push(lo + i);
+    else if (p.op === "wrong") wrong.set(lo + p.i, h[p.j]);
+    else if (p.op === "skipped") wrong.set(lo + p.i, before && before.op === "extra" ? h[before.j] : "");
   }
-  // Words left over after the last match: he tried the next word and it came out wrong.
-  const tail = h.slice(path[last].j2);
-  const reached = lo + path[last].i2 >= cursor;
-  if (tail.length && reached && at < words.length) {
-    const recent = new Set(words.slice(Math.max(0, at - 12), at).map((w) => w.norm));
-    if (!tail.every((w) => recent.has(w))) return { cursor: at, missed: at, tried: true, heardAs: tail.join(" "), passed: false };
-  }
-  return { cursor: at, missed: null, tried: true, heardAs: "", passed: false };
+  // Words left over after the last match. Repeating what he just read is not a try.
+  const tail = h.slice(path[last].j2), at = got[got.length - 1] + 1;
+  const recent = new Set(words.slice(Math.max(0, at - 12), at).map((w) => w.norm));
+  return { tried: true, reads: got, wrong, tail: tail.every((w) => recent.has(w)) ? "" : tail.join(" ") };
 }
 
-// One reading of one story. Feed it text; it keeps the place.
-// A word gets two tries. The first miss stops him there. If the second try is
-// wrong too, the word is marked red and the reader moves on by itself.
+// One reading of one story. Feed it text; it keeps the place and never stops him.
 export class Reading {
   constructor(paragraphs) {
     this.words = prepareStory(paragraphs);
-    this.cursor = 0;      // next word to read
-    this.preview = 0;     // highlight while he is still talking
-    this.goBack = null;   // word he just read past without saying, while still talking
-    this.stuck = null;    // index of the word he missed once and can try again
-    this.stops = new Map(); // index of every word that stopped him -> what was heard, each time
-    this.red = new Set(); // words missed twice
-    this.justRed = false;
-    this.ms = 0;          // sound in the blocks where he was reading
+    this.cursor = 0;         // next word to read
+    this.got = new Set();    // words read right
+    this.pink = new Set();   // words he read past without saying right
+    this.trying = null;      // next word, if he just tried it and it came out wrong
+    this.heard = new Map();  // word -> what was heard instead, each time
+    this.slips = new Set();  // words that were pink at some time
+    this.preview = { cursor: 0, got: new Set() }; // highlight while he is still talking
+    this.ms = 0;             // sound in the blocks where he was reading
   }
   get done() { return this.cursor >= this.words.length; }
+  // "pink", "read" or "" for the screen
+  look(i) {
+    if (this.got.has(i) || this.preview.got.has(i)) return "read";
+    if (this.pink.has(i) || this.trying === i) return "pink";
+    return i < this.cursor ? "read" : ""; // a forgiven "a" or "the"
+  }
 
-  // Where to start again after a miss: a few words before it. The model hears a
-  // word said all by itself badly (about half of right words fail), but hears it
-  // well with two or three words in front.
-  get restart() {
-    const at = this.stuck ?? this.goBack;
-    if (at === null) return null;
-    let from = at;
-    while (from > 0 && at - from < 3 && this.words[from - 1].para === this.words[at].para) from--;
-    return { from, to: at };
+  // How far the words read right take him, and which words that leaves behind.
+  // One stray match further on must not drag him along: a gap of one word needs
+  // two right words after it (or one long one), a bigger gap needs more.
+  advance(reads) {
+    const got = new Set([...this.got, ...reads]), missed = [];
+    const reach = reads.length ? reads[reads.length - 1] + 1 : 0;
+    let at = this.cursor;
+    while (at < reach) {
+      if (got.has(at)) { at++; continue; }
+      let end = at;
+      const gap = [];
+      for (; !got.has(end); end++) if (!ARTICLES.has(this.words[end].norm)) gap.push(end);
+      const after = reads.filter((i) => i >= end);
+      const need = Math.min(6, Math.max(2, gap.length));
+      if (gap.length && after.length < need && !(gap.length === 1 && this.words[after[0]]?.norm.length >= 4)) break;
+      missed.push(...gap);
+      at = end;
+    }
+    return { cursor: at, got, missed };
   }
 
   // Text for speech still going on. Moves the highlight only; nothing is judged.
   hearPartial(text) {
-    const r = follow(this.words, this.cursor, text, { partial: true });
-    this.preview = Math.max(this.cursor, r.cursor);
-    this.goBack = r.passed ? r.missed : null;
-    return r;
+    const a = this.advance(follow(this.words, this.cursor, text, { partial: true }).reads);
+    this.preview = { cursor: a.cursor, got: new Set([...a.got].filter((i) => i < a.cursor)) };
   }
+
   // Text for a finished block of speech, and how long its sound was.
-  // Adds "red" to what follow() returns: the word just marked red, or null.
+  // Returns { tried, pink, fixed }: words that just turned pink, or yellow again.
   hearBlock(text, ms = 0) {
-    let r = follow(this.words, this.cursor, text), red = null;
-    if (r.tried) this.ms += ms;
-    // Right after a word turns red he often tries it again. That is not a miss
-    // of the next word, so one sound that matches nothing is let go.
-    const again = this.justRed && r.missed === this.cursor && !r.passed && r.cursor === this.cursor;
-    if (r.tried) this.justRed = false;
-    if (again) return { ...r, missed: null, red };
-    const note = () => this.stops.set(r.missed, [...(this.stops.get(r.missed) || []), r.heardAs]);
-    if (r.missed !== null) note();
-    if (r.missed !== null && r.missed === this.stuck) {
-      red = r.missed;
-      this.red.add(red);
-      this.justRed = true;
-      this.cursor = red + 1;
-      // What he read after the red word, in the same breath, still counts.
-      if (r.passed && !this.done) { r = follow(this.words, this.cursor, text); if (r.missed !== null) note(); }
-      else r = { ...r, cursor: this.cursor, missed: null };
+    const r = follow(this.words, this.cursor, text);
+    this.preview = { cursor: this.cursor, got: new Set() };
+    if (!r.tried) return { tried: false, pink: [], fixed: [] };
+    this.ms += ms;
+    const was = this.trying;
+    const a = this.advance(r.reads);
+    const fixed = r.reads.filter((i) => this.pink.has(i) || i === was);
+    this.got = a.got; this.cursor = a.cursor;
+    fixed.forEach((i) => this.pink.delete(i));
+    for (const i of a.missed) this.miss(i, i === was ? "" : r.wrong.get(i));
+    const pink = [...a.missed];
+    this.trying = null;
+    const left = this.words.length - this.cursor;
+    if (r.tail && left) {
+      // The end of the story has no later words to prove he moved on.
+      if (left <= 3 && r.tail.split(" ").length >= left) {
+        for (let i = this.cursor; i < this.words.length; i++) if (!this.got.has(i)) { this.miss(i, r.tail); pink.push(i); }
+        this.cursor = this.words.length;
+      } else if (r.tail.split(" ").some((w) => alike(this.words[this.cursor].norm, w) >= 0.4)) {
+        // Close to the next word: a try at it. Anything else is just noise.
+        this.trying = this.cursor;
+        this.note(this.cursor, r.tail);
+        this.slips.add(this.cursor);
+        pink.push(this.cursor);
+      }
     }
-    this.cursor = this.preview = Math.max(this.cursor, r.cursor);
-    this.goBack = null;
-    // Talk that is not reading, or reading up to the word again, leaves the retry open.
-    if (r.missed !== null || red !== null || this.cursor > this.stuck) this.stuck = r.missed;
-    return { ...r, red };
+    this.preview.cursor = this.cursor;
+    return { tried: true, pink, fixed };
   }
+  note(i, heard) { if (heard) this.heard.set(i, [...(this.heard.get(i) || []), heard]); }
+  miss(i, heard) { this.pink.add(i); this.slips.add(i); this.note(i, heard); }
 
   // What gets saved: words only, no sound.
   summary() {
-    const list = (want) => [...this.stops].filter(([i]) => i < this.cursor && this.red.has(i) === want)
-      .map(([i, heard]) => ({ word: this.words[i].text.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, ""), heard }));
+    const list = (xs) => xs.sort((a, b) => a - b).map((i) => ({
+      word: this.words[i].text.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, ""), heard: this.heard.get(i) || [""],
+    }));
     return {
-      finished: this.done, wordsTotal: this.words.length, wordsRead: this.cursor - this.red.size,
-      seconds: Math.round(this.ms / 1000), missed: list(true), fixed: list(false),
+      finished: this.done, wordsTotal: this.words.length, wordsRead: this.cursor - this.pink.size,
+      seconds: Math.round(this.ms / 1000), missed: list([...this.pink]),
+      fixed: list([...this.slips].filter((i) => this.got.has(i))),
     };
   }
 }

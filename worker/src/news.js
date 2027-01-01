@@ -16,8 +16,8 @@
 //   {date, source: "app", updatedAt,
 //    stories: [{n, headline, readings: [{id, finished, wordsTotal, wordsRead, seconds, wpm,
 //               missed: [{word, heard: [..]}], fixed: [{word, heard: [..]}], late}]}]}
-//   id is when that reading started. missed: wrong twice (red). fixed: wrong once,
-//   then right. heard: what the speech model wrote each time, "" = nothing.
+//   id is when that reading started. missed: still pink at the end. fixed: wrong
+//   at first, then read right. heard: what the speech model wrote each time, "" = nothing.
 //   seconds: sound of him reading, with retries, without long pauses.
 
 export const NEWS = "news";
