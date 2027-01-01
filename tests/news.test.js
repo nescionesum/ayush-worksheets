@@ -101,3 +101,24 @@ test("news does not change the day colour", async () => {
   assert.equal(d.offered.news, true);
   assert.equal(d.state, "missed");
 });
+
+test("news: read aloud is saved apart from the answers, same reading replaced, closed week ignored", async () => {
+  const store = memStore({ "news/sets/2026-12-06": sample });
+  const t = at("2026-12-06T10:00:00-05:00"), id = "2026-12-06T15:00:00.000Z";
+  const reading = { id, finished: false, wordsTotal: 100, wordsRead: 40, seconds: 30, missed: [{ word: "robots", heard: ["robot", "robot"], x: 1 }], fixed: [] };
+  const send = (r, now = t, n = 2) => call(store, "POST", "news/2026-12-06/aloud", { n, reading: r }, now);
+  assert.equal((await send(reading)).status, 200);
+  await send({ ...reading, finished: true, wordsRead: 98, seconds: 60 });
+  await send({ ...reading, id: "2026-12-06T16:00:00.000Z" });
+  await send(reading, t, 1);
+  const f = store.files["news/aloud/2026-12-06"];
+  assert.deepEqual(f.stories.map((s) => [s.n, s.readings.length]), [[1, 1], [2, 2]]);
+  assert.deepEqual(f.stories[1].readings[0], { id, finished: true, wordsTotal: 100, wordsRead: 98, seconds: 60, wpm: 98, missed: [{ word: "robots", heard: ["robot", "robot"] }], fixed: [], late: false });
+  assert.equal(store.files["news/results/2026-12-06"], undefined);
+  assert.equal((await send({ ...reading, id: "../x" })).status, 400);
+  assert.equal((await send({ ...reading, seconds: 0 })).status, 400);
+  assert.equal((await send(reading, t, 9)).status, 400);
+  const before = JSON.stringify(f);
+  assert.equal((await send(reading, at("2026-12-06T19:53:00-05:00"))).data.closed, true);
+  assert.equal(JSON.stringify(store.files["news/aloud/2026-12-06"]), before);
+});

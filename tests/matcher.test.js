@@ -78,24 +78,66 @@ test("hyphenated and joined words", () => {
   const w = prepareStory(["A tumor-on-a-chip fly trap spacecraft."]);
   assert.equal(follow(w, 0, "A tumor on a chip flytrap space craft").cursor, w.length);
 });
-test("Skip shows after 3 tries and moves one word on", () => {
+test("one retry: missed twice turns red and he moves on", () => {
   const r = new Reading(["The robot carried heavy boxes."]);
-  r.hearBlock("the robot carried boxes");
-  assert.equal(r.canSkip, false); assert.equal(r.skip(), false);
-  r.hearBlock("heaven");
-  assert.equal(r.canSkip, false);
-  r.hearBlock("havoc");
-  assert.equal(r.canSkip, true);
-  assert.equal(r.skip(), true);
+  assert.equal(r.hearBlock("the robot carried boxes").red, null);
+  assert.equal(r.stuck, 3); assert.equal(r.red.size, 0);
+  assert.equal(r.hearBlock("havoc").red, 3);
+  assert.equal(r.stuck, null);
   assert.equal(r.words[r.cursor].norm, "boxes");
   r.hearBlock("boxes");
   assert.equal(r.done, true);
-  assert.deepEqual([...r.skipped], [3]);
+  assert.deepEqual([...r.red], [3]);
 });
-test("getting it right clears the tries", () => {
+test("words read after the second miss still count", () => {
+  const r = new Reading(["The robot carried heavy boxes home and then slept."]);
+  r.hearBlock("the robot carried boxes");
+  const x = r.hearBlock("robot carried havoc boxes home then slept");
+  assert.equal(x.red, 3);
+  assert.equal(r.words[r.stuck].norm, "and"); // a new word: first miss, so one more try
+  assert.deepEqual([...r.red], [3]);
+});
+test("a second miss on the last word finishes the story", () => {
+  const r = new Reading(["The robot carried boxes."]);
+  r.hearBlock("the robot carried foxes"); r.hearBlock("the robot carried foxes");
+  assert.equal(r.done, true); assert.deepEqual([...r.red], [3]);
+});
+test("talk and fillers do not use up the retry", () => {
   const r = new Reading(["The robot carried heavy boxes home."]);
-  r.hearBlock("the robot carried boxes"); r.hearBlock("heavy");
-  assert.equal(r.stuck, null); assert.equal(r.tries, 0);
+  r.hearBlock("the robot carried boxes"); r.hearBlock("uh"); r.hearBlock("dad can we get pizza tonight please");
+  assert.equal(r.stuck, 3); assert.equal(r.red.size, 0);
+});
+test("right on the retry is not red, and the summary says which is which", () => {
+  const r = new Reading(["The robot carried heavy boxes home today."]);
+  r.hearBlock("the robot carried boxes", 3000); r.hearBlock("carried heavy boxes house", 2000);
+  r.hearBlock("dad can we get pizza tonight please", 9000);
+  r.hearBlock("house", 1000); r.hearBlock("today", 1000);
+  assert.deepEqual(r.summary(), {
+    finished: true, wordsTotal: 7, wordsRead: 6, seconds: 7,
+    missed: [{ word: "home", heard: ["house", "house"] }], fixed: [{ word: "heavy", heard: [""] }],
+  });
+});
+test("trying a red word once more is not a miss of the next word", () => {
+  const r = new Reading(["The robot carried heavy boxes home."]);
+  r.hearBlock("the robot carried boxes"); r.hearBlock("havoc"); r.hearBlock("bro whoa");
+  assert.equal(r.stuck, null); assert.equal(r.stops.size, 1);
+  r.hearBlock("foxes");
+  assert.equal(r.words[r.stuck].norm, "boxes");
+});
+test("reading up to the missed word and pausing keeps the retry", () => {
+  const r = new Reading(["The robot carried heavy boxes home."]);
+  r.hearBlock("the robot carried boxes"); r.hearBlock("the robot carried");
+  assert.equal(r.stuck, 3); assert.equal(r.red.size, 0);
+});
+test("short forms match long ones, both ways", () => {
+  const w = prepareStory(["It is shaped like a person. That is big. They don't stop."]);
+  assert.equal(follow(w, 0, "It's shaped like a person. That's big. They do not stop.").cursor, w.length);
+  assert.equal(follow(w, 0, "It shaped like a person").missed, 1);
+});
+test("a dropped s is a miss", () => {
+  const r = new Reading(["A pair of robots carries a couch."]);
+  r.hearBlock("a pair of robots carry a couch");
+  assert.equal(r.words[r.stuck].norm, "carries");
 });
 test("the preview never judges", () => {
   const r = new Reading(story.paragraphs);
@@ -106,7 +148,7 @@ test("the preview never judges", () => {
 test("the test story reads cleanly against itself, in chunks", () => {
   const r = new Reading(story.paragraphs);
   for (const p of story.paragraphs) for (const s of p.split(/(?<=[.!])\s/)) r.hearBlock(s);
-  assert.equal(r.done, true); assert.equal(r.missed.size, 0);
+  assert.equal(r.done, true); assert.equal(r.stops.size, 0);
 });
 test("a wrong try near an earlier name still counts as a try", () => {
   const r = go("haven", at("heavy"));
@@ -116,7 +158,7 @@ test("a wrong try near an earlier name still counts as a try", () => {
 test("reading past a missed word points back to it before the block ends", () => {
   const r = new Reading(["The robot carried heavy boxes home today."]);
   r.hearPartial("the robot carried boxes home to");
-  assert.equal(r.goBack, 3); assert.equal(r.tries, 0);
+  assert.equal(r.goBack, 3); assert.equal(r.stops.size, 0);
   r.hearPartial("the robot carried boxes home heavy boxes home to");
   assert.equal(r.goBack, null); assert.equal(r.preview, 6);
 });

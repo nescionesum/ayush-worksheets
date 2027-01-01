@@ -92,7 +92,13 @@ export async function renderStory(root, date, n) {
   head.appendChild(el("p", "deck", s.deck));
 
   // Tap a word to hear it. In the Android app there is also Read aloud.
-  const reader = storyReader(s);
+  // What he missed and how fast he read is saved while the week is open.
+  const saveReading = async (reading) => {
+    if (!paper.editable) return;
+    const send = () => api(`news/${date}/aloud`, { n: s.n, reading });
+    await send().catch((e) => { if (e.status === 0 || e.status >= 500) setTimeout(() => send().catch(() => {}), 4000); });
+  };
+  const reader = storyReader(s, saveReading);
   if (reader.controls) head.appendChild(reader.controls);
   root.appendChild(reader.body);
   const end = el("div", "storyend");

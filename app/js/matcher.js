@@ -12,6 +12,7 @@
 //    to sound roughly right: "Je, je" is not "Jezero".
 //  - A missing or swapped "a", "an" or "the" does not stop the reader once the
 //    next word is right. The model mixes those up by itself too often.
+//  - "It's" and "it is" count as the same, and so do other short forms.
 
 const FILLERS = new Set(["um", "umm", "uh", "uhh", "er", "erm", "hmm", "hm", "mm", "mhm", "ah"]);
 const ARTICLES = new Set(["a", "an", "the"]);
@@ -43,6 +44,16 @@ SAME_SOUND.forEach((line, i) => line.split(" ").forEach((w) => SOUND_GROUP.set(b
 function bare(s) {
   return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]/g, "");
 }
+
+// "it is" -> "its", "do not" -> "dont". The model writes either one.
+const ENDS = {
+  is: ["s", "it that he she there here what who where how"], are: ["re", "you we they"],
+  not: ["nt", "is are was were do does did have has had could would should"],
+  will: ["ll", "i you he she it we they that there"], have: ["ve", "i you we they could would should"],
+  am: ["m", "i"],
+};
+const SHORT = new Map([["can not", "cant"], ["will not", "wont"]]);
+for (const [second, [end, firsts]] of Object.entries(ENDS)) for (const f of firsts.split(" ")) SHORT.set(`${f} ${second}`, f + end);
 
 // Rough "how it sounds" spelling, used only to compare two words.
 function soundKey(w) {
@@ -121,6 +132,7 @@ function matchScore(e, h, j, k) {
   const first = h[j];
   const joined = k === 1 ? first : h.slice(j, j + k).join("");
   if (sameWord(e.norm, joined)) return 2 - 0.05 * (k - 1);
+  if (k === 2 && SHORT.get(`${first} ${h[j + 1]}`) === e.norm) return 1.95;
   if (e.kind === "number") {
     if (!isNumberish(first) || !isNumberish(h[j + k - 1])) return null;
     for (let x = j + 1; x < j + k - 1; x++) if (!isNumberish(h[x]) && !NUMBER_GLUE.has(h[x])) return null;
@@ -179,6 +191,9 @@ export function follow(words, cursor, text, { partial = false } = {}) {
         if (s !== null) step(i, j, 1, k, s, "read");
       }
       // two or three story words heard as one ("fly trap" as "flytrap")
+      // or as their short form ("it is" as "it's")
+      const pair = i + 2 <= n && SHORT.get(`${e.norm} ${words[lo + i + 1].norm}`);
+      if (pair && pair === h[j]) step(i, j, 2, 1, 3.9, "read");
       let joined = e.norm;
       for (let k = 2; k <= 3 && i + k <= n; k++) {
         joined += words[lo + i + k - 1].norm;
@@ -220,22 +235,22 @@ export function follow(words, cursor, text, { partial = false } = {}) {
   return { cursor: at, missed: null, tried: true, heardAs: "", passed: false };
 }
 
-export const SKIP_AFTER = 3;
-
 // One reading of one story. Feed it text; it keeps the place.
+// A word gets two tries. The first miss stops him there. If the second try is
+// wrong too, the word is marked red and the reader moves on by itself.
 export class Reading {
   constructor(paragraphs) {
     this.words = prepareStory(paragraphs);
     this.cursor = 0;      // next word to read
     this.preview = 0;     // highlight while he is still talking
     this.goBack = null;   // word he just read past without saying, while still talking
-    this.stuck = null;    // index of the word he is stopped on
-    this.tries = 0;       // failed tries at that word
-    this.missed = new Map(); // index -> what was heard, each time
-    this.skipped = new Set();
+    this.stuck = null;    // index of the word he missed once and can try again
+    this.stops = new Map(); // index of every word that stopped him -> what was heard, each time
+    this.red = new Set(); // words missed twice
+    this.justRed = false;
+    this.ms = 0;          // sound in the blocks where he was reading
   }
   get done() { return this.cursor >= this.words.length; }
-  get canSkip() { return this.stuck !== null && this.tries >= SKIP_AFTER; }
 
   // Where to start again after a miss: a few words before it. The model hears a
   // word said all by itself badly (about half of right words fail), but hears it
@@ -255,23 +270,41 @@ export class Reading {
     this.goBack = r.passed ? r.missed : null;
     return r;
   }
-  // Text for a finished block of speech.
-  hearBlock(text) {
-    const r = follow(this.words, this.cursor, text);
+  // Text for a finished block of speech, and how long its sound was.
+  // Adds "red" to what follow() returns: the word just marked red, or null.
+  hearBlock(text, ms = 0) {
+    let r = follow(this.words, this.cursor, text), red = null;
+    if (r.tried) this.ms += ms;
+    // Right after a word turns red he often tries it again. That is not a miss
+    // of the next word, so one sound that matches nothing is let go.
+    const again = this.justRed && r.missed === this.cursor && !r.passed && r.cursor === this.cursor;
+    if (r.tried) this.justRed = false;
+    if (again) return { ...r, missed: null, red };
+    const note = () => this.stops.set(r.missed, [...(this.stops.get(r.missed) || []), r.heardAs]);
+    if (r.missed !== null) note();
+    if (r.missed !== null && r.missed === this.stuck) {
+      red = r.missed;
+      this.red.add(red);
+      this.justRed = true;
+      this.cursor = red + 1;
+      // What he read after the red word, in the same breath, still counts.
+      if (r.passed && !this.done) { r = follow(this.words, this.cursor, text); if (r.missed !== null) note(); }
+      else r = { ...r, cursor: this.cursor, missed: null };
+    }
     this.cursor = this.preview = Math.max(this.cursor, r.cursor);
     this.goBack = null;
-    if (r.missed !== null) {
-      if (this.stuck !== r.missed) { this.stuck = r.missed; this.tries = 0; }
-      this.tries += 1;
-      this.missed.set(r.missed, [...(this.missed.get(r.missed) || []), r.heardAs]);
-    } else if (this.stuck !== null && this.cursor > this.stuck) { this.stuck = null; this.tries = 0; }
-    return r;
+    // Talk that is not reading, or reading up to the word again, leaves the retry open.
+    if (r.missed !== null || red !== null || this.cursor > this.stuck) this.stuck = r.missed;
+    return { ...r, red };
   }
-  skip() {
-    if (!this.canSkip) return false;
-    this.skipped.add(this.stuck);
-    this.cursor = this.preview = this.stuck + 1;
-    this.stuck = null; this.tries = 0;
-    return true;
+
+  // What gets saved: words only, no sound.
+  summary() {
+    const list = (want) => [...this.stops].filter(([i]) => i < this.cursor && this.red.has(i) === want)
+      .map(([i, heard]) => ({ word: this.words[i].text.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, ""), heard }));
+    return {
+      finished: this.done, wordsTotal: this.words.length, wordsRead: this.cursor - this.red.size,
+      seconds: Math.round(this.ms / 1000), missed: list(true), fixed: list(false),
+    };
   }
 }

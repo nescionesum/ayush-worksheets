@@ -11,7 +11,7 @@ import { todayET, minutesNowET, isEditable, weekClosed, mondayOf, addDays, CUTOF
 import { grade, reveal, stripQuestion, buildResult, gradeNews, newsReveal, stripNewsQuestion } from "./grade.js";
 import { checkSpelling, buildSpellingResult, wordDone } from "./spelling.js";
 import { pickRandomOld, RANDOM_SIZE } from "./srs.js";
-import { NEWS, minSeconds, wordCount, SLACK_SECONDS, emptyProgress, progressFromResult, buildNewsResult } from "./news.js";
+import { NEWS, minSeconds, wordCount, SLACK_SECONDS, emptyProgress, progressFromResult, buildNewsResult, cleanReading, addReading } from "./news.js";
 
 // English and Math decide the day colour and the streak. Spelling is separate.
 export const SUBJECTS = ["english", "math"];
@@ -367,6 +367,19 @@ async function answerNews(store, date, body, now) {
   return { correct: g.correct, given: g.stored.given, reveal: g.reveal };
 }
 
+// Read aloud: missed words and speed, for the Sunday email. Does not mark the
+// story read and never touches his question answers.
+async function saveAloud(store, date, body, now) {
+  if (!isEditable(date, now)) return { ok: true, closed: true };
+  const set = await store.getJson(NEWS, "sets", date);
+  if (!set || !Array.isArray(set.stories)) throw new HttpError(404, "No paper for that day.");
+  const i = storyIndex(set, body.n);
+  const reading = cleanReading(body.reading, date !== todayET(now));
+  if (!reading) throw new HttpError(400, "That reading could not be saved.");
+  await store.putJson(NEWS, "aloud", date, addReading(set, await store.getJson(NEWS, "aloud", date), i, reading, now.toISOString()));
+  return { ok: true };
+}
+
 // ---------- router ----------
 
 export async function handleApi(request, store, now = new Date(), rand = Math.random) {
@@ -391,6 +404,7 @@ export async function handleApi(request, store, now = new Date(), rand = Math.ra
       if (request.method === "GET" && parts.length === 2) return json(await getNews(store, date, now));
       if (request.method === "POST" && parts[2] === "open") return json(await openNews(store, date, await request.json(), now));
       if (request.method === "POST" && parts[2] === "answer") return json(await answerNews(store, date, await request.json(), now));
+      if (request.method === "POST" && parts[2] === "aloud") return json(await saveAloud(store, date, await request.json(), now));
       throw new HttpError(404, "Not found.");
     }
     const [action, subject, date] = parts;

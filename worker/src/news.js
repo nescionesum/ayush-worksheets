@@ -12,6 +12,13 @@
 // Result    data/news/results/YYYY-MM-DD.json  (written by the Worker after each answer)
 //   {date, title, source: "app", total, read, right,
 //    stories: [{n, headline, read, given, correct, answeredAt, seconds, late}], updatedAt}
+// Read aloud data/news/aloud/YYYY-MM-DD.json    (written by the Worker, Android app only)
+//   {date, source: "app", updatedAt,
+//    stories: [{n, headline, readings: [{id, finished, wordsTotal, wordsRead, seconds, wpm,
+//               missed: [{word, heard: [..]}], fixed: [{word, heard: [..]}], late}]}]}
+//   id is when that reading started. missed: wrong twice (red). fixed: wrong once,
+//   then right. heard: what the speech model wrote each time, "" = nothing.
+//   seconds: sound of him reading, with retries, without long pauses.
 
 export const NEWS = "news";
 
@@ -61,6 +68,31 @@ export function buildNewsResult(set, progress, nowIso) {
     right: stories.filter((s) => s.correct).length,
     stories, updatedAt: nowIso,
   };
+}
+
+// One reading sent by the phone, checked and trimmed. null = not usable.
+export function cleanReading(raw, late) {
+  const int = (v, max) => (Number.isFinite(v) && v >= 0 ? Math.min(Math.round(v), max) : 0);
+  const text = (v) => String(v ?? "").slice(0, 60);
+  const list = (v) => (Array.isArray(v) ? v : []).slice(0, 200)
+    .map((x) => ({ word: text(x && x.word), heard: (Array.isArray(x && x.heard) ? x.heard : []).slice(0, 5).map(text) }))
+    .filter((x) => x.word);
+  if (!raw || !/^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{3}Z$/.test(raw.id || "")) return null;
+  const wordsTotal = int(raw.wordsTotal, 2000), wordsRead = Math.min(int(raw.wordsRead, 2000), wordsTotal), seconds = int(raw.seconds, 7200);
+  if (!wordsTotal || !seconds) return null;
+  return {
+    id: raw.id, finished: raw.finished === true, wordsTotal, wordsRead, seconds,
+    wpm: Math.round(wordsRead / (seconds / 60)), missed: list(raw.missed), fixed: list(raw.fixed), late,
+  };
+}
+
+// Adds a reading to the day's file. The same id replaces the earlier copy.
+export function addReading(set, old, i, reading, nowIso) {
+  const stories = ((old && old.stories) || []).filter((s) => s.n !== i + 1);
+  const before = ((old && old.stories) || []).find((s) => s.n === i + 1);
+  const readings = ((before && before.readings) || []).filter((r) => r.id !== reading.id);
+  stories.push({ n: i + 1, headline: set.stories[i].headline, readings: [...readings, reading].sort((a, b) => (a.id < b.id ? -1 : 1)).slice(-10) });
+  return { date: set.date, source: "app", stories: stories.sort((a, b) => a.n - b.n), updatedAt: nowIso };
 }
 
 // Checks a set file before it is saved. Returns a list of problems (empty = fine).

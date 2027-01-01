@@ -1,10 +1,11 @@
 // A story's words on the screen: tap one to hear it and, inside the Android app,
-// read the story out loud while the words turn yellow.
+// read the story out loud while the words turn yellow. A missed word turns orange
+// and he gets one more try. Missed again, it turns red and the reading goes on.
 //
 // The app (nescionesum/worksheets-android) gives the page window.Phone and sends
 // news through window.fromPhone({type, ...}). Which words count as read is
-// decided in matcher.js. Sound never reaches this page, only text, and nothing
-// is saved.
+// decided in matcher.js. Sound never reaches this page, only text. The missed
+// words and the reading speed are saved for the Sunday email.
 
 import { el, say } from "./util.js";
 import { Reading, prepareStory } from "./matcher.js";
@@ -20,7 +21,9 @@ if (canListen) window.fromPhone = (m) => { if (m.type === "model") model = m; if
 
 const bare = (text) => text.replace(/^[^A-Za-z0-9]+|[^A-Za-z0-9]+$/g, "");
 
-export function storyReader(story) {
+// save(summary) is called when he finishes, closes the bar, leaves the story or
+// leaves the app. Each call replaces the last one for the same reading (same id).
+export function storyReader(story, save = async () => {}) {
   const words = prepareStory(story.paragraphs);
   const body = el("article", "story");
   const spans = [];
@@ -42,6 +45,7 @@ export function storyReader(story) {
 
   // ---------- read aloud ----------
   let reading = null, listening = false, problem = null, closed = false;
+  let lastRed = null, startedAt = null, savedAt = 0;
   const notes = [];
 
   const controls = el("div", "toolrow");
@@ -60,13 +64,8 @@ export function storyReader(story) {
     if (model.state === "missing" || model.state === "failed") phone.download();
     else if (model.state === "downloading") phone.pauseDownload();
     else if (listening) phone.stop();
-    else if (reading.done) { reading = new Reading(story.paragraphs); notes.push("--- read again ---"); window.scrollTo({ top: 0 }); draw(); phone.listen(); }
+    else if (reading.done) { begin(); notes.push("--- read again ---"); window.scrollTo({ top: 0 }); draw(); phone.listen(); }
     else phone.listen();
-  });
-  const skip = button("btn ghost", "Skip word", () => {
-    const word = bare(words[reading.stuck].text);
-    if (reading.skip()) notes.push(`   Skipped "${word}"`);
-    afterMove();
   });
   const copy = button("btn ghost", "Copy notes", () => {
     phone.copy(notes.join("\n") || "No notes yet.");
@@ -76,12 +75,25 @@ export function storyReader(story) {
   const shut = button("btn ghost", "Close", close);
   const meter = el("span", "meter");
   const level = meter.appendChild(el("i"));
-  row.append(main, skip, meter, copy, shut);
+  row.append(main, meter, copy, shut);
   bar.append(status, dl, row);
+
+  function begin() {
+    reading = new Reading(story.paragraphs);
+    startedAt = new Date().toISOString(); lastRed = null; savedAt = 0;
+  }
+  // Saves only when something was read since the last save. A few words is not a reading.
+  function keep() {
+    if (!reading || reading.cursor < 10 || reading.ms === savedAt) return;
+    savedAt = reading.ms;
+    save({ id: startedAt, ...reading.summary() });
+  }
+  const onHide = () => { if (document.visibilityState === "hidden") keep(); };
 
   open.addEventListener("click", () => {
     closed = false;
-    if (!reading || reading.done) reading = new Reading(story.paragraphs);
+    if (!reading || reading.done) begin();
+    document.addEventListener("visibilitychange", onHide);
     current = fromPhone;
     document.body.append(bar);
     document.body.classList.add("has-readbar");
@@ -96,6 +108,8 @@ export function storyReader(story) {
     if (listening) phone.stop();
     listening = false;
     current = null;
+    document.removeEventListener("visibilitychange", onHide);
+    keep();
     bar.remove();
     document.body.classList.remove("has-readbar");
     open.disabled = false;
@@ -106,7 +120,7 @@ export function storyReader(story) {
     const at = reading.stuck ?? reading.goBack, again = reading.restart;
     spans.forEach((s, i) => {
       s.className = "w" + (s.classList.contains("saying") ? " saying" : "")
-        + (reading.skipped.has(i) ? " skipped" : i < reading.preview ? " read" : "")
+        + (reading.red.has(i) ? " red" : i < reading.preview ? " read" : "")
         + (again && i >= again.from && i < again.to ? " again" : "")
         + (i === at ? " stuck" : i === reading.preview && !reading.done ? " next" : "");
     });
@@ -118,7 +132,6 @@ export function storyReader(story) {
     main.textContent = { missing: "Download", downloading: "Pause download", failed: "Try again", ready: listening ? "Stop" : reading.done ? "Read it again" : "Start reading" }[model.state] || "Loading";
     main.disabled = !["missing", "downloading", "failed", "ready"].includes(model.state);
     main.classList.toggle("is-on", listening);
-    skip.classList.toggle("hidden", !reading.canSkip);
     meter.classList.toggle("hidden", !listening);
     copy.classList.toggle("hidden", listening || !notes.length);
     shut.classList.toggle("hidden", listening);
@@ -140,19 +153,20 @@ export function storyReader(story) {
     if (reading.done) {
       const list = (xs) => [...xs].map((i) => bare(words[i].text)).join(", ");
       return "You read the whole story."
-        + (reading.missed.size ? ` Words that stopped you: ${list(reading.missed.keys())}.` : " No words stopped you.")
-        + (reading.skipped.size ? ` Skipped: ${list(reading.skipped)}.` : "");
+        + (reading.red.size ? ` Words to practice: ${list(reading.red)}. Tap a red word to hear it.` : " No red words.");
     }
     if (reading.restart) {
       const { from, to } = reading.restart;
       const text = words.slice(from, to + 1).map((w) => w.text).join(" ").replace(/[.,!?]+$/, "");
-      return `Start again from here: "${text}". Tap the red word to hear it${reading.canSkip ? ", or skip it" : ""}.`;
+      return `Try once more from here: "${text}". Tap the orange word to hear it.`;
     }
+    if (lastRed !== null) return `Keep going from "${bare(words[reading.cursor].text)}".`;
     return listening ? "Listening. Read out loud." : "Tap Start reading, then read the story out loud.";
   }
 
   function afterMove() {
     if (reading.done && listening) phone.stop();
+    if (reading.done) keep();
     draw();
   }
 
@@ -167,10 +181,12 @@ export function storyReader(story) {
     if (m.type === "text") {
       if (reading.done) return;
       if (m.final) {
-        const r = reading.hearBlock(m.text);
+        const r = reading.hearBlock(m.text, m.audioMs);
+        if (r.tried) lastRed = r.red !== null && r.cursor === r.red + 1 ? r.red : null;
         if (m.text) {
           notes.push(`${m.text} [${(m.audioMs / 1000).toFixed(1)} s of sound, ${m.tookMs} ms to work out]`);
-          if (r.missed !== null) notes.push(`   Stopped at "${bare(words[r.missed].text)}" (try ${reading.tries}), heard "${r.heardAs || "nothing"}"`);
+          if (r.red !== null) notes.push(`   Red: "${bare(words[r.red].text)}", heard "${reading.stops.get(r.red).map((h) => h || "nothing").join('", then "')}"`);
+          if (r.missed !== null) notes.push(`   Stopped at "${bare(words[r.missed].text)}", heard "${r.heardAs || "nothing"}"`);
           else if (!r.tried) notes.push("   Ignored: did not sound like the story");
         }
       } else reading.hearPartial(m.text);
