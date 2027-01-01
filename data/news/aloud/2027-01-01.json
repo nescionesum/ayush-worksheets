@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-01",
+  "source": "app",
+  "stories": [
+    {
+      "n": 2,
+      "headline": "Astronauts Fix the Space Station's Cooling System",
+      "readings": [
+        {
+          "id": "2027-01-01T21:10:55.084Z",
+          "finished": false,
+          "wordsTotal": 179,
+          "wordsRead": 30,
+          "seconds": 49,
+          "wpm": 37,
+          "missed": [
+            {
+              "word": "electronics",
+              "heard": [
+                "electricities",
+                "electricities oh"
+              ]
+            },
+            {
+              "word": "make",
+              "heard": [
+                "milk",
+                "mate"
+              ]
+            }
+          ],
+          "fixed": [
+            {
+              "word": "International",
+              "heard": [
+                "intra"
+              ]
+            },
+            {
+              "word": "has",
+              "heard": [
+                "hand"
+              ]
+            },
+            {
+              "word": "it",
+              "heard": [
+                ""
+              ]
+            }
+          ],
+          "late": false
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2027-01-01T21:14:23.612Z"
+}
