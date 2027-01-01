@@ -16,6 +16,8 @@ Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his 
   - `data/<subject>/meta/*.json` difficulty levels (English) and skill tracking (Math), owned by the 5 AM tasks.
   - `data/news/sets/YYYY-MM-DD.json` the Kids Tech Times paper, written by the "Daily Kids Tech Times to Kindle" task (3 AM), which also emails the PDF to the Kindle. Shape and checks in `worker/src/news.js`; the task runs `node tools/check-news.mjs <file>` before committing.
   - `data/news/results/YYYY-MM-DD.json` rewritten by the Worker after each story question is answered: `{date, title, source, total, read, right, stories:[{n, headline, read, given, correct, answeredAt, seconds, late}], updatedAt}`.
+- `app/js/readaloud.js` story words on screen: tap a word to hear it, and Read aloud (words turn yellow). `app/js/matcher.js` decides which words were read (tested in `tests/matcher.test.js`).
+- The Android app (`nescionesum/worksheets-android`) shows this site and gives the page `window.Phone`: microphone with Parakeet, and the phone's own voice. Read aloud shows only there. Speak with `speak()`/`say()` in `util.js`, never `speechSynthesis` directly; the app has none.
 - Half-finished worksheets live in Workers KV (`PROGRESS`) until Finish.
 - The weekly summary email (Sundays 7:52 PM ET) reads the old Claude page databases for English and Math, which the sync keeps current, and reads `data/news/results` from this repo for reading. It does not include spelling yet.
 
@@ -31,6 +33,8 @@ Phone app for Ayush's daily Morning English and Morning Math worksheets. V (his 
 - Spelling review uses spaced repetition (agreed with V, Dec 31 2026; logic only in `worker/src/srs.js`). Steps with gaps of 1, 3, 7, 14, 30, 60, 120 days, then learned. Right on the first try once the gap is up: next step. Right early: no change. Wrong on the first try: back to the 1-day step (shaky). Gaps are spread about 15% either way, decided by the word so it is the same every run. A daily list has shaky words first (at most 10), then at most 5 spaced words that are due, oldest first; the rest wait. Words from all past units stay in the ladder. A day with nothing due has no spelling list.
 - "Review old words" on the home screen: 10 random words he has practiced before, favouring ones not seen for a while; skips shaky words. Any time, as often as he likes, no effect on the streak. A miss sends the word back to the 1-day step; a right answer never moves it up early.
 - Kids Tech Times is a fourth activity, also separate from the streak and day colours. A story's question appears once he has scrolled to the end and the page has been on screen for minSeconds (0.2 s a word, 30 to 90 s); the server also checks the time since he first opened it. Answering marks the story read. Only the first answer counts. Same open-week rule as the worksheets. The Kindle PDF ends with the same questions; Kindle reading is not tracked.
+- Read aloud: optional. Stops at a missed word; Skip after 3 tries. Names and numbers are judged loosely, but a name must sound roughly right ("Je, je" is not "Jezero"). Sound is never saved. Not saved to results or in the Sunday email yet.
+- One app for everything: worksheets, spelling and Kids Tech Times all open from the same home screen.
 - Android only for now. iPad maybe later (the PWA already works in Safari).
 
 ## Commands

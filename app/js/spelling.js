@@ -2,22 +2,13 @@
 // Ayush types it and sees right away if it is right. A missed word comes back
 // at the end of the list, up to 3 tries in all. The score counts first tries.
 
-import { el, clear, api, prettyDate, canSpeak, stopSpeaking } from "./util.js";
+import { el, clear, api, prettyDate, canSpeak, speak, stopSpeaking } from "./util.js";
 
 const MAX_TRIES = 3;
 const norm = (s) => String(s ?? "").trim().toLowerCase().replace(/\s+/g, " ").replace(/[’‘]/g, "'");
 
 function speakWord(w) {
-  if (!canSpeak) return;
-  const synth = window.speechSynthesis;
-  synth.cancel();
-  const parts = [w.word, w.sentence, w.word].filter(Boolean);
-  parts.forEach((t, i) => {
-    const u = new SpeechSynthesisUtterance(t);
-    u.lang = "en-US";
-    u.rate = i === 1 ? 0.95 : 0.8;
-    synth.speak(u);
-  });
+  speak([w.word, w.sentence, w.word].map((text, i) => ({ text, rate: i === 1 ? 0.95 : 0.8 })).filter((p) => p.text));
 }
 
 const ROWS = ["qwertyuiop", "asdfghjkl", "zxcvbnm"];

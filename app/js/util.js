@@ -41,16 +41,24 @@ export async function api(path, body) {
 
 // ---------- read aloud (built into Android) ----------
 const SPEAKER_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a9 9 0 0 1 0 14"/></svg>';
-export const canSpeak = typeof window !== "undefined" && "speechSynthesis" in window;
-export function say(text) {
-  if (!canSpeak || !text) return;
+// Inside the Android app the phone's own voice speaks (window.Phone.say). In a
+// plain browser, the browser's voice does.
+const phone = typeof window !== "undefined" ? window.Phone : undefined;
+export const canSpeak = !!phone || (typeof window !== "undefined" && "speechSynthesis" in window);
+// parts: [{text, rate}] spoken one after another. Stops anything still talking.
+export function speak(parts) {
+  if (!canSpeak) return;
+  if (phone) { phone.say(JSON.stringify(parts)); return; }
   window.speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "en-US";
-  u.rate = 0.95;
-  window.speechSynthesis.speak(u);
+  for (const p of parts) {
+    const u = new SpeechSynthesisUtterance(p.text);
+    u.lang = "en-US";
+    u.rate = p.rate;
+    window.speechSynthesis.speak(u);
+  }
 }
-export function stopSpeaking() { if (canSpeak) window.speechSynthesis.cancel(); }
+export function say(text) { if (text) speak([{ text, rate: 0.95 }]); }
+export function stopSpeaking() { if (phone) phone.hush(); else if (canSpeak) window.speechSynthesis.cancel(); }
 export function speakerButton(getText) {
   const b = el("button", "speaker");
   b.type = "button";

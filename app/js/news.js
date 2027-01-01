@@ -5,7 +5,8 @@
 // page has been open long enough (time only counts while the screen is on
 // this page). Answering it marks the story read. Only the first answer counts.
 
-import { el, clear, api, prettyDate } from "./util.js";
+import { el, clear, api, prettyDate, stopSpeaking } from "./util.js";
+import { storyReader } from "./readaloud.js";
 
 const L = "ABCD";
 const minutes = (words) => Math.max(1, Math.round(words / 130));
@@ -90,9 +91,10 @@ export async function renderStory(root, date, n) {
   head.appendChild(el("h1", "headline", s.headline));
   head.appendChild(el("p", "deck", s.deck));
 
-  const body = el("article", "story");
-  for (const p of s.paragraphs) body.appendChild(el("p", null, p));
-  root.appendChild(body);
+  // Tap a word to hear it. In the Android app there is also Read aloud.
+  const reader = storyReader(s);
+  if (reader.controls) head.appendChild(reader.controls);
+  root.appendChild(reader.body);
   const end = el("div", "storyend");
   root.appendChild(end);
 
@@ -105,6 +107,7 @@ export async function renderStory(root, date, n) {
   let seconds = 0, reachedEnd = false, timer = null, observer = null, busy = false, choice = null;
   const stop = () => { if (timer) clearInterval(timer); timer = null; if (observer) observer.disconnect(); window.removeEventListener("hashchange", stop); };
   window.addEventListener("hashchange", stop);
+  window.addEventListener("hashchange", () => { reader.close(); stopSpeaking(); }, { once: true });
 
   const nav = () => {
     const row = el("div", "actions");
