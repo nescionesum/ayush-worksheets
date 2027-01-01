@@ -1,0 +1,118 @@
+{
+  "date": "2027-01-01",
+  "unit": "Random review of old words",
+  "score": 6,
+  "total": 10,
+  "words": [
+    {
+      "word": "pattern",
+      "kind": "review",
+      "attempts": [
+        "pattern"
+      ],
+      "firstTry": true,
+      "gotIt": true,
+      "sentence": "The rug has a pattern of stars and moons."
+    },
+    {
+      "word": "garlic",
+      "kind": "review",
+      "attempts": [
+        "garlick",
+        "galic",
+        "garlic"
+      ],
+      "firstTry": false,
+      "gotIt": true,
+      "sentence": "Dad chopped some garlic for the pasta sauce."
+    },
+    {
+      "word": "hunger",
+      "kind": "review",
+      "attempts": [
+        "hunnger",
+        "hunger"
+      ],
+      "firstTry": false,
+      "gotIt": true,
+      "sentence": "After soccer practice, my hunger made me eat two sandwiches."
+    },
+    {
+      "word": "explore",
+      "kind": "review",
+      "attempts": [
+        "explore"
+      ],
+      "firstTry": true,
+      "gotIt": true,
+      "sentence": "We packed snacks to explore the trail behind our house."
+    },
+    {
+      "word": "learn",
+      "kind": "review",
+      "attempts": [
+        "learn"
+      ],
+      "firstTry": true,
+      "gotIt": true,
+      "sentence": "Kids at school learn new words every week."
+    },
+    {
+      "word": "female",
+      "kind": "review",
+      "attempts": [
+        "female"
+      ],
+      "firstTry": true,
+      "gotIt": true,
+      "sentence": "The female lion hunted for food for her cubs."
+    },
+    {
+      "word": "rumor",
+      "kind": "review",
+      "attempts": [
+        "rumor"
+      ],
+      "firstTry": true,
+      "gotIt": true,
+      "sentence": "I heard a rumor that we get extra recess today."
+    },
+    {
+      "word": "marketplace",
+      "kind": "review",
+      "attempts": [
+        "markatplace",
+        "marketplace"
+      ],
+      "firstTry": false,
+      "gotIt": true,
+      "sentence": "People sold rugs and spices at the crowded marketplace."
+    },
+    {
+      "word": "servant",
+      "kind": "review",
+      "attempts": [
+        "servant"
+      ],
+      "firstTry": true,
+      "gotIt": true,
+      "sentence": "The servant carried a tray of food to the queen."
+    },
+    {
+      "word": "error",
+      "kind": "review",
+      "attempts": [
+        "errory",
+        "error"
+      ],
+      "firstTry": false,
+      "gotIt": true,
+      "sentence": "I found one error in my math homework and fixed it."
+    }
+  ],
+  "felt": null,
+  "completedAt": "2027-01-01T18:58:17.966Z",
+  "source": "app",
+  "id": "2027-01-01-135435",
+  "mode": "random"
+}
