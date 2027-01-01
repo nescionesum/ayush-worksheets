@@ -1,6 +1,7 @@
 // A story's words on the screen: tap one to hear it and, inside the Android app,
 // read the story out loud while the words turn yellow. Nothing stops him: a
-// word he missed turns pink, and yellow again if he goes back and reads it right.
+// word he missed turns pale, then pink when he has finished the paragraph, and
+// yellow if he goes back and reads it right.
 //
 // The app (nescionesum/worksheets-android) gives the page window.Phone and sends
 // news through window.fromPhone({type, ...}). Which words count as read is
@@ -79,7 +80,7 @@ export function storyReader(story, save = async () => {}) {
   bar.append(status, dl, row);
 
   function begin() {
-    reading = new Reading(story.paragraphs);
+    reading = new Reading(story.paragraphs, story.rare);
     startedAt = new Date().toISOString(); savedAt = 0;
   }
   // Saves only when something was read since the last save. A few words is not a reading.
@@ -154,7 +155,8 @@ export function storyReader(story, save = async () => {}) {
       return "You read the whole story."
         + (reading.pink.size ? ` Words to practice: ${list([...reading.pink].sort((a, b) => a - b))}. Tap a pink word to hear it.` : " No pink words.");
     }
-    return listening ? "Listening. Keep reading, even if a word turns pink." : "Tap Start reading, then read the story out loud.";
+    if (listening && reading.toFix.length) return `Pink: ${reading.toFix.map((i) => bare(words[i].text)).join(", ")}. Read the whole sentence again, or keep going.`;
+    return listening ? "Listening. Read to the end of the paragraph." : "Tap Start reading, then read the story out loud.";
   }
 
   function afterMove() {
@@ -177,7 +179,7 @@ export function storyReader(story, save = async () => {}) {
         const r = reading.hearBlock(m.text, m.audioMs);
         if (m.text) {
           notes.push(`${m.text} [${(m.audioMs / 1000).toFixed(1)} s of sound, ${m.tookMs} ms to work out]`);
-          for (const i of r.pink) notes.push(`   Pink: "${bare(words[i].text)}", heard "${(reading.heard.get(i) || []).at(-1) || "nothing"}"`);
+          for (const i of r.pink) notes.push(`   Missed: "${bare(words[i].text)}", heard "${(reading.heard.get(i) || []).at(-1) || "nothing"}"`);
           if (r.fixed.length) notes.push(`   Fixed: ${r.fixed.map((i) => `"${bare(words[i].text)}"`).join(", ")}`);
           if (!r.tried) notes.push("   Ignored: did not sound like the story");
         }

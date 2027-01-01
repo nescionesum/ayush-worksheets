@@ -291,6 +291,7 @@ p.deck { font-family: var(--font-read); font-style: italic; font-size: 1.08rem; 
 .story .w { border-radius: 5px; padding: 2px 1px; cursor: pointer; }
 .story .w.read { background: #ffe45c; color: #15232e; }
 .story .w.next { box-shadow: inset 0 -3px 0 var(--accent); }
+.story .w.passed { background: #fff6c9; color: #15232e; }
 .story .w.pink { background: #ff9ecb; color: #15232e; }
 .story .w.saying { outline: 2px solid var(--accent); }
 .srcmark { font-family: var(--font-ui); font-size: 0.6em; color: var(--ink-soft); margin-left: 2px; }

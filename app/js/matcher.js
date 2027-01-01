@@ -10,7 +10,10 @@
 //  - Moving past a word needs proof: enough words after it read right.
 //  - Names and numbers are judged loosely, because the speech model often
 //    spells names its own way and writes numbers several ways. A name still has
-//    to sound roughly right: "Je, je" is not "Jezero".
+//    to sound roughly right: "Je, je" is not "Jezero". Rare words ("thaumatin")
+//    are judged the same way; the server says which ones are rare.
+//  - Misses show only once he has finished the paragraph, so nothing makes him
+//    stop in the middle of it.
 //  - A missing or swapped "a", "an" or "the" is not a miss once the
 //    next word is right. The model mixes those up by itself too often.
 //  - "It's" and "it is" count as the same, and so do other short forms.
@@ -94,8 +97,9 @@ const DATE_WORDS = new Set("monday tuesday wednesday thursday friday saturday su
 
 // Splits the story into words. Each gets: text (as printed), para, norm, kind,
 // and mark: a "[1]" source mark to show after it. Marks are never read aloud.
-// kind is "number", "name" or "word".
-export function prepareStory(paragraphs) {
+// kind is "number", "name", "rare" or "word". rare: list of norms.
+export function prepareStory(paragraphs, rare = []) {
+  const isRare = new Set(rare);
   const words = [];
   paragraphs.forEach((p, para) => {
     let sentenceStart = true;
@@ -121,6 +125,7 @@ export function prepareStory(paragraphs) {
   const names = new Set(words.filter((w) => w.kind === "name").map((w) => w.norm));
   const plain = new Set(words.filter((w) => /^[^A-Za-z0-9]*[a-z]/.test(w.text)).map((w) => w.norm));
   for (const w of words) if (w.kind === "word" && /^[^A-Za-z]*[A-Z]/.test(w.text) && names.has(w.norm) && !plain.has(w.norm)) w.kind = "name";
+  for (const w of words) if (w.kind === "word" && isRare.has(w.norm)) w.kind = "rare";
   return words;
 }
 
@@ -142,7 +147,7 @@ function matchScore(e, h, j, k) {
   }
   if (k > 4) return null;
   const a = alike(e.norm, joined);
-  if (e.kind === "name") {
+  if (e.kind === "name" || e.kind === "rare") {
     return a >= 0.55 ? 1.5 * a - 0.1 * (k - 1) : null;
   }
   if (e.norm.length >= 8 && a > 0.78) return 1.6 * a - 0.1 * (k - 1);
@@ -166,7 +171,10 @@ export function follow(words, cursor, text, { partial = false } = {}) {
   if (partial) h.pop();
   if (!h.length || cursor >= words.length) return none;
 
-  const lo = Math.max(0, cursor - LOOK_BACK);
+  // He may go back to fix a word, as far as the start of the paragraph he just read.
+  let lo = Math.max(0, cursor - LOOK_BACK);
+  const para = cursor ? words[cursor - 1].para : 0;
+  while (lo > 0 && words[lo - 1].para === para) lo--;
   const hi = Math.min(words.length, cursor + h.length + LOOK_AHEAD);
   const n = hi - lo, m = h.length, c = cursor - lo;
   const score = Array.from({ length: n + 1 }, () => new Float64Array(m + 1).fill(-Infinity));
@@ -231,8 +239,8 @@ export function follow(words, cursor, text, { partial = false } = {}) {
 
 // One reading of one story. Feed it text; it keeps the place and never stops him.
 export class Reading {
-  constructor(paragraphs) {
-    this.words = prepareStory(paragraphs);
+  constructor(paragraphs, rare) {
+    this.words = prepareStory(paragraphs, rare);
     this.cursor = 0;         // next word to read
     this.got = new Set();    // words read right
     this.pink = new Set();   // words he read past without saying right
@@ -243,11 +251,20 @@ export class Reading {
     this.ms = 0;             // sound in the blocks where he was reading
   }
   get done() { return this.cursor >= this.words.length; }
-  // "pink", "read" or "" for the screen
+  // For the screen: "read" (yellow), "passed" (pale: read past, not heard right),
+  // "pink" (the same, once the paragraph is finished) or ""
   look(i) {
     if (this.got.has(i) || this.preview.got.has(i)) return "read";
-    if (this.pink.has(i) || this.trying === i) return "pink";
-    return i < this.cursor ? "read" : ""; // a forgiven "a" or "the"
+    if (this.pink.has(i)) return this.finished(this.words[i].para) ? "pink" : "passed";
+    if (i < this.cursor) return "read"; // a forgiven "a" or "the"
+    return i < this.preview.cursor ? "passed" : "";
+  }
+  finished(para) { return this.done || this.words[this.cursor].para > para; }
+  // Pink words of the paragraph he just finished, until he starts the next one.
+  get toFix() {
+    const now = this.words[this.cursor], before = this.words[this.cursor - 1];
+    if (!now || !before || now.para === before.para) return [];
+    return [...this.pink].filter((i) => this.words[i].para === before.para).sort((a, b) => a - b);
   }
 
   // How far the words read right take him, and which words that leaves behind.

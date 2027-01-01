@@ -31,9 +31,9 @@ test("going back and reading a pink word right makes it yellow", () => {
   assert.deepEqual(pinks(r), []); assert.equal(next(r), "kutryk");
   assert.equal(r.summary().fixed[0].word, "heavy");
 });
-test("a wrong word right before a pause is pink but he is still at it", () => {
+test("a wrong word right before a pause: he is still at it", () => {
   const r = go("On Thursday the rowboat");
-  assert.equal(r.look(at("robot")), "pink"); assert.equal(next(r), "robot");
+  assert.equal(r.look(at("robot")), ""); assert.equal(next(r), "robot");
   r.hearBlock("robot Optimus carried");
   assert.equal(r.look(at("robot")), "read"); assert.equal(next(r), "2");
   const q = go("On Thursday the rowboat");
@@ -133,7 +133,7 @@ test("the preview only moves the highlight", () => {
   assert.equal(r.look(1), "read");
   const q = start(); q.hearPartial("On Thursday the rabbit Optimus carried two hea");
   assert.equal(q.words[q.preview.cursor].norm, "heavy");
-  assert.equal(q.look(at("robot")), ""); assert.equal(q.look(at("carried")), "read");
+  assert.equal(q.look(at("robot")), "passed"); assert.equal(q.look(at("carried")), "read");
   q.hearBlock("On Thursday the robot");
   assert.equal(q.look(at("carried")), "");
 });
@@ -161,4 +161,23 @@ test("a name heard in pieces is found even with an earlier \"a\" in the story", 
   assert.deepEqual(pinks(r), ["anil"]);
   r.hearBlock("A Neil?");
   assert.deepEqual(pinks(r), []); assert.equal(next(r), "of");
+});
+test("misses stay pale until the paragraph is finished, and can be fixed then", () => {
+  const long = "Robots play soccer on a field while many people stand near the gate and watch them kick one red ball back and forth for more than an hour every single day.";
+  const r = start(0, [long, "Then the crowd went home."]);
+  r.hearBlock(long.replace("soccer", "sucker").replace("every single day", "every"));
+  assert.equal(r.look(2), "passed"); assert.deepEqual(r.toFix, []);
+  r.hearBlock("every single day");
+  assert.equal(r.look(2), "pink"); assert.deepEqual(r.toFix, [2]);
+  r.hearBlock("Robots play soccer on a field"); // more than 25 words back
+  assert.equal(r.look(2), "read"); assert.deepEqual(r.toFix, []); assert.equal(next(r), "then");
+  r.hearBlock("Then the crowd went home"); assert.equal(r.done, true);
+});
+test("rare words are loose, others are not", () => {
+  const p = ["A protein called thaumatin that tastes sweet has receptors near it."];
+  const r = new Reading(p, ["thaumatin"]);
+  r.hearBlock("A protein called"); r.hearBlock("Dummatin"); r.hearBlock("that tastes sweet has receptacles near it");
+  assert.deepEqual(pinks(r), ["receptors"]);
+  const q = new Reading(p, ["thaumatin"]); q.hearBlock("a protein called comedy that tastes sweet");
+  assert.deepEqual(pinks(q), ["thaumatin"]);
 });

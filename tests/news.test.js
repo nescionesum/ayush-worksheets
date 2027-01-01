@@ -2,6 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { handleApi } from "../worker/src/core.js";
+import { isCommon, rareWords } from "../worker/src/rare.js";
+import { COMMON } from "../worker/src/common-words.js";
 import { minSeconds, validateNewsSet } from "../worker/src/news.js";
 
 const sample = JSON.parse(fs.readFileSync(new URL("../dev/fixtures/news-sample.json", import.meta.url), "utf8"));
@@ -121,4 +123,14 @@ test("news: read aloud is saved apart from the answers, same reading replaced, c
   const before = JSON.stringify(f);
   assert.equal((await send(reading, at("2026-12-06T19:53:00-05:00"))).data.closed, true);
   assert.equal(JSON.stringify(store.files["news/aloud/2026-12-06"]), before);
+});
+
+test("rare words: on the list or not, and sent with the story", async () => {
+  for (const w of COMMON.trim().split("\n")) assert.equal(isCommon(w), true, w);
+  for (const w of ["aaaaaa", "thaumatin", "zzzzzz", "molecul", "sensorz"]) assert.equal(isCommon(w), false, w);
+  const st = { paragraphs: ["Thaumatin is a see-through protein. On Tuesday the robot's thaumatin sensors saw Jezero."] };
+  assert.deepEqual(rareWords(st), ["thaumatin"]);
+  const store = memStore({ "news/sets/2026-12-06": sample });
+  const r = await call(store, "GET", "news/2026-12-06", null, at("2026-12-06T08:00:00-05:00"));
+  assert.ok(r.data.stories.every((s) => Array.isArray(s.rare)));
 });

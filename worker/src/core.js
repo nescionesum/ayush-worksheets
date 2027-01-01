@@ -11,6 +11,7 @@ import { todayET, minutesNowET, isEditable, weekClosed, mondayOf, addDays, CUTOF
 import { grade, reveal, stripQuestion, buildResult, gradeNews, newsReveal, stripNewsQuestion } from "./grade.js";
 import { checkSpelling, buildSpellingResult, wordDone } from "./spelling.js";
 import { pickRandomOld, RANDOM_SIZE } from "./srs.js";
+import { rareWords } from "./rare.js";
 import { NEWS, minSeconds, wordCount, SLACK_SECONDS, emptyProgress, progressFromResult, buildNewsResult, cleanReading, addReading } from "./news.js";
 
 // English and Math decide the day colour and the streak. Spelling is separate.
@@ -310,7 +311,7 @@ async function getNews(store, date, now) {
     const read = p.answeredAt != null;
     const q = st.question;
     return {
-      n: i + 1, headline: st.headline, deck: st.deck, desk: st.desk, paragraphs: st.paragraphs,
+      n: i + 1, headline: st.headline, deck: st.deck, desk: st.desk, paragraphs: st.paragraphs, rare: rareWords(st),
       words: wordCount(st), minSeconds: minSeconds(st),
       question: q ? stripNewsQuestion(q) : null,
       opened: p.openedAt != null, read,
