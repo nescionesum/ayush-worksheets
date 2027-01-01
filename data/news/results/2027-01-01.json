@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "title": "The Kids' Tech and Science Times",
+  "source": "app",
+  "total": 5,
+  "read": 1,
+  "right": 1,
+  "stories": [
+    {
+      "n": 1,
+      "headline": "A New Robot Plays Soccer and Helps Carry a Couch",
+      "read": true,
+      "given": 2,
+      "correct": true,
+      "answeredAt": "2027-01-01T20:59:46.618Z",
+      "seconds": 300,
+      "late": false
+    },
+    {
+      "n": 2,
+      "headline": "Astronauts Fix the Space Station's Cooling System",
+      "read": false,
+      "given": null,
+      "correct": null,
+      "answeredAt": null,
+      "seconds": null,
+      "late": null
+    },
+    {
+      "n": 3,
+      "headline": "How Can a Giant Molecule Taste So Sweet?",
+      "read": false,
+      "given": null,
+      "correct": null,
+      "answeredAt": null,
+      "seconds": null,
+      "late": null
+    },
+    {
+      "n": 4,
+      "headline": "A Tiny Chip Helps Study a Rare Cancer",
+      "read": false,
+      "given": null,
+      "correct": null,
+      "answeredAt": null,
+      "seconds": null,
+      "late": null
+    },
+    {
+      "n": 5,
+      "headline": "Three Helicopters Are Headed for Mars",
+      "read": false,
+      "given": null,
+      "correct": null,
+      "answeredAt": null,
+      "seconds": null,
+      "late": null
+    }
+  ],
+  "updatedAt": "2027-01-01T20:59:46.618Z"
+}
