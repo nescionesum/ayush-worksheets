@@ -1,0 +1,8 @@
+.gradle/
+build/
+local.properties
+keystore.properties
+*.p12
+*.jks
+app/libs/*.aar
+app/src/main/assets/silero_vad.onnx

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+<title>Read aloud test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <span class="eyebrow">Read aloud test</span>
+  <h1 id="headline"></h1>
+  <article id="story"></article>
+
+  <section id="finish" class="card hidden">
+    <h2>You read the whole story.</h2>
+    <p id="finishText"></p>
+    <button id="again" class="btn" type="button">Read it again</button>
+  </section>
+
+  <details class="card">
+    <summary>Test notes</summary>
+    <p class="note">What the phone heard, block by block. Gone when the app closes.</p>
+    <button id="copy" class="btn ghost" type="button">Copy test notes</button>
+    <ol id="log"></ol>
+  </details>
+</main>
+
+<footer id="bar">
+  <p id="status" role="status"></p>
+  <progress id="dl" class="hidden" max="1" value="0"></progress>
+  <div class="row">
+    <button id="main" class="btn big" type="button" disabled>Loading</button>
+    <button id="skip" class="btn ghost hidden" type="button">Skip word</button>
+    <span id="meter" class="hidden" aria-hidden="true"><i></i></span>
+  </div>
+</footer>
+<script type="module" src="ui.js"></script>
+</body>
+</html>
