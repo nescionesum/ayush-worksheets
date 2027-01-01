@@ -1,0 +1,284 @@
+{
+  "date": "2027-01-01",
+  "leap": [
+    "6-2",
+    "6-6"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "accept": [
+        "88,786"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "Add: 52,314 + 36,472",
+      "skill": "3-3",
+      "skillTitle": "Understand an Addition Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted instead of adding",
+          "value": "15,842"
+        },
+        {
+          "tag": "put a digit in the wrong place",
+          "value": "55,961"
+        },
+        {
+          "tag": "added a column wrong",
+          "value": "88,686"
+        }
+      ],
+      "type": "numeric",
+      "why": "Add each place from right to left: 4 plus 2 is 6, 1 plus 7 is 8, 3 plus 4 is 7, 2 plus 6 is 8, and 5 plus 3 is 8. No place needs regrouping, so the sum is 88,786."
+    },
+    {
+      "accept": [
+        "304"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "A bike trail is 700 meters long. Ayush has already ridden 396 meters. How many meters are left? Hint: 396 is 4 less than 400.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "296"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,096"
+        },
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "496"
+        }
+      ],
+      "type": "numeric",
+      "unit": "m",
+      "why": "700 minus 400 is 300. But Ayush rode 4 meters less than 400, so add those 4 back. 300 plus 4 is 304 meters left."
+    },
+    {
+      "accept": [
+        "252,542"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Subtract: 600,200 − 347,658",
+      "skill": "3-7",
+      "skillTitle": "Understand a Subtraction Algorithm Involving Regrouping",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "347,458"
+        },
+        {
+          "tag": "forgot to regroup",
+          "value": "363,652"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "947,858"
+        }
+      ],
+      "type": "numeric",
+      "why": "You have to regroup across the zeros, trading from the 2 hundreds and from the 6 hundred thousands. Working carefully place by place gives 252,542. You can check by adding 252,542 and 347,658 to get 600,200."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush practiced piano for 72 minutes this week. That is 8 times as long as his friend Maya practiced. How many minutes did Maya practice?",
+      "skill": "4-4",
+      "skillTitle": "Solve Comparison Problems Using Division",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "576"
+        },
+        {
+          "tag": "subtracted instead of dividing (additive comparison)",
+          "value": "64"
+        },
+        {
+          "tag": "added instead of dividing (additive comparison)",
+          "value": "80"
+        }
+      ],
+      "type": "numeric",
+      "unit": "minutes",
+      "why": "Ayush practiced 8 times as long as Maya, so Maya's time is 72 split into 8 equal parts. 72 divided by 8 is 9, so Maya practiced 9 minutes."
+    },
+    {
+      "accept": [
+        "9"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "A coding game has 36 robots. Ayush can split them into equal teams with no robot left over. How many different team sizes are possible? Count 1 and 36 too.",
+      "skill": "5-1",
+      "skillTitle": "Understand Factors of a Number",
+      "theme": "coding",
+      "traps": [
+        {
+          "tag": "counted a repeated factor twice",
+          "value": "10"
+        },
+        {
+          "tag": "left out 1 and the number itself",
+          "value": "7"
+        },
+        {
+          "tag": "missed a factor pair",
+          "value": "8"
+        }
+      ],
+      "type": "numeric",
+      "why": "The factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18 and 36. Six times 6 is 36, so 6 only counts once. That makes 9 team sizes."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "thought 1 is a prime number",
+        "1": "missed a factor pair",
+        "3": "thought odd numbers are always prime"
+      },
+      "choices": [
+        "1",
+        "91",
+        "37",
+        "51"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "Ayush's Android phone asks him to pick a prime number for a puzzle. Which number is prime?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "phones",
+      "type": "mc",
+      "why": "37 is prime because its only factors are 1 and 37. 91 is 7 times 13, 51 is 3 times 17, and 1 has only one factor, so none of those are prime."
+    },
+    {
+      "accept": [
+        "4"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "How many prime numbers are there between 20 and 40?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "10"
+        },
+        {
+          "tag": "missed a prime number",
+          "value": "3"
+        },
+        {
+          "tag": "thought a square number like 49 is prime",
+          "value": "5"
+        }
+      ],
+      "type": "numeric",
+      "why": "The prime numbers between 20 and 40 are 23, 29, 31 and 37. Numbers like 21, 27, 33 and 39 are odd but have other factors, like 3. So there are 4 primes."
+    },
+    {
+      "answer": 3,
+      "choiceTags": {
+        "0": "found a multiple of only one number",
+        "1": "added instead of finding a common multiple",
+        "2": "found a multiple of only one number"
+      },
+      "choices": [
+        "16",
+        "7",
+        "30",
+        "36"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "In karate class, a drum beats on every 3rd count and Sensei claps on every 4th count. On which of these counts do the drum and the clap happen together?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "karate",
+      "type": "mc",
+      "why": "36 is a multiple of 3, because 3 times 12 is 36, and a multiple of 4, because 4 times 9 is 36. 16 is only a multiple of 4 and 30 is only a multiple of 3, so 36 is the count where both happen."
+    },
+    {
+      "accept": [
+        "35,000"
+      ],
+      "example": "To estimate 62 times 318, round 62 to 60 and round 318 to 300. The basic fact 6 times 3 is 18. Add the three zeros to get about 18,000.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A bike factory builds 489 bikes each week for 73 weeks. Estimate the total number of bikes by rounding each factor to its greatest place, then multiplying.",
+      "skill": "6-2",
+      "skillTitle": "Estimate Products",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "found the exact product instead of estimating",
+          "value": "35,697"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "28,000"
+        },
+        {
+          "tag": "rounded in the wrong direction",
+          "value": "40,000"
+        },
+        {
+          "tag": "dropped a zero",
+          "value": "3,500"
+        }
+      ],
+      "type": "numeric",
+      "unit": "bikes",
+      "why": "Round 73 down to 70 and round 489 up to 500. The basic fact 7 times 5 is 35. Add the three zeros to get about 35,000 bikes."
+    },
+    {
+      "accept": [
+        "3,500"
+      ],
+      "example": "To multiply 40 times 60, first do the basic fact 4 times 6, which is 24. There is one zero in 40 and one in 60. Write two zeros after 24 to get 2,400.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "At a piano recital, 70 students each play for 50 seconds. How many seconds of music is that in all?",
+      "skill": "6-6",
+      "skillTitle": "Multiply Two Multiples of 10",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "dropped a zero",
+          "value": "350"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "35"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "35,000"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "120"
+        }
+      ],
+      "type": "numeric",
+      "unit": "seconds",
+      "why": "First do the basic fact 7 times 5, which is 35. There is one zero in 70 and one zero in 50, so write two zeros after 35. That makes 3,500 seconds."
+    }
+  ]
+}

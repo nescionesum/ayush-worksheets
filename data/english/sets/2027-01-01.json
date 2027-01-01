@@ -1,0 +1,159 @@
+{
+  "date": "2027-01-01",
+  "domain": "history",
+  "level": 5.3,
+  "passage": "In ancient Rome, the year once began in March. That was when farmers returned to their fields and armies marched out again. January and February did not even exist at first; they were added later to a calendar that held only ten months. About 2,100 years ago, Roman officials moved the opening of the year to the first day of January, because that was the day the city's top leaders, called consuls, took office. The month carried the name of Janus, a god pictured with two faces, one looking back and one looking forward. Centuries later, rulers corrected the calendar again so the months lined up with the sun, but nobody moved the first day. Most of the world still counts from it.",
+  "passageTitle": "Why the Year Starts in January",
+  "questions": [
+    {
+      "answer": 1,
+      "choices": [
+        "The priest read the new calendar quick and then rang the bell.",
+        "The priest read the new calendar quickly and then rang the bell.",
+        "The priest read the new calendar quicker and then rang the bell.",
+        "The priest read the new calendar quickest and then rang the bell."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "Many words that tell how something is done end in the letters l y. Which sentence uses that kind of word correctly?",
+      "skill": "grammar",
+      "why": "The word quickly tells how the priest read, and words that tell how something is done usually end in l y."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "farmer's fields",
+        "farmers fields",
+        "farmers' fields",
+        "farmers's fields"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 2,
+      "prompt": "The fields belonged to all of the farmers, not to one farmer. Which spelling shows that?",
+      "skill": "possession",
+      "why": "The word farmers already ends in the letter s, so the apostrophe goes after the s to show the fields belong to all of them."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Yes, the new year really does begin in the middle of winter.",
+        "Yes the new year really does begin in the middle of winter.",
+        "Yes the new year, really does begin in the middle of winter.",
+        "Yes the new year really does begin, in the middle of winter."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "When a sentence begins with yes, no, or well, a comma comes right after that word. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The comma belongs right after the word yes, because that word is an answer sitting in front of the rest of the sentence."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "The Roman calendar was confusinger than ours.",
+        "The Roman calendar was most confusing than ours.",
+        "The Roman calendar was more confusinger than ours.",
+        "The Roman calendar was more confusing than ours."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 4,
+      "prompt": "Short adjectives add er to compare two things, but longer adjectives use the word more in front instead. Which sentence compares correctly?",
+      "skill": "grammar",
+      "why": "Confusing is a long adjective, so it needs the word more in front of it and never an er ending."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "The consuls' order was read aloud in the priest's temple.",
+        "The consul's order was read aloud in the priests' temple.",
+        "The consuls order was read aloud in the priests' temple.",
+        "The consuls' order was read aloud in the priests' temple."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "The sentence below has two owners. The order belonged to all of the consuls, and the temple belonged to one priest. Which sentence puts both apostrophes in the right place?",
+      "skill": "possession",
+      "why": "Consuls means more than one, so its apostrophe follows the s, and priest means only one, so its apostrophe comes before the s."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "party",
+        "season",
+        "year",
+        "beginning"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 6,
+      "prompt": "An annual festival happens once a year, and an anniversary marks one year since something happened. What does the Latin root ann mean?",
+      "skill": "vocabulary",
+      "why": "The root ann means year, which is why an annual event comes back once every year."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "their",
+        "farmer's",
+        "year's",
+        "days"
+      ],
+      "italic": "The farmer's returned to their fields when the year's first warm days arrived.",
+      "label": "Possession",
+      "n": 7,
+      "prompt": "One word in the sentence below has an apostrophe it does not need. Which word is it?",
+      "skill": "possession",
+      "why": "The word farmers here only means more than one farmer, and nothing belongs to them, so it should have no apostrophe at all."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "Because farmers went back to their fields in January.",
+        "Because January and February were the last months added to the calendar.",
+        "Because the god Janus was pictured with two faces.",
+        "Because the city's top leaders took office on that day."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, why did Roman officials move the opening of the year to the first day of January?",
+      "skill": "comprehension",
+      "why": "The passage says the consuls, who were the top leaders of the city, began their jobs on the first day of January, so the year was moved to start then."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "Janus was the most powerful god in all of Rome.",
+        "January has two halves, one cold and one warm.",
+        "One face can look back at the year that ended while the other looks ahead at the year starting.",
+        "The Romans added two new months to the calendar at the same time."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "Based on the passage, why does a god with two faces suit the month that opens the year?",
+      "skill": "comprehension",
+      "why": "The passage says one face of Janus looks back and the other looks forward, which is just what people do at the turn of a year."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "Later rulers had forgotten which day the year used to begin on.",
+        "The later changes fixed how the months lined up with the sun, not which day the year began.",
+        "The Romans had stopped using months by that time.",
+        "Farmers refused to let the year begin in March again."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "The passage says later rulers corrected the calendar again, but nobody moved the first day. Which choice best explains why the start of the year stayed where it was?",
+      "skill": "comprehension",
+      "why": "The later rulers were fixing how the calendar matched the sun, and that work had nothing to do with which day the year began."
+    }
+  ]
+}
