@@ -3,8 +3,8 @@
   "title": "The Kids' Tech and Science Times",
   "source": "app",
   "total": 5,
-  "read": 2,
-  "right": 2,
+  "read": 3,
+  "right": 3,
   "stories": [
     {
       "n": 1,
@@ -29,12 +29,12 @@
     {
       "n": 3,
       "headline": "How Can a Giant Molecule Taste So Sweet?",
-      "read": false,
-      "given": null,
-      "correct": null,
-      "answeredAt": null,
-      "seconds": null,
-      "late": null
+      "read": true,
+      "given": 3,
+      "correct": true,
+      "answeredAt": "2027-01-01T21:31:21.633Z",
+      "seconds": 252,
+      "late": false
     },
     {
       "n": 4,
@@ -57,5 +57,5 @@
       "late": null
     }
   ],
-  "updatedAt": "2027-01-01T21:20:17.411Z"
+  "updatedAt": "2027-01-01T21:31:21.633Z"
 }
