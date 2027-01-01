@@ -1,5 +1,5 @@
 {
-  "generatedFor": "2026-12-31",
+  "generatedFor": "2027-01-01",
   "gaps": [
     1,
     3,
@@ -31,7 +31,7 @@
       "lastSeen": "2026-12-07",
       "seen": 1,
       "learned": false,
-      "sentence": "The sponge absorbed all of the spilled water."
+      "sentence": "The dry soil quickly absorbed all of the rain."
     },
     {
       "word": "afford",
@@ -42,7 +42,7 @@
       "lastSeen": "2026-12-07",
       "seen": 1,
       "learned": false,
-      "sentence": "Can we afford a new phone case this month?"
+      "sentence": "I saved my coins so I could afford a new book."
     },
     {
       "word": "alarm",
@@ -53,7 +53,7 @@
       "lastSeen": "2026-12-07",
       "seen": 1,
       "learned": false,
-      "sentence": "The alarm rang at six in the morning."
+      "sentence": "The fire alarm beeped loudly when the toast burned."
     },
     {
       "word": "butter",
@@ -119,7 +119,7 @@
       "lastSeen": "2026-12-07",
       "seen": 1,
       "learned": false,
-      "sentence": "The rover will explore the surface of Mars."
+      "sentence": "We packed snacks to explore the trail behind our house."
     },
     {
       "word": "female",
@@ -273,7 +273,7 @@
       "lastSeen": "2026-12-07",
       "seen": 1,
       "learned": false,
-      "sentence": "The marketplace was full of fresh vegetables."
+      "sentence": "People sold rugs and spices at the crowded marketplace."
     },
     {
       "word": "member",
@@ -510,12 +510,12 @@
       "word": "torture",
       "step": 1,
       "shaky": true,
-      "since": "2026-12-30",
-      "due": "2026-12-31",
-      "lastSeen": "2026-12-30",
-      "seen": 5,
+      "since": "2026-12-31",
+      "due": "2027-01-01",
+      "lastSeen": "2026-12-31",
+      "seen": 6,
       "learned": false,
-      "sentence": "Sitting still through the long movie was torture for my brother."
+      "sentence": "Cleaning my whole messy room today felt like torture."
     },
     {
       "word": "turkey",

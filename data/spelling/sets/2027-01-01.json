@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-01",
+  "unit": "Unit 3, review",
+  "source": "Todoist task \"Ayush: spelling (Unit 3)\"",
+  "words": [
+    {"word": "torture", "sentence": "Cleaning my whole messy room today felt like torture.", "kind": "review"},
+    {"word": "absorbed", "sentence": "The dry soil quickly absorbed all of the rain.", "kind": "review"},
+    {"word": "afford", "sentence": "I saved my coins so I could afford a new book.", "kind": "review"},
+    {"word": "alarm", "sentence": "The fire alarm beeped loudly when the toast burned.", "kind": "review"},
+    {"word": "explore", "sentence": "We packed snacks to explore the trail behind our house.", "kind": "review"},
+    {"word": "marketplace", "sentence": "People sold rugs and spices at the crowded marketplace.", "kind": "review"}
+  ]
+}
