@@ -3,8 +3,8 @@
   "title": "The Kids' Tech and Science Times",
   "source": "app",
   "total": 5,
-  "read": 1,
-  "right": 1,
+  "read": 2,
+  "right": 2,
   "stories": [
     {
       "n": 1,
@@ -19,12 +19,12 @@
     {
       "n": 2,
       "headline": "Astronauts Fix the Space Station's Cooling System",
-      "read": false,
-      "given": null,
-      "correct": null,
-      "answeredAt": null,
-      "seconds": null,
-      "late": null
+      "read": true,
+      "given": 0,
+      "correct": true,
+      "answeredAt": "2027-01-01T21:20:17.411Z",
+      "seconds": 338,
+      "late": false
     },
     {
       "n": 3,
@@ -57,5 +57,5 @@
       "late": null
     }
   ],
-  "updatedAt": "2027-01-01T20:59:46.618Z"
+  "updatedAt": "2027-01-01T21:20:17.411Z"
 }
