@@ -1,0 +1,187 @@
+{
+  "date": "2027-01-01",
+  "title": "The Kids' Tech and Science Times",
+  "shorter": false,
+  "note": "",
+  "stories": [
+    {
+      "n": 1,
+      "headline": "A New Robot Plays Soccer and Helps Carry a Couch",
+      "deck": "Tesla shows its latest humanoid robot, and says no person was steering it.",
+      "desk": "Technology Desk",
+      "paragraphs": [
+        "On Thursday, the last day of 2026, the car company Tesla released a video of its newest robot, called Optimus Gen 3 [1]. It is a humanoid robot, which means it is shaped a bit like a person, with a head, arms, hands and legs.",
+        "In the video, two robots play soccer on an outdoor field. In other scenes, a pair of robots carries a couch together across a factory floor. Robots also move groceries from wire shelves into blue bins [2].",
+        "One clip shows a robot trying to pick up a red ball. It misses the first time. Then it moves into a better position and tries again, and this time it gets the ball [2].",
+        "Tesla says the robots did everything on their own, using their own cameras and computers, with no person controlling them from far away [1][2]. That is a big claim. Remember that the video was made by the company itself. No outside testers have checked it, and the reports do not say how often the robots succeed or fail [1][2].",
+        "You cannot buy one yet. Tesla says the robot's features and looks may still change [2]."
+      ],
+      "question": {
+        "prompt": "In the video, what does a robot do after it misses a ball on its first try?",
+        "choices": [
+          "It asks a person to hand the ball to it",
+          "It gives up and walks back to the soccer field",
+          "It moves into a better position and tries again",
+          "It asks a second robot to pick the ball up"
+        ],
+        "answer": 2,
+        "why": "The robot moved into a better position and tried again, and then it picked up the ball."
+      }
+    },
+    {
+      "n": 2,
+      "headline": "Astronauts Fix the Space Station's Cooling System",
+      "deck": "After a pump broke, two spacewalkers went outside to get things cool again.",
+      "desk": "Science Desk",
+      "paragraphs": [
+        "The International Space Station has lots of electronics, and electronics make heat. To get rid of it, the station has two outside cooling loops. Pumps push a chemical called ammonia through pipes to large panels called radiators, which let the heat escape [3].",
+        "On December 21, the pump in one loop, called Loop B, stopped working [4]. Some equipment had to be shut off. If the other pump had also failed, the crew might even have had to come home early [3].",
+        "Fixing it was tricky. On a first spacewalk on Christmas Eve, the crew could not disconnect one of the ammonia lines. On Sunday, they freed a stuck clamp, took out the broken pump and put in a spare [3].",
+        "On Tuesday, December 29, astronauts Anil Menon of NASA and Joshua Kutryk of Canada finished the job. They spent 6 hours and 27 minutes outside, connecting the pipes and moving the old pump, which weighs 780 pounds on Earth, to a storage spot [3][4].",
+        "Then flight controllers on the ground started the new pump. It worked, and Loop B was back in business [4]."
+      ],
+      "question": {
+        "prompt": "What was the job of the broken pump?",
+        "choices": [
+          "To push ammonia through a loop that carries heat away",
+          "To push fresh air into the room where the crew sleeps",
+          "To move drinking water from one module to another",
+          "To pump fuel to the rockets that steer the station"
+        ],
+        "answer": 0,
+        "why": "The pump pushed ammonia through a cooling loop so that heat could be carried away from the station."
+      }
+    },
+    {
+      "n": 3,
+      "headline": "How Can a Giant Molecule Taste So Sweet?",
+      "deck": "Scientists finally see how a protein from a fruit tricks your tongue.",
+      "desk": "Science Desk",
+      "paragraphs": [
+        "A West African fruit contains a protein called thaumatin that tastes amazingly sweet. Molecule for molecule, it is more than 100,000 times sweeter than table sugar [5]. A molecule is a tiny group of atoms stuck together.",
+        "This was a puzzle. Your tongue has sweet receptors, which are like tiny sensors. Part of the receptor is a pocket named the \"Venus flytrap,\" after the plant that snaps shut on bugs. Sugar and artificial sweeteners slip inside this pocket, and it closes around them [5].",
+        "But thaumatin is more than 60 times bigger than a sugar molecule. It is far too big to fit inside [5].",
+        "Scientists at Columbia University used a special method that freezes samples and takes very detailed pictures with electrons. They saw that thaumatin grabs several parts of the receptor and pushes the flytrap closed from the outside [5]. That changes the receptor's shape, which sends the \"sweet!\" signal.",
+        "The study was published on December 31 in the journal Cell. The researchers say it could help people design new sweeteners made from proteins [5]."
+      ],
+      "question": {
+        "prompt": "How does thaumatin turn on the sweet receptor?",
+        "choices": [
+          "It melts into small sugars that fit inside the pocket",
+          "It slides deep inside the pocket and stays there",
+          "It makes your mouth produce its own sugar",
+          "It grabs the receptor and closes the pocket from outside"
+        ],
+        "answer": 3,
+        "why": "Thaumatin is too big to get in, so it grabs the receptor and closes the pocket from the outside."
+      }
+    },
+    {
+      "n": 4,
+      "headline": "A Tiny Chip Helps Study a Rare Cancer",
+      "deck": "Researchers build a mini model of a tumor to learn how it gets its blood supply.",
+      "desk": "Science Desk",
+      "paragraphs": [
+        "Some cancers are so rare that doctors have few samples to study. Researchers in Japan at Kyoto University found a clever way to help. They built a \"tumor-on-a-chip,\" a small device with tiny channels for fluid, where living cells can grow [6].",
+        "A tumor is a lump of cells that grows when it should not. Like other body parts, it needs blood to grow. The team studied a rare kidney cancer known for having a thick web of blood vessels [6].",
+        "Inside the chip, they grew cancer cells from mice together with two kinds of human cells. One kind lines the insides of blood vessels. The other kind, called pericytes, wraps around the vessels. The cells grew together for nine days [6].",
+        "The kidney cancer needed the pericytes to build lots of new vessels. The team also found a body signal that acts like a brake on vessel growth. The pericytes seemed to release that brake [6].",
+        "This is early lab research, not a new treatment. Still, the chip could help scientists test ideas for rare cancers [6]."
+      ],
+      "question": {
+        "prompt": "In the chip study, what did the pericytes seem to do?",
+        "choices": [
+          "Eat the cancer cells so the tumor shrank",
+          "Release a brake so more blood vessels could grow",
+          "Turn healthy kidney cells into new cancer cells",
+          "Block the fluid from moving through the channels"
+        ],
+        "answer": 1,
+        "why": "The pericytes seemed to release a brake, which let more blood vessels grow."
+      }
+    },
+    {
+      "n": 5,
+      "headline": "Three Helicopters Are Headed for Mars",
+      "deck": "NASA is building a heat shield to protect them on the fiery trip down.",
+      "desk": "Inventions Desk",
+      "paragraphs": [
+        "NASA is working on a mission called SkyFall that plans to send three small helicopters to Mars, arriving in 2030 [7].",
+        "The landing plan is unusual. The helicopters will ride inside a protective capsule. Then they will come out while still in the air and fly themselves down to the surface [7].",
+        "Their jobs include searching for ice hidden under the ground, collecting information about the air and land, and mapping places for future exploration [7]. The mission builds on Ingenuity, NASA's earlier Mars helicopter [7].",
+        "First, the capsule has to survive. A spacecraft hitting the air of Mars at high speed gets very hot, so it needs a heat shield. NASA's Ames Research Center is building this one [7].",
+        "The shell is 2.65 meters across, which is almost 9 feet. That is more than five times bigger than the largest heat shield Ames had built before [7]."
+      ],
+      "question": {
+        "prompt": "How will the three helicopters get to the ground on Mars?",
+        "choices": [
+          "They will come out in midair and fly themselves down",
+          "They will be lowered on long ropes by a rover",
+          "They will stay inside the capsule until it lands",
+          "They will bounce to the ground inside giant airbags"
+        ],
+        "answer": 0,
+        "why": "The helicopters will come out of the capsule in midair and fly themselves to the surface."
+      }
+    }
+  ],
+  "wordLab": [
+    {
+      "word": "humanoid",
+      "meaning": "Shaped something like a human."
+    },
+    {
+      "word": "receptor",
+      "meaning": "A tiny part of a cell that senses a signal, such as a sweet taste."
+    },
+    {
+      "word": "radiator",
+      "meaning": "A part that lets heat escape so something can stay cool."
+    }
+  ],
+  "thinkingQuestion": "If you could have a robot learn one chore at your home, which would you pick, and what would be the hardest part for the robot?",
+  "references": [
+    {
+      "n": 1,
+      "title": "Tesla Unveils Optimus Gen 3 With Fully Autonomous Demonstrations",
+      "source": "Drive Tesla Canada",
+      "url": "https://driveteslacanada.ca/news/tesla-optimus-gen-3/"
+    },
+    {
+      "n": 2,
+      "title": "Tesla debuts Optimus Gen 3 with soccer footage it says uses no remote operators",
+      "source": "Superpower Daily",
+      "url": "https://superpowerdaily.com/posts/tesla-debuts-optimus-gen-3-with-soccer-footage-it-says-uses-no-remote-operators"
+    },
+    {
+      "n": 3,
+      "title": "Successful spacewalk complete; replacement coolant pump up and running",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/"
+    },
+    {
+      "n": 4,
+      "title": "Astronauts Complete Spacewalk, Restore Station Cooling Functionality",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+    },
+    {
+      "n": 5,
+      "title": "Much sweeter than sugar, fruit protein gives up secrets",
+      "source": "BrightSurf",
+      "url": "https://www.brightsurf.com/news/1GRY2KX8/much-sweeter-than-sugar-fruit-protein-gives-up-secrets.html"
+    },
+    {
+      "n": 6,
+      "title": "A Tiny Chip Reveals a Hidden Weakness in a Rare Kidney Cancer",
+      "source": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261230080903.htm"
+    },
+    {
+      "n": 7,
+      "title": "NASA Builds SkyFall Mission's Heat Shield",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/blogs/mars/2026/12/29/nasa-builds-skyfall-missions-heat-shield/"
+    }
+  ]
+}
