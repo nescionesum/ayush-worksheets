@@ -3,7 +3,7 @@
   "title": "The Kids' Tech and Science Times",
   "source": "app",
   "total": 5,
-  "read": 4,
+  "read": 5,
   "right": 3,
   "stories": [
     {
@@ -49,13 +49,13 @@
     {
       "n": 5,
       "headline": "Three Helicopters Are Headed for Mars",
-      "read": false,
-      "given": null,
-      "correct": null,
-      "answeredAt": null,
-      "seconds": null,
-      "late": null
+      "read": true,
+      "given": 2,
+      "correct": false,
+      "answeredAt": "2027-01-02T02:38:57.130Z",
+      "seconds": 343,
+      "late": false
     }
   ],
-  "updatedAt": "2027-01-02T02:30:30.267Z"
+  "updatedAt": "2027-01-02T02:38:57.130Z"
 }
