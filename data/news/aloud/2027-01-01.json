@@ -335,9 +335,40 @@
             }
           ],
           "late": false
+        },
+        {
+          "id": "2027-01-02T02:21:08.113Z",
+          "finished": false,
+          "wordsTotal": 173,
+          "wordsRead": 17,
+          "seconds": 35,
+          "wpm": 29,
+          "missed": [
+            {
+              "word": "are",
+              "heard": [
+                "were"
+              ]
+            }
+          ],
+          "fixed": [
+            {
+              "word": "Researchers",
+              "heard": [
+                "messages"
+              ]
+            },
+            {
+              "word": "Kyoto",
+              "heard": [
+                "taiyo"
+              ]
+            }
+          ],
+          "late": false
         }
       ]
     }
   ],
-  "updatedAt": "2027-01-01T22:57:16.853Z"
+  "updatedAt": "2027-01-02T02:23:01.414Z"
 }
