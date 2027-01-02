@@ -434,7 +434,110 @@
           "late": false
         }
       ]
+    },
+    {
+      "n": 5,
+      "headline": "Three Helicopters Are Headed for Mars",
+      "readings": [
+        {
+          "id": "2027-01-02T02:33:13.819Z",
+          "finished": true,
+          "wordsTotal": 142,
+          "wordsRead": 140,
+          "seconds": 182,
+          "wpm": 46,
+          "missed": [
+            {
+              "word": "gets",
+              "heard": [
+                "getting"
+              ]
+            },
+            {
+              "word": "Ames",
+              "heard": [
+                "arms"
+              ]
+            }
+          ],
+          "fixed": [
+            {
+              "word": "that",
+              "heard": [
+                "doc"
+              ]
+            },
+            {
+              "word": "protective",
+              "heard": [
+                "protected"
+              ]
+            },
+            {
+              "word": "out",
+              "heard": [
+                ""
+              ]
+            },
+            {
+              "word": "themselves",
+              "heard": [
+                "south"
+              ]
+            },
+            {
+              "word": "jobs",
+              "heard": [
+                "drop"
+              ]
+            },
+            {
+              "word": "include",
+              "heard": [
+                "includes"
+              ]
+            },
+            {
+              "word": "searching",
+              "heard": [
+                "search"
+              ]
+            },
+            {
+              "word": "collecting",
+              "heard": [
+                "collect the"
+              ]
+            },
+            {
+              "word": "land",
+              "heard": [
+                "landing"
+              ]
+            },
+            {
+              "word": "earlier",
+              "heard": [
+                "early"
+              ]
+            },
+            {
+              "word": "hitting",
+              "heard": [
+                "hit"
+              ]
+            },
+            {
+              "word": "speed",
+              "heard": [
+                "speeds"
+              ]
+            }
+          ],
+          "late": false
+        }
+      ]
     }
   ],
-  "updatedAt": "2027-01-02T02:29:25.409Z"
+  "updatedAt": "2027-01-02T02:38:47.523Z"
 }
