@@ -1,0 +1,277 @@
+{
+  "date": "2027-01-02",
+  "leap": [
+    "6-8",
+    "7-1"
+  ],
+  "learnedThrough": "5-6",
+  "questions": [
+    {
+      "answer": 1,
+      "choiceTags": {
+        "0": "multiplied by the digit instead of by ten",
+        "2": "counted one place too many",
+        "3": "added instead of multiplying (additive comparison)"
+      },
+      "choices": [
+        "60,000 is 6 times as much as 6,000",
+        "60,000 is 10 times as much as 6,000",
+        "60,000 is 100 times as much as 6,000",
+        "60,000 is 1 more than 6,000"
+      ],
+      "kind": "review",
+      "n": 1,
+      "prompt": "A space probe flew 60,000 kilometers on Monday and 6,000 kilometers on Tuesday. Which sentence about the two distances is true?",
+      "skill": "2-1",
+      "skillTitle": "Understand the Structure of Multi-Digit Numbers",
+      "theme": "space",
+      "type": "mc",
+      "why": "The 6 in 60,000 is in the ten thousands place, one place to the left of the 6 in 6,000. Each place to the left is worth 10 times as much, so 60,000 is 10 times as much as 6,000."
+    },
+    {
+      "accept": [
+        "213"
+      ],
+      "kind": "review",
+      "n": 2,
+      "prompt": "Subtract: 512 − 299. Hint: 299 is 1 less than 300.",
+      "skill": "3-5",
+      "skillTitle": "Strategies to Subtract Multi-Digit Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "adjusted in the wrong direction",
+          "value": "211"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "811"
+        },
+        {
+          "tag": "subtracted the smaller digit from the larger",
+          "value": "387"
+        }
+      ],
+      "type": "numeric",
+      "why": "512 minus 300 is 212. You took away 1 too many, so add 1 back. The answer is 213."
+    },
+    {
+      "accept": [
+        "562,522"
+      ],
+      "kind": "review",
+      "n": 3,
+      "prompt": "Subtract: 987,654 − 425,132.",
+      "skill": "3-6",
+      "skillTitle": "Understand a Subtraction Algorithm",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "added instead of subtracting",
+          "value": "1,412,786"
+        },
+        {
+          "tag": "subtracted a column wrong",
+          "value": "562,422"
+        }
+      ],
+      "type": "numeric",
+      "why": "Subtract one place at a time, starting with the ones. Every digit on top is bigger than the digit below it, so no regrouping is needed. The answer is 562,522."
+    },
+    {
+      "accept": [
+        "355"
+      ],
+      "kind": "review",
+      "n": 4,
+      "prompt": "Ayush's piano school sold 1,875 tickets for its winter concert and 2,460 tickets for its spring concert. Only 3,980 of those tickets were used. How many tickets were not used?",
+      "skill": "3-8",
+      "skillTitle": "Represent and Solve Multi-Step Problems",
+      "theme": "piano",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "4,335"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "8,315"
+        },
+        {
+          "tag": "used only two of the numbers",
+          "value": "2,105"
+        }
+      ],
+      "type": "numeric",
+      "unit": "tickets",
+      "why": "First add the tickets sold: 1,875 plus 2,460 is 4,335. Then subtract the tickets used: 4,335 minus 3,980 is 355 tickets not used."
+    },
+    {
+      "accept": [
+        "45"
+      ],
+      "kind": "review",
+      "n": 5,
+      "prompt": "Ayush has 95 dollars. He buys a bike helmet for 38 dollars and a water bottle for 12 dollars. How many dollars does he have left?",
+      "skill": "3-9",
+      "skillTitle": "Solve Multi-Step Problems Involving Addition and Subtraction",
+      "theme": "biking",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "57"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "69"
+        },
+        {
+          "tag": "stopped after the first step",
+          "value": "50"
+        }
+      ],
+      "type": "numeric",
+      "unit": "dollars",
+      "why": "He spends 38 plus 12, which is 50 dollars. Then 95 minus 50 is 45. Ayush has 45 dollars left."
+    },
+    {
+      "accept": [
+        "448"
+      ],
+      "kind": "review",
+      "n": 6,
+      "prompt": "An old phone holds 64 gigabytes. A new Android phone holds 8 times as much. How many more gigabytes does the new phone hold than the old phone?",
+      "skill": "4-3",
+      "skillTitle": "Solve Comparison Problems Using Multiplication",
+      "theme": "phones",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "512"
+        },
+        {
+          "tag": "added instead of multiplying (additive comparison)",
+          "value": "72"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "576"
+        }
+      ],
+      "type": "numeric",
+      "unit": "GB",
+      "why": "First find 8 times 64, which is 512 gigabytes for the new phone. Then subtract the old phone's 64 gigabytes. 512 minus 64 is 448 more gigabytes."
+    },
+    {
+      "accept": [
+        "49"
+      ],
+      "kind": "review",
+      "n": 7,
+      "prompt": "I am an odd number between 40 and 50. I am composite, and I am not 45. What number am I?",
+      "skill": "5-2",
+      "skillTitle": "Understand Prime and Composite Numbers",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "47"
+        },
+        {
+          "tag": "thought odd numbers are always prime",
+          "value": "43"
+        },
+        {
+          "tag": "ignored a clue",
+          "value": "45"
+        }
+      ],
+      "type": "numeric",
+      "why": "The odd numbers between 40 and 50 are 41, 43, 45, 47 and 49. 41, 43 and 47 are prime. 45 is ruled out, and 49 is 7 times 7, so the answer is 49."
+    },
+    {
+      "answer": 2,
+      "choiceTags": {
+        "0": "confused factors and multiples",
+        "1": "looked at the last digit only",
+        "3": "looked at the digits instead of counting by 6s"
+      },
+      "choices": [
+        "3",
+        "16",
+        "42",
+        "63"
+      ],
+      "kind": "review",
+      "n": 8,
+      "prompt": "Ayush is coding a game that gives a bonus on every 6th level: level 6, level 12, and so on. Which level gives a bonus?",
+      "skill": "5-3",
+      "skillTitle": "Understand Multiples",
+      "theme": "coding",
+      "type": "mc",
+      "why": "Levels with a bonus are multiples of 6. 6 times 7 is 42, so level 42 gives a bonus. 16 and 63 cannot be split into equal groups of 6, and 3 is a factor of 6, not a multiple."
+    },
+    {
+      "accept": [
+        "30"
+      ],
+      "example": "Maya has 3 boxes with 5 crayons in each box. First she multiplies 3 times 5 to get 15 crayons. She gives away 2, so 15 minus 2 leaves her 13 crayons.",
+      "kind": "leap",
+      "n": 9,
+      "prompt": "A baker fills 4 trays with 9 muffins on each tray. Then 6 muffins are sold. How many muffins are left?",
+      "skill": "6-8",
+      "skillTitle": "Solve Multi-Step Problems Involving Multiplication",
+      "theme": "plain",
+      "traps": [
+        {
+          "tag": "stopped after the first step",
+          "value": "36"
+        },
+        {
+          "tag": "added instead of multiplying",
+          "value": "7"
+        },
+        {
+          "tag": "added instead of subtracting",
+          "value": "42"
+        }
+      ],
+      "type": "numeric",
+      "unit": "muffins",
+      "why": "First multiply 4 times 9 to get 36 muffins. Then take away the 6 that were sold. 36 minus 6 is 30 muffins left."
+    },
+    {
+      "accept": [
+        "30"
+      ],
+      "example": "To divide 150 by 5, think of 150 as 15 tens. 15 divided by 5 is 3. So 15 tens divided by 5 is 3 tens, which is 30.",
+      "kind": "leap",
+      "n": 10,
+      "prompt": "Sensei has 120 stickers. He shares them equally among 4 karate students. How many stickers does each student get?",
+      "skill": "7-1",
+      "skillTitle": "Divide Multiples of 10, 100, or 1,000",
+      "theme": "karate",
+      "traps": [
+        {
+          "tag": "dropped the zero from the basic fact",
+          "value": "3"
+        },
+        {
+          "tag": "added an extra zero",
+          "value": "300"
+        },
+        {
+          "tag": "multiplied instead of dividing",
+          "value": "480"
+        },
+        {
+          "tag": "subtracted instead of dividing",
+          "value": "116"
+        }
+      ],
+      "type": "numeric",
+      "unit": "stickers",
+      "why": "Think of 120 as 12 tens. 12 divided by 4 is 3, so 12 tens divided by 4 is 3 tens. Each student gets 30 stickers."
+    }
+  ]
+}

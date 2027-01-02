@@ -1,0 +1,159 @@
+{
+  "date": "2027-01-02",
+  "domain": "technology",
+  "level": 5.4,
+  "passage": "The glass on a phone screen looks plain, but a grid of thin wires runs just beneath it. Those wires hold a small amount of electric charge, spread evenly across the whole surface. Your body carries charge too, because you are mostly water and salt. When your fingertip lands on the glass, it pulls a little charge away from the wires closest to it. The phone measures how much charge each wire lost and uses those numbers to work out exactly where you touched. This is why a touchscreen ignores a pencil eraser or a glove. Neither one moves charge, so as far as the grid can tell, nothing has touched the glass at all.",
+  "passageTitle": "How a Touchscreen Knows Your Finger",
+  "questions": [
+    {
+      "answer": 2,
+      "choices": [
+        "thin",
+        "grid",
+        "hides",
+        "smooth"
+      ],
+      "italic": "A thin grid of wires hides beneath the smooth glass.",
+      "label": "Grammar",
+      "n": 1,
+      "prompt": "An action verb tells what someone or something does. Which word in the sentence below is the action verb?",
+      "skill": "grammar",
+      "why": "The action verb is hides, because it tells what the grid of wires does. The words thin, grid, and smooth do not name an action."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "Both mice on the desk stopped working the same week.",
+        "Both mouses on the desk stopped working the same week.",
+        "Both mices on the desk stopped working the same week.",
+        "Both mouse on the desk stopped working the same week."
+      ],
+      "italic": "",
+      "label": "Grammar",
+      "n": 2,
+      "prompt": "A few nouns change their spelling completely to mean more than one. One mouse becomes two mice. Which sentence spells the plural noun correctly?",
+      "skill": "grammar",
+      "why": "The word mouse turns into mice when there is more than one, so both mice is the correct way to say it. Mouses and mices are not real plural spellings."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "When you touch the screen the wires lose a little charge.",
+        "The wires lose a little charge, when you touch the screen.",
+        "When you touch the screen; the wires lose a little charge.",
+        "When you touch the screen, the wires lose a little charge."
+      ],
+      "italic": "",
+      "label": "Punctuation",
+      "n": 3,
+      "prompt": "When a sentence begins with a part that starts with when, because, or if, a comma goes right after that part. When that same part comes at the end of the sentence instead, no comma is needed. Which sentence is punctuated correctly?",
+      "skill": "punctuation",
+      "why": "The part beginning with when comes first here, so a comma belongs right after the word screen. The sentence that puts a comma before when at the end does not need one, and a semicolon is too strong for this job."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "two engineer's ideas",
+        "two engineers' ideas",
+        "two engineers's ideas",
+        "two engineers ideas'"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 4,
+      "prompt": "Change the phrase so that it tells about more than one owner. The phrase one engineer's idea becomes which of these?",
+      "skill": "possession",
+      "why": "The correct phrase is two engineers apostrophe ideas. The word engineers already ends in the letter s when it means more than one, so you add only an apostrophe after that s to show the ideas belong to both of them."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "The inventor's workshop stayed busy all winter.",
+        "The inventors workshop stayed busy all winter.",
+        "The inventors' workshop stayed busy all winter.",
+        "The inventor's workshops stayed busy all winter."
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 5,
+      "prompt": "Where the apostrophe sits tells you how many owners there are. Which sentence means that more than one inventor shared the same workshop?",
+      "skill": "possession",
+      "why": "Putting the apostrophe after the s in inventors shows that the workshop belonged to all of the inventors. With the apostrophe before the s, only one inventor owns it."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "the factories' machines",
+        "the factory's machines",
+        "the factories's machines",
+        "the factorys' machines"
+      ],
+      "italic": "",
+      "label": "Possession",
+      "n": 6,
+      "prompt": "The word factory becomes factories when it means more than one. Which phrase shows the machines that belong to all of the factories?",
+      "skill": "possession",
+      "why": "The plural spelling is factories, and it already ends in the letter s, so one apostrophe after that s shows the machines belong to all of them."
+    },
+    {
+      "answer": 3,
+      "choices": [
+        "press hard",
+        "hold still",
+        "see clearly",
+        "touch"
+      ],
+      "italic": "",
+      "label": "Vocabulary",
+      "n": 7,
+      "prompt": "A tactile button is one you can feel with your finger, and to make contact with something is to touch it. What does the Latin root tact or tang mean?",
+      "skill": "vocabulary",
+      "why": "The root tact or tang means touch. That is why a tactile button is one you feel and why contact means touching."
+    },
+    {
+      "answer": 1,
+      "choices": [
+        "The glove presses too softly on the glass.",
+        "The glove does not pull any charge away from the wires.",
+        "The glove blocks the light coming out of the screen.",
+        "The glove makes the glass too warm to read."
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 8,
+      "prompt": "According to the passage, why does a touchscreen ignore a gloved finger?",
+      "skill": "comprehension",
+      "why": "The passage says a glove does not move charge, so the wires under the glass never lose any. With no charge missing, the phone cannot tell that anything touched the screen."
+    },
+    {
+      "answer": 2,
+      "choices": [
+        "how hard your finger pressed down",
+        "how warm your fingertip is",
+        "how much charge each wire lost",
+        "how long your finger stayed on the glass"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 9,
+      "prompt": "What does the phone measure in order to work out where you touched the glass?",
+      "skill": "comprehension",
+      "why": "The passage says the phone measures how much charge each wire lost, and then uses those numbers to find the exact spot you touched."
+    },
+    {
+      "answer": 0,
+      "choices": [
+        "to explain why a finger can carry charge away from the wires",
+        "to explain why fingers leave smudges on the glass",
+        "to show that glass is harder than skin",
+        "to show why the screen feels cool when you touch it"
+      ],
+      "italic": "",
+      "label": "Comprehension",
+      "n": 10,
+      "prompt": "Why does the passage mention that your body is mostly water and salt?",
+      "skill": "comprehension",
+      "why": "Water and salt are the reason your body carries charge, and carrying charge is what lets your finger pull some away from the wires under the glass."
+    }
+  ]
+}
