@@ -338,16 +338,34 @@
         },
         {
           "id": "2027-01-02T02:21:08.113Z",
-          "finished": false,
+          "finished": true,
           "wordsTotal": 173,
-          "wordsRead": 17,
-          "seconds": 35,
-          "wpm": 29,
+          "wordsRead": 169,
+          "seconds": 200,
+          "wpm": 51,
           "missed": [
             {
               "word": "are",
               "heard": [
                 "were"
+              ]
+            },
+            {
+              "word": "early",
+              "heard": [
+                "elder"
+              ]
+            },
+            {
+              "word": "chip",
+              "heard": [
+                "trip"
+              ]
+            },
+            {
+              "word": "cancers",
+              "heard": [
+                "cancer"
               ]
             }
           ],
@@ -363,6 +381,54 @@
               "heard": [
                 "taiyo"
               ]
+            },
+            {
+              "word": "clever",
+              "heard": [
+                "cleaver"
+              ]
+            },
+            {
+              "word": "tumor",
+              "heard": [
+                "tumour"
+              ]
+            },
+            {
+              "word": "grows",
+              "heard": [
+                "grow"
+              ]
+            },
+            {
+              "word": "grew",
+              "heard": [
+                "grow"
+              ]
+            },
+            {
+              "word": "cells",
+              "heard": [
+                ""
+              ]
+            },
+            {
+              "word": "cells",
+              "heard": [
+                "salt"
+              ]
+            },
+            {
+              "word": "growth",
+              "heard": [
+                "row"
+              ]
+            },
+            {
+              "word": "seemed",
+              "heard": [
+                "seems"
+              ]
             }
           ],
           "late": false
@@ -370,5 +436,5 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-02T02:23:01.414Z"
+  "updatedAt": "2027-01-02T02:29:25.409Z"
 }
