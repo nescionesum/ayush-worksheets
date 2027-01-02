@@ -3,7 +3,7 @@
   "title": "The Kids' Tech and Science Times",
   "source": "app",
   "total": 5,
-  "read": 3,
+  "read": 4,
   "right": 3,
   "stories": [
     {
@@ -39,12 +39,12 @@
     {
       "n": 4,
       "headline": "A Tiny Chip Helps Study a Rare Cancer",
-      "read": false,
-      "given": null,
-      "correct": null,
-      "answeredAt": null,
-      "seconds": null,
-      "late": null
+      "read": true,
+      "given": 0,
+      "correct": false,
+      "answeredAt": "2027-01-02T02:30:30.267Z",
+      "seconds": 505,
+      "late": false
     },
     {
       "n": 5,
@@ -57,5 +57,5 @@
       "late": null
     }
   ],
-  "updatedAt": "2027-01-01T21:31:21.633Z"
+  "updatedAt": "2027-01-02T02:30:30.267Z"
 }
