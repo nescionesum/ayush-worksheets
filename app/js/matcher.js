@@ -83,8 +83,29 @@ function alike(a, b) {
   return 1 - editDistance(x, y) / Math.max(x.length, y.length, 1);
 }
 
+// The model sometimes writes British spelling ("tumour"). Both forms become one.
+const BRITISH = new Map(("aluminium aluminum,tyre tire,tyres tires,plough plow,ploughs plows,ploughed plowed,programme program,programmes programs,"
+  + "catalogue catalog,dialogue dialog,mould mold,moulds molds,mouldy moldy,defence defense,offence offense,licence license,pretence pretense,"
+  + "sceptic skeptic,sceptical skeptical,cheque check,cheques checks,jewellery jewelry,pyjamas pajamas,kerb curb,grey gray,aeroplane airplane,"
+  + "aeroplanes airplanes,skilful skillful,sulphur sulfur,ageing aging,mum mom,maths math,foetus fetus,oesophagus esophagus,oestrogen estrogen")
+  .split(",").map((p) => p.split(" ")));
+const plainSpelling = new Map();
+export function american(w) {
+  let s = plainSpelling.get(w);
+  if (s === undefined) {
+    s = BRITISH.get(w) || w
+      .replace(/^(?!scour)(.{2,})our(s|ed|ing|ful|less|ite|ites|able|hood|hoods)?$/, "$1or$2")
+      .replace(/^(.*(?:fib|cent|met|lit|theat|calib|lust|somb|spect))re(s|d)?$/, "$1er$2")
+      .replace(/^(.{3,})(i|y)s(e|es|ed|ing|er|ers|ation|ations)$/, "$1$2z$3")
+      .replace(/^(travel|model|cancel|label|signal|fuel|level|channel|tunnel|funnel|marvel|counsel|dial|equal|total|spiral|swivel)l(ed|ing|er|ers)$/, "$1$2")
+      .replace(/^(an|h|leuk|p|f|c)ae(?=m|d|c|s)/, "$1e");
+    plainSpelling.set(w, s);
+  }
+  return s;
+}
+
 function sameWord(a, b) {
-  if (a === b) return true;
+  if (a === b || american(a) === american(b)) return true;
   const i = SMALL.indexOf(a), j = SMALL.indexOf(b);
   if (i >= 0 && b === String(i)) return true;
   if (j >= 0 && a === String(j)) return true;

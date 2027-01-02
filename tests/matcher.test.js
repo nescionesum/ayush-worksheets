@@ -181,3 +181,11 @@ test("rare words are loose, others are not", () => {
   const q = new Reading(p, ["thaumatin"]); q.hearBlock("a protein called comedy that tastes sweet");
   assert.deepEqual(pinks(q), ["thaumatin"]);
 });
+test("British and American spelling are the same word", () => {
+  for (const [uk, us] of ["tumour tumor", "tumours tumors", "fibre fiber", "centre center", "behaviour behavior", "favourite favorite", "organise organize", "analysed analyzed", "travelling traveling", "aluminium aluminum", "leukaemia leukemia", "haemoglobin hemoglobin"].map((p) => p.split(" "))) {
+    const r = start(0, [`A ${us} is here now.`]); r.hearBlock(`a ${uk} is here now`);
+    assert.equal(r.slips.size, 0, uk); assert.equal(r.done, true, uk);
+  }
+  const r = start(0, ["The tumors grow fast here."]); r.hearBlock("the tumour grow fast here");
+  assert.deepEqual(pinks(r), ["tumors"]);
+});
