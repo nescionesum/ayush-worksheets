@@ -1,0 +1,181 @@
+{
+ "date": "2027-01-02",
+ "title": "The Kids' Tech and Science Times",
+ "shorter": false,
+ "note": "",
+ "stories": [
+  {
+   "n": 1,
+   "headline": "A Giant Bridge Takes a Slow Spin",
+   "deck": "Workers in China turned a huge bridge into place while trains kept their busy schedule.",
+   "desk": "Inventions Desk",
+   "paragraphs": [
+    "On December 23, workers in Sichuan, China, did something that sounds impossible. They turned a bridge that weighs 12,500 metric tons, like spinning the hand of a giant clock [1].",
+    "The bridge is for a new suburban railway between the cities of Chengdu and Deyang. It has to cross three other railway lines that carry more than 200 trains a day. Building over busy tracks would be risky, so the builders made the bridge beside the tracks first. Then they swung it across, turning it about 75 degrees [1]. The main open stretch of the bridge is 196 meters long, which is longer than a soccer field.",
+    "The whole bridge sat on a round joint called a spherical bearing. It is a bit like your hip, where a ball shape lets something heavy turn smoothly. The joint was built to hold up to 15,000 metric tons and was set in place to about a tenth of a millimeter [1].",
+    "Jacks and very strong steel cables pulled the bridge around. Extra weights called counterweights helped keep it balanced. Engineers watched 52 checking points and used computer models and satellite navigation while it moved [1]. The work area came within about one meter of the railway's roadbed, and high power lines hung overhead, so there was little room for mistakes [1].",
+    "The turn happened in the middle of the night, from 1:15 to 2:35, during a planned break for railway repairs. That is only about 80 minutes. One manager said every step was like having 2,500 elephants walk a tightrope [1]."
+   ],
+   "question": {
+    "prompt": "Why did the builders make the bridge beside the tracks and then turn it?",
+    "choices": [
+     "So the bridge could stay cool at night",
+     "So trains could drive on it while it turned",
+     "So they would not have to build over busy train lines for a long time",
+     "So the bridge would weigh less"
+    ],
+    "answer": 2,
+    "why": "Building it off to the side meant workers did not have to spend a long time building over busy train lines."
+   }
+  },
+  {
+   "n": 2,
+   "headline": "Hot Salt Saves Extra Wind and Sun Power",
+   "deck": "A power plant in China is using melted salt to store heat for later.",
+   "desk": "Science Desk",
+   "paragraphs": [
+    "Sometimes wind turbines and solar panels make more electricity than people need right then. What can you do with the extra? At a power plant in Tangshan, China, the answer is to heat up salt [2].",
+    "This is not a pinch of table salt. The plant uses 7,300 metric tons of a special salt that is so hot it is a liquid. Scientists call it molten salt. A giant electric heater warms it from 210 degrees Celsius to 390 degrees Celsius [2].",
+    "The hot salt sits in storage like soup in a huge thermos. Later, the plant uses that heat to warm buildings and to make steam for nearby businesses, including fish farms and places that store grain [2]. Using the heat this way means less of it has to be made from scratch when people need it.",
+    "The plant still burns coal. But when there is lots of wind and sun power, it can soak up the extra instead of adding its own electricity to the wires. It stays connected, so it can start sending power again without shutting down and restarting [2].",
+    "The system was switched on December 5. The company expects it to free up enough wind and solar electricity each year for about 87,600 homes, and to cut carbon dioxide by 150,000 metric tons a year. Those are predictions, so time will tell how well it works [2]. Saving energy for later is one of the big puzzles of clean power, because the sun sets and the wind can stop."
+   ],
+   "question": {
+    "prompt": "What is the stored heat in the salt used for later?",
+    "choices": [
+     "Warming buildings and making steam for businesses",
+     "Cooking food inside the wind turbines",
+     "Melting snow off solar panels",
+     "Powering electric trains"
+    ],
+    "answer": 0,
+    "why": "The heat from the salt is later used for warming buildings and making steam for businesses."
+   }
+  },
+  {
+   "n": 3,
+   "headline": "Linux Gets a Big Year-End Update",
+   "deck": "Thousands of people helped build version 7.4 of the code at the heart of many computers.",
+   "desk": "Technology Desk",
+   "paragraphs": [
+    "On December 20, Linus Torvalds released Linux 7.4. Linux is a kernel, which is the part of an operating system that lets programs talk to the computer's hardware. It was the last Linux kernel release of 2026 [3].",
+    "This version was a record breaker. During the first two weeks, when new changes are added, people sent in 18,591 changes. That is more than 20 percent above the old record. About 3,500 developers helped, and more than 1,000 of them were first-timers [4]. Imagine a group school project with thousands of partners. Someone has to check the work, and Torvalds has led the project since he started it in 1991.",
+    "What is new? Some people with AMD graphics chips will now have a faster kind of video connection, called HDMI 2.1, turned on automatically. There is also early support for a virtual reality headset from the company behind the Steam game store [3].",
+    "Linux can now start up on some of Apple's newer chips, called M4 and A18 Pro. But don't get too excited yet. It only reaches a plain text screen, so regular people can't really use it that way [3].",
+    "Linux is open source. That means anyone can read the code, and people all over the world can suggest fixes. Android phones are built on top of a Linux kernel too, so this kind of work matters far beyond desktop computers. You may be using Linux without even knowing it. Some versions you can install on a computer have fun names, such as Pop!_OS and CachyOS."
+   ],
+   "question": {
+    "prompt": "What happens when Linux 7.4 starts on Apple's M4 chip?",
+    "choices": [
+     "It runs every iPhone game",
+     "It turns into a virtual reality headset",
+     "It runs twice as fast as a normal Mac",
+     "It only reaches a plain text screen, so it is not ready for everyday use"
+    ],
+    "answer": 3,
+    "why": "On the M4 it only reaches a plain text screen, so it is not ready for everyday use."
+   }
+  },
+  {
+   "n": 4,
+   "headline": "Tropical Clouds Are Switching to the Night Shift",
+   "deck": "Satellite records show a change in when some clouds show up, and it adds extra warming.",
+   "desk": "Science Desk",
+   "paragraphs": [
+    "Clouds may look lazy, but they have an important job. A study from the University of Hamburg in Germany found that thick, high clouds in the tropics are showing up more at night and less during the day [5].",
+    "The tropics are the warm part of Earth near the equator. Scientists looked at 25 years of satellite data to spot the change. The study was published in a journal called Nature Geoscience [5].",
+    "Why does the time of day matter? In the daytime, clouds act like a sun hat. They block some sunlight from reaching the ground. At night there is no sunlight to block, and clouds act more like a blanket that holds heat in [5].",
+    "So fewer clouds by day means less shade, and more clouds at night means more blanket. Both push the temperature up. The researchers estimate this adds a little extra heating for every degree that Earth warms [5].",
+    "Many computer models of climate see the world in big squares that are too large to capture these clouds. The team used a finer grid, a bit like a sharper photo. They also used machine learning, a kind of computer program that finds patterns, to help recover older satellite data [5]. Better pictures of clouds can help scientists make better guesses about the climate in years to come."
+   ],
+   "question": {
+    "prompt": "According to the story, what do clouds do at night?",
+    "choices": [
+     "Block sunlight like a sun hat",
+     "Hold heat in like a blanket",
+     "Turn into rain every time",
+     "Cool the ground like a fan"
+    ],
+    "answer": 1,
+    "why": "At night, clouds hold heat in like a blanket."
+   }
+  },
+  {
+   "n": 5,
+   "headline": "Could a Warmer World Change How Coffee Tastes?",
+   "deck": "Researchers studied coffee from a famous growing area in Guatemala.",
+   "desk": "Science Desk",
+   "paragraphs": [
+    "Lots of grown-ups love their morning coffee. A new study asks what might happen to its taste if the world keeps getting warmer. The researchers looked at coffee from Antigua, a well-known growing area in Guatemala [6].",
+    "Coffee experts can give coffee a score, a bit like a grade on a test. Coffee there averaged 85.1 points from 2015 to 2021. With 2 degrees Celsius of warming, the study predicts about 85.0. With 4 degrees of warming, it predicts 83.6 [6].",
+    "The price could drop too. The researchers estimate that the coffee might sell for 3.6 percent less with 2 degrees of warming, and 15.6 percent less with 4 degrees. That could matter a lot to farmers [6]. Many families who grow coffee depend on selling it to pay for the things they need.",
+    "The biggest troubles came from warmer nights and from drought, which means not enough water. The timing mattered too: stress while the coffee fruit was growing made a difference [6].",
+    "There is some hopeful news. Some kinds of coffee plants that come from Ethiopia, such as one called Gesha, kept their high quality in the study. Choosing the right kind of plant may help farmers. Remember, these are computer predictions, not things that have already happened [6]."
+   ],
+   "question": {
+    "prompt": "Which kind of coffee plant kept its high quality in the study?",
+    "choices": [
+     "A plant that only grows in snow",
+     "A plant called Antigua Night",
+     "A plant from Ethiopia called Gesha",
+     "A plant that needs no water at all"
+    ],
+    "answer": 2,
+    "why": "The Gesha plant, which comes from Ethiopia, kept its high quality."
+   }
+  }
+ ],
+ "wordLab": [
+  {
+   "word": "kernel",
+   "meaning": "The core part of an operating system that lets programs use the computer's hardware."
+  },
+  {
+   "word": "molten",
+   "meaning": "Melted into a liquid by very high heat."
+  },
+  {
+   "word": "drought",
+   "meaning": "A long time with much less rain than usual."
+  }
+ ],
+ "thinkingQuestion": "If you had extra electricity on a very windy day, how would you save it for later? Draw or describe your invention.",
+ "references": [
+  {
+   "n": 1,
+   "title": "Chinese Engineers Rotated a 12,500-Ton Concrete Bridge Over Three Railway Lines in Just 80 Minutes",
+   "source": "Daily Galaxy",
+   "url": "https://dailygalaxy.com/2026/12/chinese-engineers-rotate-12500-ton-bridge-over-three-railway-lines-in-80-minutes/"
+  },
+  {
+   "n": 2,
+   "title": "China is using 7,300 tons of molten salt to make room for wind and solar",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar/"
+  },
+  {
+   "n": 3,
+   "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+   "source": "Phoronix",
+   "url": "https://www.phoronix.com/news/Linux-7.4-Released"
+  },
+  {
+   "n": 4,
+   "title": "Linux Kernel 7.4 Final is Officially Released: Here's What's New",
+   "source": "OSTechNix",
+   "url": "https://ostechnix.com/linux-kernel-7-4-final-released/"
+  },
+  {
+   "n": 5,
+   "title": "Earth's Tropical Clouds Are Changing Their Daily Rhythm and Making Global Warming Worse",
+   "source": "SciTechDaily",
+   "url": "https://scitechdaily.com/earths-tropical-clouds-are-changing-their-daily-rhythm-and-making-global-warming-worse/"
+  },
+  {
+   "n": 6,
+   "title": "Why the World's Best Coffee Could Taste Worse in the Future",
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm"
+  }
+ ]
+}
