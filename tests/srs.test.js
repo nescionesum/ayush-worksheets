@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { GAPS, LEARNED, gapFor, wordState, buildStates, planReview, pickRandomOld, forecast } from "../worker/src/srs.js";
+import { GAPS, LEARNED, OLDER_GAPS, gapFor, wordState, buildStates, planReview, planOlder, pickRandomOld, forecast } from "../worker/src/srs.js";
 import { handleApi } from "../worker/src/core.js";
 import { addDays } from "../worker/src/time.js";
 
@@ -128,4 +128,38 @@ test("random review API: start, resume, check, finish", async () => {
   const next = await call("POST", "practice/start", {});
   assert.notEqual(next.data.id, undefined);
   assert.equal(next.data.resumed, false);
+});
+
+test("throwback words skip the early steps: first right goes to about 14 days", () => {
+  const [s] = buildStates([{ date: "2027-01-02", words: [{ word: "night", firstTry: true }] }], { older: ["night"] });
+  assert.equal(s.older, true);
+  assert.equal(s.step, 1);
+  const gap = gapFor("night", 1, "2027-01-02", OLDER_GAPS);
+  assert.ok(gap >= 12 && gap <= 16);
+  assert.equal(s.due, addDays("2027-01-02", gap));
+  // right again once the gap is up: 30-day step; four checks in all to learned
+  const d2 = addDays("2027-01-02", gap);
+  const t = wordState("night", [ev("2027-01-02", true), ev(d2, true)], OLDER_GAPS);
+  assert.equal(t.step, 2);
+});
+
+test("a hand-noted miss makes a throwback word come back the next day", () => {
+  const [s] = buildStates([], { older: ["said"], seeds: [{ word: "said", date: "2027-01-02", firstTry: false }] });
+  assert.equal(s.step, 0);
+  assert.equal(s.due, "2027-01-03");
+});
+
+test("throwback words stay out of the main review and fill at most 5 slots", () => {
+  const results = [
+    { date: "2027-01-01", words: [{ word: "storm", firstTry: false }, { word: "said", firstTry: false }, { word: "crib", firstTry: true }] },
+  ];
+  const states = buildStates(results, { older: ["said", "crib", "night", "tries", "thin", "kind", "shy"] });
+  const main = planReview(states, "2027-01-02");
+  assert.deepEqual(main.shaky.map((s) => s.word), ["storm"]);
+  const bank = ["said", "crib", "night", "tries", "thin", "kind", "shy"].map((word) => ({ word }));
+  const o = planOlder(states, bank, "2027-01-02");
+  assert.deepEqual(o.words.map((w) => [w.word, w.why]),
+    [["said", "missed"], ["night", "first time"], ["tries", "first time"], ["thin", "first time"], ["kind", "first time"]]);
+  assert.equal(o.waiting.unseen, 1);
+  assert.equal(planOlder(states, bank, "2027-01-02", { exclude: ["night"] }).words[1].word, "tries");
 });

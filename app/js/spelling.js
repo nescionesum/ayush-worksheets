@@ -104,7 +104,7 @@ export async function renderSpelling(root, date, opts) {
     clear(stage);
     drawPips(i);
     const doneCount = words.filter((_, k) => isDone(k)).length;
-    stage.appendChild(el("span", "eyebrow", `Word ${doneCount + 1} of ${words.length}${tryNo > 1 ? ` · try ${tryNo} of ${MAX_TRIES}` : ""}${w.kind === "review" && !pid ? " · review" : ""}`));
+    stage.appendChild(el("span", "eyebrow", `Word ${doneCount + 1} of ${words.length}${tryNo > 1 ? ` · try ${tryNo} of ${MAX_TRIES}` : ""}${w.kind === "review" && !pid ? " · review" : ""}${w.kind === "throwback" ? " · throwback" : ""}`));
 
     const hear = el("button", "btn hear", "Hear the word");
     hear.type = "button";
@@ -241,6 +241,7 @@ export async function renderSpelling(root, date, opts) {
       const left = el("div", "skillname");
       left.appendChild(document.createTextNode(w.word));
       if (w.kind === "review" && !pid) { left.appendChild(document.createTextNode(" ")); left.appendChild(el("span", "chip", "review")); }
+      if (w.kind === "throwback") { left.appendChild(document.createTextNode(" ")); left.appendChild(el("span", "chip throwback", "throwback")); }
       row.appendChild(left);
       const a = attempts[i];
       let status = "not done";

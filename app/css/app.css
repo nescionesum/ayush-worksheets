@@ -12,6 +12,8 @@
   --accent-ink: #ffffff;
   --leap: #8a4fb8;
   --leap-bg: #f3ecfa;
+  --old: #8a5a00;
+  --old-bg: #fbf0d4;
   --right: #1f7a4d;
   --right-bg: #e3f3e9;
   --wrong: #a8332c;
@@ -35,7 +37,7 @@ body[data-subject="news"] { --accent: #4a5663; }
     color-scheme: dark;
     --ink: #e9eef2; --ink-soft: #9aaab8; --paper: #121a21; --card: #1a242c; --rule: #2d3a45;
     --accent: #6aaef0; --accent-ink: #0b1418;
-    --leap: #c39be6; --leap-bg: #2a2036;
+    --leap: #c39be6; --leap-bg: #2a2036; --old: #e6bd5c; --old-bg: #33280f;
     --right: #68d49a; --right-bg: #16302a; --wrong: #f08a84; --wrong-bg: #33201f;
     --done: #4b97e6; --todo: #f39a62; --todo-soft: #5a3a28; --none: #26323c;
   }
@@ -223,6 +225,7 @@ details.passage p { margin-top: 10px; }
 .skillid { font-family: var(--font-num); color: var(--ink-soft); font-size: 0.85rem; margin-right: 6px; }
 .tally { font-variant-numeric: tabular-nums; color: var(--ink-soft); font-size: 0.92rem; text-align: right; }
 .chip { font-size: 0.78rem; font-weight: 700; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--leap); color: var(--leap); background: var(--leap-bg); }
+.chip.throwback { border-color: var(--old); color: var(--old); background: var(--old-bg); }
 
 .setup input { font: inherit; font-size: 1.1rem; padding: 10px 14px; border-radius: 11px; border: 1.5px solid var(--rule); background: var(--card); color: var(--ink); width: 100%; }
 

@@ -3,7 +3,8 @@
 // Score = words right on the first try.
 //
 // Set file  data/spelling/sets/YYYY-MM-DD.json
-//   {date, unit, words: [{word, sentence, kind: "new" | "review"}]}
+//   {date, unit, words: [{word, sentence, kind: "new" | "review" | "throwback", from?}]}
+//   "throwback" = an older word (earlier unit or data/spelling/meta/older.json), shown with its own chip.
 // Result    data/spelling/results/YYYY-MM-DD.json
 //   {date, unit, score, total, words: [{word, kind, attempts: [..], firstTry, gotIt}], completedAt, source, late}
 // Random review results go to data/spelling/practice/<id>.json (see core.js);
